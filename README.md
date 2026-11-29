@@ -29,11 +29,11 @@ in its directory, as JSON specifications and one `lib.py` of bounded functions.
 This repository is the executable supplement of two papers.
 
 * **The base paper**: *A Calculus of Execution for Interacting Binary Relations* (Škarić, Ivanović,
-  M. Radenković, Prokhorov, Labus, B. Radenković), Preprints 2026, 2026081545, version 4,
-  https://doi.org/10.20944/preprints202608.1545.v4 [1]. It defines the calculus that ZTES executes,
+  M. Radenković, Prokhorov, Labus, B. Radenković), preprint, version 6, Zenodo 2026,
+  https://doi.org/10.5281/zenodo.24665076 [1]. It defines the calculus that ZTES executes,
   describes these examples in §8.9 and Table 8, and relies on them in Table 10 (its contributions
   and their executable confirmation). Section, table, theorem and corollary numbers in this
-  repository, wherever a paper is not named otherwise, refer to version 4 of this paper.
+  repository, wherever a paper is not named otherwise, refer to version 6 of this paper.
 * **The companion paper**: *Observable, Governable, Cooperative: Execution Analytics and Adaptive
   Heuristic Agents in the OEE Calculus* (M. Radenković, Prokhorov, Labus, B. Radenković), in
   preparation [2]. It studies the heuristics of this repository as observable, governable and
@@ -276,8 +276,8 @@ result of the papers.
 ## References
 
 1. Škarić, M.; Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *A Calculus of
-   Execution for Interacting Binary Relations*. Preprints **2026**, 2026081545 (version 4).
-   https://doi.org/10.20944/preprints202608.1545.v4
+   Execution for Interacting Binary Relations*. Preprint, version 6. Zenodo **2026**.
+   https://doi.org/10.5281/zenodo.24665076
 2. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *Observable, Governable, Cooperative:
    Execution Analytics and Adaptive Heuristic Agents in the OEE Calculus*. In preparation.
 3. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *ZTES: a minimal Zero Tier Execution

@@ -3,9 +3,9 @@
 This repository is the executable supplement of two papers.
 
 * **The base paper**: *A Calculus of Execution for Interacting Binary Relations* (Škarić, Ivanović,
-  M. Radenković, Prokhorov, Labus, B. Radenković), Preprints 2026, 2026081545, version 4,
-  https://doi.org/10.20944/preprints202608.1545.v4. It describes these examples in §8.9 and Table 8,
-  and relies on them in Table 10. Section, table and theorem numbers below refer to version 4.
+  M. Radenković, Prokhorov, Labus, B. Radenković), preprint, version 6, Zenodo 2026,
+  https://doi.org/10.5281/zenodo.24665076. It describes these examples in §8.9 and Table 8,
+  and relies on them in Table 10. Section, table and theorem numbers below refer to version 6.
 * **The companion paper**: *Observable, Governable, Cooperative: Execution Analytics and Adaptive
   Heuristic Agents in the OEE Calculus* (M. Radenković, Prokhorov, Labus, B. Radenković), in
   preparation. Its measurements come from the scripts listed in the second part of this page. It is

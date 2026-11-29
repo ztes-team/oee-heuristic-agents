@@ -2,7 +2,7 @@
 
 `python -m pytest` runs every test. This page lists what the tests of each example and of the
 scripts show. [`REPRODUCING.md`](../REPRODUCING.md) names the test behind each result of the papers.
-Section, theorem and table numbers refer to version 4 of the base paper, *A Calculus of Execution for
+Section, theorem and table numbers refer to version 6 of the base paper, *A Calculus of Execution for
 Interacting Binary Relations*.
 
 `tests/test_vns.py`, `tests/test_vns_atsp.py`, `tests/test_vns_tw.py`, `tests/test_vns_hk.py` and `tests/test_vns_adaptive.py` apply to the examples the checks ZTES applies to

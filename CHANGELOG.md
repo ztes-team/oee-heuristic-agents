@@ -1,9 +1,16 @@
 # Changelog
 
-Section, table and theorem numbers refer to version 4 of the base paper, *A Calculus of Execution
-for Interacting Binary Relations* (https://doi.org/10.20944/preprints202608.1545.v4). The companion
+Section, table and theorem numbers refer to version 6 of the base paper, *A Calculus of Execution
+for Interacting Binary Relations* (https://doi.org/10.5281/zenodo.24665076). The companion
 paper, *Observable, Governable, Cooperative: Execution Analytics and Adaptive Heuristic Agents in the
 OEE Calculus*, is in preparation and is named by its title only.
+
+## Unreleased
+
+* The base paper is cited by its preprint on Zenodo, version 6
+  (https://doi.org/10.5281/zenodo.24665076), in place of version 4 on Preprints.org, whose DOI is
+  not yet active. Section, theorem and table numbers are the same. Changed in the README,
+  REPRODUCING, `CITATION.cff`, `.zenodo.json` and `docs/tests.md`.
 
 ## 1.0.3 (2026-11-27)
 
