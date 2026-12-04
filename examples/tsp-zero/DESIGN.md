@@ -129,6 +129,22 @@ The hypotheses, the variants, the seeds and the acceptance tests are unchanged.
 
 **Note on Proposition 2 (4 December 2026, during the main runs; no change to them).** Version 10_6 of the paper states Proposition 2 with one order, fixed before the first exclusion of a symmetry or a dominance, under which the witness of each such exclusion is strictly smaller. This example has no exclusion by symmetry. The dominance G6 meets the condition with an order fixed in its definition: tours are compared by the pairs of length so far and arrival time at each position, read from the end back. A prefix replaced by one that is no longer and no later, and strictly shorter or earlier, gives a tour that is no longer and strictly smaller in that order. H1 is read accordingly: a dominance may exclude the known optimal tour, only for a tour at least as good, which is why the check of the optimum in `prototype.py` does not count G6.
 
+## Amendment 2 (4 December 2026, during the main runs, before the runs of A4-iso)
+
+**Why.** H4 asks whether more constructors sharing one library reach a target sooner at the same total budget. A gain there can come from two sources: k independent trajectories, of which the best is kept, and the sharing itself, in which a unit published by one constructor excludes, or is built upon, in the attempts of another. Only the second is the cooperation of the title, and A4 does not separate them. The co-authors decided to add the comparison in its shortest form; a fuller study of parallelism that enriches the shared context is further work (§8.2 of the paper).
+
+**What the authors had seen.** A4 with sharing had run on seeds 1–13 of the main batch, and A4-iso once, on seed 1 with k = 3, as a check of the code (3,741 against 3,602 with sharing). No other run of A4-iso had been made.
+
+**The arm.** A4-iso runs k = 3 and k = 6 constructors of A4, each with its own library, memo of prefixes, empirical counts and incumbent, interleaved attempt by attempt as in A4, at the same total budget of one million evaluations. Constructor i draws from the same stream as constructor i of A4 (seed · 1000 + i), so the comparison is paired by seed. Saturation (G15) is judged for each constructor on the clock of the whole run, as in A4. The result is the best tour of the k. Seeds 1–20: 40 runs. Code: `parallel.py`.
+
+**H4b.** At the same k and budget, sharing ends with a smaller gap than isolation. *Test:* for each k, a two-sided sign test on the paired gaps at the budget over seeds 1–20, ties dropped, α = 0.05. *Against:* at neither k does A4 end with the smaller gap significantly more often. If A4-iso ends with the smaller gap significantly more often at either k, that is reported as evidence that sharing narrows the search.
+
+**Two measures of provenance**, described and not tested. `parallel.py` runs A4 again with the author of every unit of G6 and G7 kept beside it; the tracing adds bookkeeping only, and the result of each traced run must equal that of the main batch in its best tour, its curve and its first feasible tour (an acceptance check, 40 runs).
+- *Cross exclusions:* the share of exclusions by G6 and G7 justified by a unit that another constructor published, a dominating prefix or the incumbent.
+- *Composite improvements:* the share of improvements of the incumbent made in an attempt that used such an exclusion or started from a prefix of another constructor's incumbent.
+
+The hypotheses H1–H5 and H-W, the other variants and their runs are unchanged.
+
 ## 10. Files
 
 ```
@@ -145,6 +161,7 @@ abstractions/incumbent/          [ω] the best feasible tour   [τ] equal to its
 abstractions/agent/              [ω] activation or retirement   [τ] support above threshold; no uncertified exclusion
 abstractions/kpi/                [ω] indicators   [τ] each equal to its definition
 prototype.py                     the native agents (Amendment 1); not executed by ZTES
+parallel.py                      A4 traced and A4-iso, sharing against isolation (Amendment 2); not executed by ZTES
 pilot/                           the results of the pilot
 ```
 
