@@ -42,25 +42,25 @@ The table is the same as in the plan of experiments. Adding a unit requires a ro
 
 ## 3. The helpers
 
-Each unit is a small set of pure functions in `library/general.py`. The names below are provisional and are fixed when the code is written; what each function checks is not.
+Each unit is a small set of pure functions in `library/general.py`. Every helper obeys the rules of the ZTES language (no while, no lambda, no nested def, only the safe built-ins), which `tests/test_general.py` checks.
 
 | Unit | Helpers | What the helper returns |
 |---|---|---|
-| G1 | `maps_onto_itself(clauses, perm)`, `transpositions(groups)` | whether the permuted clause set equals the clause set, as sets of sorted tuples; the transpositions within each group of variables, in a fixed order |
-| G2 | `canonical(walk)` | the rotation that starts at city 0 and, for a symmetric matrix, the smaller of the two directions |
-| G3 | `arc_infeasible(A, B, D, i, j)` | A[i] + D[i][j] > B[j], with A the earliest service times |
-| G4 | `violates_precedence(pairs, visited, q)` | some pair [p, q] with p not in visited |
-| G5 | `late_prefix(A, B, D, prefix)` | the arrival at the last city of the prefix exceeds its window |
-| G6 | `state_key(prefix, arrival)`, `dominates(x, y)` | the key (visited set, last city, arrival); x no longer and no later than y on the same key |
-| G7 | `cannot_beat(length, bound, incumbent)` | length + bound ≥ incumbent |
-| G8 | `bound_value(D, multipliers)`, `goal_reached(U, L)` | the bound in integers; (U − L)·1000 ≤ L |
-| G9 | `improvable_pair(D, a, b, c, d)` | both strict inequalities above |
-| G10 | `residual(D, coords)` | the sum of absolute differences between D and the rounded Euclidean distances of the recorded integer coordinates |
-| G11 | `hull_order(coords)` | the vertices of the convex hull in cyclic order (Andrew's monotone chain, integer orientation tests) |
-| G12 | `resolve(c1, c2, v)`, `anti_unify(diagnoses)` | the resolvent; the least general generalization of a set of diagnoses (Plotkin 1970) |
-| G13 | `support(arc, tours)`, `lift(arc, tours, all_tours)` | the count of good tours containing the arc; support relative to all recorded tours, as a recorded rational |
-| G14 | reused from `examples/ksat/lib.py`: `check_chain` | whether the chain derives the stated clause by resolution |
-| G15 | `saturation(new_units, invocations, pending)` | the counts over a window, compared with the threshold of `system.json` |
+| G1 | `maps_onto_itself(clauses, perm)`, `swap_perm(nvars, pairs)`, `image_of_clause(perm, clause)` | whether the permuted clause set equals the clause set; the permutation that swaps the given pairs of variables; the orbit clause σ(C) |
+| G2 | `canonical(walk, symmetric)` | the rotation that starts at city 0 and, for a symmetric matrix, the smaller of the two directions |
+| G3 | `arc_infeasible(A, B, D, i, j)` | A[i] + D[i][j] > B[j], with A the opening of the windows |
+| G4 | `violates_precedence(pairs, visited, q)`, `precedence_closure(pairs, N)`, `arc_against_precedence(must, i, j)` | some pair [p, q] with p not yet visited; the transitive closure of the pairs; whether arc (i, j) puts i before a city that must precede it |
+| G5 | `service_times(A, D, prefix)`, `late_prefix(A, B, D, prefix)` | the start of service at each city of a prefix; whether its last city is late |
+| G6 | `state_key(prefix)`, `dominates(x, y)` | the key (visited set as a bit mask, last city); x = [mask, last, length, time] no longer and no later than y on the same key |
+| G7 | `completion_bound(D, prefix, N)`, `cannot_beat(length, bound, incumbent)` | a valid lower bound on the completion of a prefix; length + bound ≥ incumbent |
+| G8 | `goal_reached(U, L)` | (U − L)·1000 ≤ L; the relaxation itself stays in the example that uses it (`vns-hk`) |
+| G9 | `improvable_pair(D, a, b, c, d)`, `segments_cross(P, a, c, b, d)` | both strict inequalities of the unit; whether two segments cross, used only to propose candidates |
+| G10 | `rounded_distance(P, i, j, scale)`, `residual(D, P, scale)`, `residual_within(D, P, scale, units)` | the TSPLIB rounding in integers; [sum of absolute differences, number of pairs]; whether the mean is at most `units` |
+| G11 | `hull_order(P)` | the vertices of the convex hull counterclockwise (Andrew's monotone chain, integer orientation tests) |
+| G12 | `resolve(c1, c2, v)`, `anti_unify(diagnoses)` | the resolvent, or None; the least general generalization of a set of diagnoses (Plotkin 1970) |
+| G13 | `support(i, j, tours)`, `lift(i, j, good, every)` | the number of tours using arc (i, j); its lift as a rational [num, den] |
+| G14 | reused from `examples/ksat/lib.py` | the check of a resolution chain |
+| G15 | `saturated(new_units, invocations, pending_growth, num, den)` | fewer than num/den new units per invocation over a window while Pending grows |
 
 **Rules for the helpers.**
 
