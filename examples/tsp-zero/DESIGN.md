@@ -149,6 +149,14 @@ The hypotheses H1–H5 and H-W, the other variants and their runs are unchanged.
 
 *Note on a causal measure of provenance (4 December 2026, during the runs, before any analysis of A4).* The measures above count which units a decision used. A third measure, described and not tested, asks which decisions those units changed. For a sample of the decisions of each traced run of A4 (every 1,000th opening of a decision, fixed by its index), the decision is computed again at its frozen state with the foreign and joint units of G6 and G7 removed, with the same draw. A decision counts as changed by cooperation when its chosen city, or its end of the attempt, differs. The analysis script recomputes these decisions offline; it consumes no draw of the run and changes no run.
 
+## Note on the analysis (4 December 2026, after all runs)
+
+§7 says that `scripts/zero.py` was written and committed with this file before any run. It was not: the preregistration commit (68d6e7a) holds this design, with the decision rules of §6, but no analysis script. The script was written after the 580 runs of §8 and the 80 runs of Amendment 2 had finished, and it applies the rules of §6 and of the Amendments without change: the checks of H1 and H5, the sign tests of H2, H3, H4 and H4b, and the bootstrap of H-W (10,000 resamples, seed 20261204). In the yield of H-W, W_ρ is the number of units of G3–G5 published at recognition, the difference of `recognized` between A1 and A1- in the records.
+
+Four items of the design are open at this analysis and are reported as such: the runs of seeds 1–3 in ZTES that must agree with the native runs event for event (Amendment 1, point 1), so the replay part of H3 is not yet tested; the share rediscovered (`scripts/rediscovery.py` was not written); the figure of §7, the units by cell over one run of A3, which the native runs do not record (the paper shows the gap over the evaluations instead); and the offline recomputation of the causal measure of provenance.
+
+    python scripts/zero.py --runs tsp_zero_runs.jsonl --parallel tsp_zero_parallel.jsonl --figure figure3.png
+
 ## 10. Files
 
 ```
@@ -166,6 +174,7 @@ abstractions/agent/              [ω] activation or retirement   [τ] support ab
 abstractions/kpi/                [ω] indicators   [τ] each equal to its definition
 prototype.py                     the native agents (Amendment 1); not executed by ZTES
 parallel.py                      A4 traced and A4-iso, sharing against isolation (Amendment 2); not executed by ZTES
+../../scripts/zero.py            the analysis of §6 and the Amendments, written after the runs (note on the analysis)
 pilot/                           the results of the pilot
 ```
 
