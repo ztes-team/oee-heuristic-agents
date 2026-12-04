@@ -61,7 +61,7 @@ The runs are deterministic once the seeds are recorded, so the hypotheses are ju
 - **H-M.** From M0 to M2 the cost of recognition grows while the work after it does not, so the yield falls with the masking depth, and correctness is kept at every level. *Test:* the medians over renaming seeds 1–5 at each level. *Against:* a cost of recognition at M1 not above that at M0; a median number of conflicts after recognition at M1 more than twice that at M0; or any wrong verdict.
 - **V5.** On PHP(n, n) the forged permutation can produce a false UNSAT, and replay under the true criterion refuses it and names its event. If no false UNSAT occurs at any n, that is reported, with the share of runs in which the forged clauses pruned at all.
 
-**Work and yield.** W is the number of judged invocations of V1 to the verdict. W(x | g, w) is that of V4. W_R is the invocations of `symmetry`, plus the refinement steps that its ontology reports with each candidate; these are recorded and checked for consistency at replay. The yield is (W − W(x | g, w) − W_R) / W (Definition 5 of the paper). Times are reported beside the counts, never instead of them.
+**Work and yield.** W is the number of judged invocations of V1 to the verdict. W(x | g, w) is that of V4. W_ρ is the invocations of `symmetry`, plus the refinement steps that its ontology reports with each candidate; these are recorded and checked for consistency at replay. The yield is (W − W(x | g, w) − W_ρ) / W (Definition 5 of the paper). Times are reported beside the counts, never instead of them.
 
 ## 6. Measures
 
