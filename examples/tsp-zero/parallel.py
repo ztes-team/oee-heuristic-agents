@@ -12,11 +12,14 @@ Two arms, at the same total budget of evaluations as A4 and with the same draws:
 
 Constructor i draws from random.Random(seed * 1000 + i) in both arms, so the comparison is paired.
 
-Provenance (A4 only; zero by construction in A4-iso):
-  cross    the exclusions of G6 and G7 justified by a unit that another constructor published: a
-           recorded prefix that dominates (G6), or the incumbent (G7);
-  composite  the improvements of the incumbent made in an attempt that used such an exclusion or
-           started from a prefix of another constructor's incumbent.
+Provenance (A4 only; none by construction in A4-iso). A unit of G6 is a recorded prefix, a unit of
+G7 the incumbent; its authors are the constructors whose attempts its evidence comes from (Traced).
+  provenance       the exclusions of G6 and G7 by the kind of the unit behind them: own (derived from
+                   attempts of the constructor that uses it), other (derived from another's), joint
+                   (derived from the attempts of two constructors or more);
+  built_on_others  improvements of the incumbent made in an attempt that used another's or a joint
+                   unit, or started from a prefix of another's incumbent;
+  joint_tours      improvements whose tour was itself derived jointly.
 
     python examples/tsp-zero/parallel.py --arm A4-iso --k 3 --seed 1 --budget 1000000
     python examples/tsp-zero/parallel.py --batch --out parallel.jsonl --workers 2
@@ -42,19 +45,32 @@ P = proto()
 
 
 class Traced(P.Agent):
-    """A4 with the author of every unit of G6 and G7 kept beside it."""
+    """A4 with the authors of every unit of G6 and G7 kept beside it.
+
+    The authors of a recorded prefix are the constructor whose attempt wrote it and, when that
+    attempt started from a prefix of the incumbent, the authors of the incumbent; the authors of an
+    incumbent are those of the attempt that found it. A unit with one author who is not the current
+    constructor is another's; a unit with two authors or more was derived jointly."""
 
     def __init__(self, *a, **kw):
         super().__init__(*a, **kw)
         self.cur = 0
-        self.author = {}                  # (mask, last, length, time) -> constructor
-        self.best_author = None
-        self.cross = {"G6": 0, "G7": 0}
-        self.own = {"G6": 0, "G7": 0}
-        self.improvements = self.composite = 0
+        self.authors = {}                 # (mask, last, length, time) -> frozenset of constructors
+        self.best_authors = frozenset()
+        self.start = frozenset()          # authors of the incumbent prefix the attempt started from
+        self.prov = {"G6": {"own": 0, "other": 0, "joint": 0}, "G7": {"own": 0, "other": 0, "joint": 0}}
+        self.improvements = self.built_on_others = self.joint_tours = 0
         self.tracing = True
         self.first = False
         self.foreign = False
+
+    def mine(self):
+        return frozenset({self.cur}) | self.start
+
+    def classify(self, who):
+        if len(who) >= 2:
+            return "joint"
+        return "own" if who == frozenset({self.cur}) else "other"
 
     def excluded(self, mask, last, length, t, c):
         why = super().excluded(mask, last, length, t, c)
@@ -62,35 +78,35 @@ class Traced(P.Agent):
             return why
         if self.first:
             self.first = False
-            if mask != 1 and self.best_author is not None and self.best_author != self.cur:
-                self.foreign = True       # the attempt starts from another constructor's incumbent
+            if mask != 1:                 # the attempt starts from a prefix of the incumbent
+                self.start = self.best_authors
+                if self.start - {self.cur}:
+                    self.foreign = True
+        who = None
         if why == "G6":
             t2 = max(t + self.D[last][c], self.A[c])
             l2 = length + self.D[last][c]
             mask2 = mask | (1 << c)
             for x in self.memo.get((mask2, c), ()):
                 if x[0] <= l2 and x[1] <= t2 and (x[0] < l2 or x[1] < t2):
-                    who = self.author.get((mask2, c, x[0], x[1]), self.cur)
+                    who = self.authors.get((mask2, c, x[0], x[1]), frozenset({self.cur}))
                     break
-            self.note("G6", who)
         elif why == "G7":
-            self.note("G7", self.best_author)
+            who = self.best_authors
+        if who:
+            kind = self.classify(who)
+            self.prov[why][kind] += 1
+            if kind != "own":
+                self.foreign = True
         return why
-
-    def note(self, unit, who):
-        if who is not None and who != self.cur:
-            self.cross[unit] += 1
-            self.foreign = True
-        else:
-            self.own[unit] += 1
 
     def remember(self, mask, last, length, t):
         super().remember(mask, last, length, t)
         if [length, t] in self.memo[(mask, last)]:     # appended now: an equal entry is replaced
-            self.author[(mask, last, length, t)] = self.cur
+            self.authors[(mask, last, length, t)] = self.mine()
 
     def attempt(self, rng, budget):
-        self.first, self.foreign = True, False
+        self.first, self.foreign, self.start = True, False, frozenset()
         return super().attempt(rng, budget)
 
     def record(self, walk, length):
@@ -98,8 +114,9 @@ class Traced(P.Agent):
         super().record(walk, length)
         if better:
             self.improvements += 1
-            self.composite += 1 if self.foreign else 0
-            self.best_author = self.cur
+            self.built_on_others += 1 if self.foreign else 0
+            self.joint_tours += 1 if len(self.mine()) >= 2 else 0
+            self.best_authors = self.mine()
 
     def run(self, budget, opt):
         i = 0
@@ -155,15 +172,16 @@ def run(arm, seed, budget, k, width=750):
         ag = Traced("A4", seed, D, A, B, PAIRS, N, k).run(budget, opt)
         out.update({"evals": ag.evals, "attempts": ag.attempts, "feasible": ag.feasible,
                     "first_feasible": ag.first_feasible, "best": ag.incumbent, "curve": ag.curve,
-                    "exclusions": ag.excl, "cross": ag.cross, "own": ag.own,
-                    "improvements": ag.improvements, "composite": ag.composite})
+                    "exclusions": ag.excl, "provenance": ag.prov,
+                    "improvements": ag.improvements, "built_on_others": ag.built_on_others,
+                    "joint_tours": ag.joint_tours})
     else:
         agents, total, first, curve, best = isolated(seed, k, budget, D, A, B, PAIRS, N, opt)
         out.update({"evals": total, "attempts": sum(a.attempts for a in agents),
                     "feasible": sum(a.feasible for a in agents), "first_feasible": first,
                     "best": best, "curve": curve,
                     "exclusions": {u: sum(a.excl[u] for a in agents) for u in agents[0].excl},
-                    "cross": {"G6": 0, "G7": 0}, "improvements": len(curve), "composite": 0})
+                    "improvements": len(curve), "built_on_others": 0, "joint_tours": 0})
     best = out["best"]
     out["gap_permille"] = None if best is None or not opt else (best - opt) * 1000 // opt
     return out

@@ -140,10 +140,12 @@ The hypotheses, the variants, the seeds and the acceptance tests are unchanged.
 **H4b.** At the same k and budget, sharing ends with a smaller gap than isolation. *Test:* for each k, a two-sided sign test on the paired gaps at the budget over seeds 1–20, ties dropped, α = 0.05. *Against:* at neither k does A4 end with the smaller gap significantly more often. If A4-iso ends with the smaller gap significantly more often at either k, that is reported as evidence that sharing narrows the search.
 
 **Two measures of provenance**, described and not tested. `parallel.py` runs A4 again with the author of every unit of G6 and G7 kept beside it; the tracing adds bookkeeping only, and the result of each traced run must equal that of the main batch in its best tour, its curve and its first feasible tour (an acceptance check, 40 runs).
-- *Cross exclusions:* the share of exclusions by G6 and G7 justified by a unit that another constructor published, a dominating prefix or the incumbent.
-- *Composite improvements:* the share of improvements of the incumbent made in an attempt that used such an exclusion or started from a prefix of another constructor's incumbent.
+- *Cross exclusions:* the share of exclusions by G6 and G7 justified by a unit that another constructor published, a dominating prefix or the incumbent. *(Refined in the note below.)*
+- *Composite improvements:* the share of improvements of the incumbent made in an attempt that used such an exclusion or started from a prefix of another constructor's incumbent. *(Refined in the note below.)*
 
 The hypotheses H1–H5 and H-W, the other variants and their runs are unchanged.
+
+*Note on the measures of provenance (4 December 2026, after 6 traced runs, before the other 34).* A third review pointed out that a unit is not simply "published by a constructor": its evidence may come from the attempts of several. The tracing now keeps for every recorded prefix the set of constructors whose attempts its evidence comes from (the one that wrote it and, when its attempt started from a prefix of the incumbent, the authors of that incumbent), and for the incumbent the set of the attempt that found it. The exclusions of G6 and G7 are counted by the kind of the unit behind them: *own*, *another's*, or *joint* (two authors or more). The improvements of the incumbent are counted as built on others (the attempt used another's or a joint unit, or started from another's incumbent) and as joint tours (the tour itself has two authors or more). The six traced runs made before this note are run again; the runs of A4-iso are not affected. The traced run of seed 1, k = 3, again equals that of the main batch.
 
 ## 10. Files
 
