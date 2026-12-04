@@ -60,7 +60,7 @@ The abstractions of `tsp-zero` without the windows: `draw`, `construct_1 … con
 - the yield of the planar anomaly, with the cost of `embed` counted as its masking depth;
 - the replay result.
 
-The gap between T1 and T2 measures what the one-dimensional representation erases, and the gap between T2 and T3 what recognition gives back. The analysis is done by `scripts/zero.py`, written and committed with this file before any run.
+The gap between T1 and T2 measures what the one-dimensional representation erases, and the gap between T2 and T3 what recognition gives back. *(Reading of 4 December 2026, before any run: the gap between T2 and T3 isolates what recognition gives back, since both arms hold the same matrix. The gap between T1 and T2 mixes two effects, the information that the coordinates carry and the rounded matrix lacks, and the low cost of recognizing the plane from coordinates; it bounds what the representation costs from above, and is reported as such. In T4 and T5 the control is the yield of `embed` over the four-point check G9 on the same matrix, as the paragraph on the yield above already defines it. The runs and the decision rules are unchanged.)* The analysis is done by `scripts/zero.py`, written and committed with this file before any run.
 
 ## 6. Runs and budgets
 

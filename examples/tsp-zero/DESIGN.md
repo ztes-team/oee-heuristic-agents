@@ -127,6 +127,8 @@ No certified exclusion removed the optimal tour (the gate of the plan, first par
 
 The hypotheses, the variants, the seeds and the acceptance tests are unchanged.
 
+**Note on Proposition 2 (4 December 2026, during the main runs; no change to them).** Version 10_6 of the paper states Proposition 2 with one order, fixed before the first exclusion of a symmetry or a dominance, under which the witness of each such exclusion is strictly smaller. This example has no exclusion by symmetry. The dominance G6 meets the condition with an order fixed in its definition: tours are compared by the pairs of length so far and arrival time at each position, read from the end back. A prefix replaced by one that is no longer and no later, and strictly shorter or earlier, gives a tour that is no longer and strictly smaller in that order. H1 is read accordingly: a dominance may exclude the known optimal tour, only for a tour at least as good, which is why the check of the optimum in `prototype.py` does not count G6.
+
 ## 10. Files
 
 ```

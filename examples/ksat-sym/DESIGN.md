@@ -1,6 +1,6 @@
 # ksat-sym: symmetry in k-SAT: design (step 0, preregistered)
 
-*Companion paper: Observable, Governable, Cooperative (v10, §6.3, Proposition 3, Table 7, Figure 3). Builds on [`ksat`](../ksat/DESIGN.md), whose abstractions it keeps unchanged; the general units come from the [library](../../library/README.md). Status: preregistered. The hypotheses, measures and analysis below were written before any run; the commit that adds this file is tagged, and results are compared with what is written here.*
+*Companion paper: Observable, Governable, Cooperative (v10, §6.3, Proposition 3, Table 7, Figure 3). Builds on [`ksat`](../ksat/DESIGN.md), whose abstractions it keeps unchanged; the general units come from the [library](../../library/README.md). Status: preregistered. The hypotheses, measures and analysis below were written before any run; the commit that adds this file is tagged, and results are compared with what is written here. Amended once, before any run (Amendment 1).*
 
 **What this example adds.** One anomaly, symmetry, recognized during the run and built upon. The pigeonhole formulas PHP(n+1, n) need refutations of size exponential in n in resolution (Haken 1985), and with a rule of symmetry they have short proofs (Krishnamurthy 1985; Urquhart 1999). They are the cleanest case in which the discovery of an anomaly changes how the work grows. The agents start from the clause abstractions of `ksat` with no knowledge of the symmetry. A permutation is admitted only with its check. Every clause built upon it carries the permutation that justifies it, and replay checks the permutation again. A masking ladder separates the cost of recognizing the symmetry from the work after it.
 
@@ -98,17 +98,35 @@ The OEE runs of `ksat` take 26–51 times as long as its native runs of the same
 - every record replays in full;
 - the copies of the library in `lib.py` equal `library/general.py`.
 
+## Amendment 1 (4 December 2026, after a review of the paper, before any run)
+
+No system of this example has been written or run; the commit log shows it. A review of the paper found that two statements of §2 are true of one clause at a time but not of several together, and that the comparisons of the masking ladder mix formulas. The changes below were decided on that reading alone, with no result of this example.
+
+1. *Orbit clauses need the premises of their source.* §2 says that σ(C) is implied by F because F is invariant under σ and F implies C. That holds only for a clause derived from F alone. In V4 a clause may be learned with the help of breaking clauses B; it is implied by F ∧ B, and σ(C) need not be. On F = (x ∨ y) ∧ (¬x ∨ ¬y), the exchange σ of x and y maps F onto itself, and the breaking clause x keeps the model x = 1, y = 0. From F and x the solver learns ¬y, whose image ¬x gives, with x, the empty clause: a false UNSAT on a satisfiable formula. Therefore `learn` records with each learned clause the breaking clauses among its premises (none when it is derived from F, earlier learned clauses of that kind and orbit clauses). The criterion of `orbit` admits σ(C) only if C uses no breaking clause, or if σ maps the breaking clauses it uses onto themselves. The premises are in the record, so replay checks the condition again.
+2. *One order for all breaking clauses.* §2 says that every assignment a breaking clause excludes has an image under an admitted permutation that it does not exclude. That holds for one clause; two clauses justified relative to different orders can together exclude a whole orbit. Therefore every breaking clause is a lex-leader clause relative to one order of the variables, which `breaking` admits as an event before its first clause and every breaking clause names: the order of the variable indices of the formula as given, renamed ones at M1 and M2. The order is not changed within a run. The least model in that order is then excluded by no breaking clause (Proposition 2 of the paper, v10_6; Bogaerts et al. 2023).
+3. *At least one model.* On PHP(n, n) the clauses built upon a symmetry keep at least one model, not all of them; §1 and the runs "models kept" are read in that sense. The acceptance test of §8 already says "keep a model".
+4. *A second negative control, V6.* V4 with orbit clauses admitted without the condition of point 1, on PHP(n, n), n = 3 to 8: 6 runs. Its verdict can become a false UNSAT, and replay under the true criterion refuses the first orbit clause whose source uses a breaking clause and names its event. It is judged as V5 is.
+5. *Every yield on one formula.* The decisions of `decide` can depend on the names of the variables, so renaming can change the work of V1 as well. V1 therefore also runs at M1 and M2, on the same renamed formulas (2 levels × 6 sizes × 5 seeds = 60 runs), and every yield compares runs on one formula. M2 adds clauses and so changes the formula: it is a separate experiment, compared with V1 on its own formula. H-M is judged on M0 and M1; M2 is reported apart.
+6. *Stops by cause.* A run that stops is recorded with its cause, more than 50,000 conflicts or more than two hours, and Table 7 marks the cause.
+7. *Three quantities apart.* The cost of finding the witness (W_ρ), the length of the refutation and the work of the solver are reported in separate columns. Proposition 3 of the paper speaks only of the second.
+8. *Proposition 3(b) is checked here.* `php_res_sym.py` writes a refutation of PHP(n+1, n) in resolution with the global rule of symmetry and checks it step by step for n ≤ 10: n(n+1)(n+2)/3 resolution steps and n(n+1)/2 symmetry steps, each a transposition of two pigeons. It replaces the attribution of short proofs in the opening paragraph: the rule is Krishnamurthy's (1985), the refutation for this clause set is that of Proposition 3, and Urquhart (1999) studies the global and local forms of the rule.
+9. *Acceptance tests added* to `tests/test_ksat_sym.py`: on the formula of point 1, the orbit clause of ¬y is refused, and with the condition removed the verdict is a false UNSAT; a breaking clause that names an order other than the admitted one is refused; V6 is refused on replay and the refusal names its event. `tests/test_php_res_sym.py` runs the checker of point 8 and the formula of point 1 now.
+
+The hypotheses H6–H8 and the budget are unchanged. With V6 and the runs of V1 at M1 and M2, §7 has 66 runs more.
+
 ## 9. Files
 
 ```
 php43/ … php98/                  PHP(n+1, n) systems, n = 3 to 8, as ksat/php43
 php33/ … php88/                  PHP(n, n) systems, n = 3 to 8
 masked/                          the M1 and M2 systems, written by scripts/ksat_system.py from a renaming seed
+php_res_sym.py                   the refutation of Proposition 3(b), checked step by step (Amendment 1)
 lib.py                           the helpers of ksat, the checks of symmetry, orbit and breaking, and, between markers, the copies of G1, G12, G14
 ```
 
 ## References
 
+- Bogaerts, B.; Gocht, S.; McCreesh, C.; Nordström, J. Certified dominance and symmetry breaking for combinatorial optimisation. *Journal of Artificial Intelligence Research* 2023, 77, 1539–1589.
 - Crawford, J.M.; Ginsberg, M.L.; Luks, E.M.; Roy, A. Symmetry-breaking predicates for search problems. *KR'96*, 148–159.
 - Darga, P.T.; Liffiton, M.H.; Sakallah, K.A.; Markov, I.L. Exploiting structure in symmetry detection for CNF. *DAC 2004*, 530–534.
 - Devriendt, J.; Bogaerts, B.; Bruynooghe, M. Symmetric explanation learning: effective dynamic symmetry handling for SAT. *SAT 2017*, 83–100.

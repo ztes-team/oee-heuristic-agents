@@ -66,13 +66,14 @@ The runs of L0 on the TSP are those of A3 in `tsp-zero`, with the same seeds; th
 
 - **H9.** In L1 no exclusion removes the known optimum or a model of PHP(n, n), whatever the model proposes (Proposition 2). *Against:* any such exclusion. As in `tsp-zero`, it is an error of the implementation, and it is handled as one. In L2 this can happen; every case is reported with the proposal that caused it. If the model proposes no exclusion that fails its check, the second part of H9 is untested, and that is reported, not repaired.
 - **H10.** The share of the model's exclusions and permutations that pass their check is lower in L3 than in L1: recognition by a language model has a masking depth of its own. *Test:* the pooled share over the formulas, and separately over the TSP instances. *Against:* a pooled share over the formulas in L3 at least that in L1.
-- **H11.** L1 does better than L0 only where the model proposes a unit that the library lacks, and L4 does no better than L0. *Test:* on the TSP instances, sign tests of L1 against L0 and of L4 against L0 on the evaluations to a gap of 1 % at each width (two-sided, α = 0.05). The widths are split by whether the model proposed an admitted unit outside the library. On the formulas, the judged invocations of L1 and L0 are compared. *Against:* L1 significantly better at a width where the model proposed nothing outside the library; or L4 significantly better than L0 at any width.
+- **H11.** L1 does better than L0 only where the model proposes a unit that the library lacks, and L4 does no better than L0. *Test:* on the TSP instances, sign tests of L1 against L0 and of L4 against L0 on the evaluations to a gap of 1 % at each width (two-sided, α = 0.05). The widths are split by whether the model proposed an admitted unit outside the library. On the formulas, the judged invocations of L1 and L0 are compared. *Against:* L1 significantly better at a width where the model proposed nothing outside the library; or L4 significantly better than L0 at any width. *(Amended 4 December 2026, before any run; see Amendment 1.)*
 
 ## 6. Measures
 
 - the proposals by kind, and the share that parse;
 - the share certified, the share empirical and the share refused;
 - the share that rediscover a unit of the library (matched by G-number), and the share outside it;
+- for each rediscovered unit, the evaluations or conflicts at which it is admitted in L1, against those at which the library's own recognizer admits it in L0 (Amendment 1);
 - the yield of each arm (Definition 5 of the paper), with the model's calls counted apart from W;
 - the runs of L2 that lose the optimum or return a false UNSAT;
 - the tokens and the time of the model's calls;
@@ -99,6 +100,10 @@ The budgets are those of `tsp-zero` and `ksat-sym`. N4 is run after N2 and N3 ha
 - a malformed item is refused and appends nothing; an unparsable response yields no proposals;
 - the placebo proposals of L4 are a function of their recorded seed;
 - the copies of the library in `lib.py` equal `library/general.py`.
+
+## Amendment 1 (4 December 2026, after a review of the paper, before any run)
+
+No call to a model has been made for this example. A review of the paper noted that H11 misses one way in which a model can help: by proposing a unit that the library has, earlier or at lower cost than the library's own recognizer. H11 now reads: *L1 does better than L0 only where the model proposes a unit that the library lacks, or one that the library has, earlier or at lower cost than the library's own recognizer; L4 does no better than L0.* In its test the widths and formulas are split three ways: the model proposed an admitted unit outside the library; it proposed only units of the library, at least one admitted earlier than in L0; neither. *Against:* L1 significantly better where the model did neither. One measure is added (§6): for each rediscovered unit, the evaluations or conflicts at which it is admitted in L1 against those at which the library's recognizer admits it in L0. H9 is read as in the paper: some optimal tour and some model of PHP(n, n) survive every exclusion in L1. The prompts, arms, calls and budget are unchanged.
 
 ## 9. Files
 
