@@ -106,6 +106,27 @@ All variants of a set run at one budget of evaluations, fixed in a pilot (A0 and
 - every record replays in full, and the first divergence would name the event;
 - the copies of the library in `lib.py` equal `library/general.py`.
 
+## Amendment 1 (4 December 2026, after the pilot, before the main runs)
+
+**The pilot.** The pilot of §8 ran A0 and A1 on seeds 1–3, at one million evaluations each, in a native prototype (`prototype.py`, results in `pilot/pilot_A0_A1_seeds1-3.json`):
+
+| Variant | Seed | Feasible tours | First feasible (evaluations) | Best | Gap to 3,415 |
+|---|---|---|---|---|---|
+| A0 | 1, 2, 3 | 0, 0, 0 (of about 250,000 attempts each) | — | — | — |
+| A1 | 1 | 11 | 826 | 3,923 | 14.8 % |
+| A1 | 2 | 7 | 130 | 4,006 | 17.3 % |
+| A1 | 3 | 5 | 50 | 4,161 | 21.8 % |
+
+No certified exclusion removed the optimal tour (the gate of the plan, first part). Almost all exclusions came from precedence (G4) and from a city that can no longer be reached in time by any path (built upon G5 by derivation); G3 and the direct form of G5 never fired, and G7 rarely, because the incumbents were weak.
+
+**What changes, and why.** Three decisions of the co-authors, taken on the pilot:
+
+1. *Where the runs execute.* One million evaluations would be about a million events per run if each added city were an event, which ZTES cannot run 480 times. All runs of §8 therefore execute natively. In addition, seeds 1–3 of every variant run in ZTES at a small budget, fixed when the example is written. They must agree with the native runs event for event, and every record must replay. This is the rule that `ksat-sym` already follows for its native curves.
+2. *The target.* No run of the pilot reached a gap of 1 %, so the evaluations to that gap would be censored in every run. They are replaced by the evaluations to the first feasible tour, for the yield of H-W and for H4, and by the gap at the budget, for H2 and H3. The evaluations to a gap of 1 % are still reported, as a description, with their censoring.
+3. *The budget.* One million evaluations per run, for every variant (open question Q11). A1 was still improving at that budget.
+
+The hypotheses, the variants, the seeds and the acceptance tests are unchanged.
+
 ## 10. Files
 
 ```
@@ -121,6 +142,8 @@ abstractions/mine/               [ω] an empirical unit with its support   [τ] 
 abstractions/incumbent/          [ω] the best feasible tour   [τ] equal to its definition
 abstractions/agent/              [ω] activation or retirement   [τ] support above threshold; no uncertified exclusion
 abstractions/kpi/                [ω] indicators   [τ] each equal to its definition
+prototype.py                     the native agents (Amendment 1); not executed by ZTES
+pilot/                           the results of the pilot
 ```
 
 ## References
