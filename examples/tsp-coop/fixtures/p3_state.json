@@ -1,0 +1,689 @@
+{
+  "schema": "tsp-coop/P3/1",
+  "id": "ftv38-w750-c11-city10-city22",
+  "status": {
+    "kind": "control reconstruction",
+    "source": "native independent arithmetic",
+    "ztes_replay": "open",
+    "frequency_in_RR_or_PR": "unmeasured"
+  },
+  "model": {
+    "repository": "ztes-team/oee-heuristic-agents",
+    "revision": "712d56087c45c13f2489afdc81974633c4cc74d5",
+    "model_id": "ftv38.w750.prec10.static-in-v2",
+    "system_file": "inputs/system.json",
+    "family_file": "inputs/family.json",
+    "sha256": {
+      "inputs/system.json": "f392123cc52ee2ac70998edece79613a25db5a058858966859157f268e393be2",
+      "inputs/family.json": "810179c7794059354964a471616fc19714d590cf4090058b81ac89c54444f39c"
+    },
+    "width": 750,
+    "depot": 0,
+    "city_labels": "0..38",
+    "service_duration": 0,
+    "waiting": "allowed, free; t'=max(A[c],t+D[last][c])",
+    "precedence": "transitive closure of the ten input pairs"
+  },
+  "scope": "One frozen decision, at the stage where two city reports are made available by the test harness. No scheduling arm or historical run seed asserted.",
+  "state": {
+    "constructor": 1,
+    "attempt": "local-fixture-1",
+    "decision_index": 30,
+    "index_convention": "1-based city-extension decision; 29 previous extensions from depot; synthetic fixture coordinates",
+    "prefix": [
+      0,
+      9,
+      37,
+      5,
+      8,
+      17,
+      32,
+      29,
+      16,
+      21,
+      13,
+      26,
+      4,
+      7,
+      31,
+      33,
+      1,
+      14,
+      24,
+      20,
+      15,
+      38,
+      34,
+      19,
+      28,
+      6,
+      30,
+      23,
+      12,
+      11
+    ],
+    "visited": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      23,
+      24,
+      26,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      37,
+      38
+    ],
+    "visited_mask_hex": "0x67f5bbfbf3",
+    "remaining": [
+      2,
+      3,
+      10,
+      18,
+      22,
+      25,
+      27,
+      35,
+      36
+    ],
+    "last": 11,
+    "length": 3319,
+    "time": 3601,
+    "earlier_feasible_tours": [
+      {
+        "id": "warm-start",
+        "walk": [
+          0,
+          9,
+          37,
+          5,
+          8,
+          17,
+          32,
+          29,
+          16,
+          21,
+          13,
+          26,
+          4,
+          7,
+          31,
+          33,
+          1,
+          14,
+          24,
+          20,
+          15,
+          38,
+          34,
+          19,
+          28,
+          6,
+          30,
+          23,
+          12,
+          11,
+          18,
+          27,
+          22,
+          2,
+          25,
+          10,
+          3,
+          36,
+          35
+        ],
+        "cost": 4825,
+        "return_time": 5200,
+        "source": "width-250 reference checked under width 750; registered as incumbent only"
+      },
+      {
+        "id": "U3786",
+        "walk": [
+          0,
+          29,
+          9,
+          5,
+          37,
+          8,
+          16,
+          17,
+          13,
+          21,
+          26,
+          32,
+          33,
+          1,
+          4,
+          7,
+          14,
+          20,
+          24,
+          31,
+          15,
+          38,
+          34,
+          6,
+          12,
+          11,
+          19,
+          28,
+          27,
+          30,
+          22,
+          23,
+          25,
+          18,
+          2,
+          3,
+          36,
+          10,
+          35
+        ],
+        "cost": 3786,
+        "return_time": 5173,
+        "source": "width-750 reference with entries at positions 20 and 22 exchanged (positions are zero-based)"
+      }
+    ],
+    "active_incumbent": "U3786",
+    "dominance_memory": {
+      "version": "G6-strict",
+      "initial": "empty",
+      "build_order": [
+        "U3786",
+        "decision-prefix"
+      ],
+      "entries": "Insert all non-depot prefixes of each walk in length order (starting at 2 cities, up to the full listed walk, no return to 0). Pareto-prune by (visited mask,last), retain minimum nondominated (length,time). Equal entries are identical for this test.",
+      "other_entries": [],
+      "hits_at_opening": []
+    },
+    "earlier_city_cache": [],
+    "active_rules": [
+      "G3",
+      "G4",
+      "G5",
+      "G5d",
+      "G6",
+      "G7"
+    ],
+    "empirical_weights": "inactive; all eligible city weights = 1",
+    "candidate_order": "increasing numeric city ID",
+    "cutoff": "G7 excludes if L >= verified U",
+    "constructor_reads_before_opening": [],
+    "previous_decision": "accepted city 11 after city 12",
+    "local_event_order": [
+      "previous decision by constructor 1",
+      "open P3",
+      "publish report-10",
+      "publish report-22",
+      "read visible reports and C2 draw; close P3"
+    ],
+    "preselected_city_reports": [
+      "report-10",
+      "report-22"
+    ]
+  },
+  "draw": {
+    "primary": {
+      "mode": "recorded boundary test vector",
+      "nominal": "9/10",
+      "r_uint64_decimal": "16602069666338596454",
+      "r_hex": "e666666666666666",
+      "construction": "floor(9*2^64/10); exactly specified integer input, not obtained from a historical seed"
+    },
+    "sha256_compatibility": {
+      "mode": "second reproducible C2 test input; not a historical seed",
+      "key": [
+        68684,
+        "construct",
+        1,
+        30,
+        0
+      ],
+      "encoding": "UTF-8 compact JSON array, no BOM or trailing newline; first eight digest bytes big-endian",
+      "sha256": "e6670cb0b6b81f356993a9896f173c9651d447a05222f3005c73e38dfcb7a83f",
+      "r_uint64_decimal": "16602252504443920181",
+      "r_hex": "e6670cb0b6b81f35"
+    },
+    "selection": "return first k in increasing candidate order for which r*W < 2^64*cumulative_weight[k]"
+  },
+  "opening": [
+    {
+      "city": 2,
+      "length_after": 3443,
+      "time_after": 3987,
+      "baseline_bound": 3705,
+      "baseline_vetoes": [],
+      "g5d_unreachable": []
+    },
+    {
+      "city": 3,
+      "length_after": 3426,
+      "time_after": 4544,
+      "baseline_bound": 3710,
+      "baseline_vetoes": [
+        "G5d"
+      ],
+      "g5d_unreachable": [
+        2,
+        18,
+        27
+      ]
+    },
+    {
+      "city": 10,
+      "length_after": 3394,
+      "time_after": 4513,
+      "baseline_bound": 3646,
+      "baseline_vetoes": [
+        "G4",
+        "G5d"
+      ],
+      "g5d_unreachable": [
+        2,
+        18,
+        27
+      ]
+    },
+    {
+      "city": 18,
+      "length_after": 3387,
+      "time_after": 3762,
+      "baseline_bound": 3680,
+      "baseline_vetoes": [],
+      "g5d_unreachable": []
+    },
+    {
+      "city": 22,
+      "length_after": 3455,
+      "time_after": 3737,
+      "baseline_bound": 3738,
+      "baseline_vetoes": [],
+      "g5d_unreachable": []
+    },
+    {
+      "city": 25,
+      "length_after": 3501,
+      "time_after": 3783,
+      "baseline_bound": 3755,
+      "baseline_vetoes": [
+        "G4"
+      ],
+      "g5d_unreachable": []
+    },
+    {
+      "city": 27,
+      "length_after": 3419,
+      "time_after": 3701,
+      "baseline_bound": 3699,
+      "baseline_vetoes": [],
+      "g5d_unreachable": []
+    },
+    {
+      "city": 35,
+      "length_after": 3454,
+      "time_after": 5036,
+      "baseline_bound": 3727,
+      "baseline_vetoes": [
+        "G5d"
+      ],
+      "g5d_unreachable": [
+        2,
+        10,
+        18,
+        22,
+        25,
+        27,
+        36
+      ]
+    },
+    {
+      "city": 36,
+      "length_after": 3487,
+      "time_after": 4737,
+      "baseline_bound": 3719,
+      "baseline_vetoes": [
+        "G4",
+        "G5d"
+      ],
+      "g5d_unreachable": [
+        2,
+        18,
+        22,
+        27
+      ]
+    }
+  ],
+  "reports": [
+    {
+      "id": "report-10",
+      "producer_city": 10,
+      "requested_for_constructor": 1,
+      "visibility": "fresh on this decision",
+      "members": [
+        {
+          "candidate": 2,
+          "remaining": [
+            3,
+            10,
+            18,
+            22,
+            25,
+            27,
+            35,
+            36
+          ],
+          "city": 10,
+          "previous_value": 48,
+          "new_value": 132,
+          "delta": 84,
+          "allowed_predecessors": [
+            2,
+            3,
+            18,
+            22,
+            25,
+            27,
+            36
+          ],
+          "minimizing_predecessors": [
+            18
+          ]
+        },
+        {
+          "candidate": 18,
+          "remaining": [
+            2,
+            3,
+            10,
+            22,
+            25,
+            27,
+            35,
+            36
+          ],
+          "city": 10,
+          "previous_value": 48,
+          "new_value": 132,
+          "delta": 84,
+          "allowed_predecessors": [
+            2,
+            3,
+            18,
+            22,
+            25,
+            27,
+            36
+          ],
+          "minimizing_predecessors": [
+            18
+          ]
+        },
+        {
+          "candidate": 22,
+          "remaining": [
+            2,
+            3,
+            10,
+            18,
+            25,
+            27,
+            35,
+            36
+          ],
+          "city": 10,
+          "previous_value": 48,
+          "new_value": 132,
+          "delta": 84,
+          "allowed_predecessors": [
+            2,
+            3,
+            18,
+            22,
+            25,
+            27,
+            36
+          ],
+          "minimizing_predecessors": [
+            18
+          ]
+        },
+        {
+          "candidate": 27,
+          "remaining": [
+            2,
+            3,
+            10,
+            18,
+            22,
+            25,
+            35,
+            36
+          ],
+          "city": 10,
+          "previous_value": 48,
+          "new_value": 132,
+          "delta": 84,
+          "allowed_predecessors": [
+            2,
+            3,
+            18,
+            22,
+            25,
+            27,
+            36
+          ],
+          "minimizing_predecessors": [
+            18
+          ]
+        }
+      ]
+    },
+    {
+      "id": "report-22",
+      "producer_city": 22,
+      "requested_for_constructor": 1,
+      "visibility": "fresh on this decision",
+      "members": [
+        {
+          "candidate": 2,
+          "remaining": [
+            3,
+            10,
+            18,
+            22,
+            25,
+            27,
+            35,
+            36
+          ],
+          "city": 22,
+          "previous_value": 17,
+          "new_value": 36,
+          "delta": 19,
+          "allowed_predecessors": [
+            2,
+            3,
+            18,
+            27
+          ],
+          "minimizing_predecessors": [
+            27
+          ]
+        },
+        {
+          "candidate": 18,
+          "remaining": [
+            2,
+            3,
+            10,
+            22,
+            25,
+            27,
+            35,
+            36
+          ],
+          "city": 22,
+          "previous_value": 17,
+          "new_value": 36,
+          "delta": 19,
+          "allowed_predecessors": [
+            2,
+            3,
+            18,
+            27
+          ],
+          "minimizing_predecessors": [
+            27
+          ]
+        },
+        {
+          "candidate": 27,
+          "remaining": [
+            2,
+            3,
+            10,
+            18,
+            22,
+            25,
+            35,
+            36
+          ],
+          "city": 22,
+          "previous_value": 17,
+          "new_value": 36,
+          "delta": 19,
+          "allowed_predecessors": [
+            2,
+            3,
+            18,
+            27
+          ],
+          "minimizing_predecessors": [
+            27
+          ]
+        }
+      ]
+    }
+  ],
+  "expected": {
+    "bound_column_order": [
+      2,
+      18,
+      22,
+      27
+    ],
+    "arms": [
+      {
+        "visible": [],
+        "bounds": [
+          3705,
+          3680,
+          3738,
+          3699
+        ],
+        "eligible": [
+          2,
+          18,
+          22,
+          27
+        ],
+        "proposal": 27,
+        "accepted": 27
+      },
+      {
+        "visible": [
+          "report-10"
+        ],
+        "bounds": [
+          3789,
+          3764,
+          3822,
+          3783
+        ],
+        "eligible": [
+          18,
+          27
+        ],
+        "proposal": 27,
+        "accepted": 27
+      },
+      {
+        "visible": [
+          "report-22"
+        ],
+        "bounds": [
+          3724,
+          3699,
+          3738,
+          3718
+        ],
+        "eligible": [
+          2,
+          18,
+          22,
+          27
+        ],
+        "proposal": 27,
+        "accepted": 27
+      },
+      {
+        "visible": [
+          "report-10",
+          "report-22"
+        ],
+        "bounds": [
+          3808,
+          3783,
+          3822,
+          3802
+        ],
+        "eligible": [
+          18
+        ],
+        "proposal": 18,
+        "accepted": 18
+      }
+    ],
+    "joint_changed_decisions": 1,
+    "forced_ends": 0,
+    "negative_controls": {
+      "only_two_cells_for_candidate_27": {
+        "eligible": [
+          2,
+          18,
+          22
+        ],
+        "accepted": 22
+      },
+      "initial_incumbent_4825_instead": {
+        "expected_accepted": [
+          27,
+          27,
+          27,
+          27
+        ]
+      }
+    }
+  }
+}

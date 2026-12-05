@@ -1,0 +1,30 @@
+{
+ "note": "Code, inputs and designs of the pilot of 5 December 2026; pilot.py refuses to run if any file differs.",
+ "files": {
+  "designs/ksat-sym-Amendment-2-DRAFT.md": "0df39d82bb5c2e3da7b97136e2c0efe15be5119010ef396ad9abc2979a8582de",
+  "designs/protocol-common-DRAFT.md": "b388a68baf0f0b20ad86d5854776c2dded9403ded5ba49433ba5e86f3a151c88",
+  "designs/tsp-anomaly-DESIGN-draft.md": "4cf77a823b7f6b72c8f458dc1e112f6d866069d4e9a872ddc3b9d1ed351006f6",
+  "designs/tsp-coop-DESIGN-draft.md": "5f34bd817f14c1eb00cd7a20fb336ee4062fbab1c0500df9afb82bbc48556041",
+  "examples/tsp-anomaly/exact.py": "4ea89c720dac692e5e55ce8b12dbaa2fb20b5efcf9f476a5a6445cb762bcb6f4",
+  "examples/tsp-anomaly/family2.json": "fae6fe31d0641589491be122204d232c2bfe0ead0b8a0f3a223c2bd1a0f528bf",
+  "examples/tsp-anomaly/family2.py": "344a40381a0b7b04c5fa6fe8d51b2abbc1684fa42b299657b20cce7b2d70815c",
+  "examples/tsp-anomaly/pilot.py": "b3cf5e27d8358e376ed92591ae73ca5f9260c087e8d992d5a9ed1b1b282337d1",
+  "examples/tsp-coop/fixtures/p3_state.json": "dd2b4833b846452c13f2a2bf06baab3e0b4522a976fc60ab2c8b2cbe0822aea6",
+  "examples/tsp-zero/family.json": "810179c7794059354964a471616fc19714d590cf4090058b81ac89c54444f39c",
+  "examples/tsp-zero/optima.py": "fab4ce24456bdb7d57e3c7fe6d61e8d0a925bf8a992e367d9729b166c2ece8f8",
+  "examples/vns-tw/generate.py": "a0da257024a591a95b4207034720c7cd505f510c4e2b5009a3c16c29061b87f1",
+  "examples/vns-tw/system.json": "f392123cc52ee2ac70998edece79613a25db5a058858966859157f268e393be2",
+  "library/general.py": "17f0c57d424e281f0fb57d5ae6d4ba7b2730280446ddcb03a8eeb1714debbb52",
+  "protocol/__init__.py": "5d2951023da8984b2c5d1dc7d6e11fc6fe3af288d23a45da70b021355e3d7bb2",
+  "protocol/rng.py": "7da7fe5ef0061f8908e7d025d2af364029a04b95eebca1ceafe227c59e7b9875",
+  "protocol/tsp_checker.py": "a6cdbb5cbf4783ffeb3270aa770bae4f50605d5a1f9a9d16faf8cbb03a5eacfd",
+  "protocol/tsp_coop.py": "628dcbce2079407364d5fbfe72a76b3a1e8e18ab7ac5d4eb53e86d4781e5a996",
+  "protocol/tsp_coop_engine.py": "68a05e621d045c760b726dfc4aa1cd75efed457b1326eaee954d3acf7092b1ed",
+  "protocol/tsp_engine.py": "8838f944cc72d0a41407354793635b1c2cf3e5e99e4bb4cbfcca23ffdaebf05f",
+  "protocol/tsp_units.py": "a4ddf251af30c4addc2b342ba73f48323b3cff8cde7d7af1aa5898cd7cfeb20d",
+  "tests/test_protocol.py": "34b4db5b88016850bb5ccc94bdd33f99aeace977a3d9928855acda103e204850",
+  "tests/test_tsp_coop_engine.py": "6fd79e9485d0e9b3df76c0ac701208106ec911f0ac5315251cdd40dd6198f62a",
+  "tests/test_tsp_coop_p3.py": "d6f66f934cdf7975e6afd8e3d694b33517d38838a447ee348bbea1909ce0b794",
+  "tests/test_tsp_engine.py": "42d31400c0277be4277c21a2301f93678bec77273c594606533ef48a9f8ef7a2"
+ }
+}
