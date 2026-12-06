@@ -24,6 +24,27 @@ in its directory, as JSON specifications and one `lib.py` of bounded functions.
 | [`sat4`](examples/sat4/DESIGN.md) | propagation and resolution on two 4-CNF clauses | 6 | 21 | a conflict closes one branch. A checked resolvent is reused after a governed change and forces a literal in the retry. |
 | [`ksat`](examples/ksat/DESIGN.md) | conflict-driven clause learning on any CNF formula, every clause an abstraction: PHP(4,3) and a random 3-CNF with 20 variables | 5 and one per clause (32 and 96 at the end) | 174 and 460 | evolutive consensus: the clauses vote for a model by their own admissions, or the record ends in a checked resolution refutation; every learned clause is brought in as a new abstraction under governance, and an agent changes the decision policy on the evidence of the conflicts; the same history of every lineage under every schedule |
 
+## New experiments of the companion paper
+
+The examples above are those of release 1.0.3. The companion paper adds the following designs and
+studies (section and table numbers of its version 10_20, which may still change; the designs keep the
+numbers of the version they were written for):
+
+| Example | What it is | Status | Companion paper |
+|---|---|---|---|
+| [`library`](library/README.md) | the general units G1–G15 that the agents start from | in use | §4.5, Table 6 |
+| [`tsp-zero`](examples/tsp-zero/DESIGN.md) | agents that start from zero on ftv38 with time windows and precedence | preregistered (68d6e7a), run, analysed | §5.3, §6.3, Table 7, Figure 3 |
+| [`ksat-sym`](examples/ksat-sym/DESIGN.md) | recognition and breaking of the symmetry of PHP(n+1, n) | preregistered, Amendment 1; runs pending | §5.4, §6.4, Proposition 3, Table 9 |
+| [`tsp-repr`](examples/tsp-repr/DESIGN.md) | representation and recognition on eil51 | preregistered; not run | §7.2 |
+| [`llm-propose`](examples/llm-propose/DESIGN.md) | a language model proposes exclusions, orderings and symmetries under the warrant rule | preregistered; not run | §3.4, §7.2 |
+| [`tsp-anomaly`](examples/tsp-anomaly/DESIGN.md) | what a recognized anomaly yields, from zero | frozen with Amendment 1 before the main runs; main runs in progress | to be added |
+| [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when shared knowledge changes a constructor's decision | frozen with Amendment 1 before the main runs; main runs in progress | to be added |
+| [`llm-repair`](examples/llm-repair/DESIGN.md) | a language model proposes where to repair a stuck tour, against random sets through the same machinery | exploratory, not preregistered; run and analysed (192 runs, log of the rounds) | §6.6, Table 11 |
+| [`llm-mfe`](examples/llm-mfe/DESIGN.md) | Map–Filter–Emit over the record, with a language model as one cheap mapper | design, step 0 | §7.2 |
+
+`llm-repair` runs the example `llm-organize` of ZTES Minimal, which needs its external services
+(branch `external-services`, to be released as 0.2.0); the other examples run on ZTES v0.1.2.
+
 ## The two papers
 
 This repository is the executable supplement of two papers.
