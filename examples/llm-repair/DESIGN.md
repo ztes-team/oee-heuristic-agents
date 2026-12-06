@@ -15,8 +15,13 @@ difference between an arm and the control is what the model adds.
 
 ## 1. Instances
 
-Four instances of `llm-organize` (n20-s1, n30-s6, n30-s13, n40-s2, in ZTES Minimal) and the series of
-twenty instances of 30 cities in `instances/series-n30/`, all with optima proved by HiGHS. Optima are
+Random TSPs with time windows and precedence, made by `generator.py`: cities are integer points in a
+square, the distances are rounded and perturbed into an asymmetric matrix, windows of half-width 100
+to 300 are placed around the arrival times of a random reference tour, and three or four precedence
+pairs agree with it. Four instances of `llm-organize` (n20-s1, n30-s6, n30-s13, n40-s2, in ZTES
+Minimal) and the series of twenty instances of 30 cities in `instances/series-n30/` (seeds 101–153,
+the selection rule in `generator.py`), all with optima proved by HiGHS. `generator.py --check`
+regenerates every file of the series from its seed (also `tests/test_llm_repair.py`). Optima are
 read only by `live.py` of ZTES Minimal and by `analysis.py`, never by a specification.
 
 ## 2. Arms
@@ -122,6 +127,7 @@ With a checkout of ZTES Minimal (branch `external-services`) in `$ZTES` and this
 ```
 DESIGN.md, LOG.md       this design and the log of the rounds
 instances/series-n30/   twenty instances of 30 cities with proved optima
+generator.py            the generator of the instances and the selection rule of the series
 jobs/                   the job lists of the rounds
 probe_where.py          the probe of where
 analysis.py             every table of §4 from the records
