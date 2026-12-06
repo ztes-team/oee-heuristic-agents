@@ -74,4 +74,5 @@ number is the same on every host.
 | execution and both replays of every example, medians of three | `python scripts/timings.py` | |
 | CPTL: the native dynamic program, flat samples and checked runs | `python scripts/benchmark_cptl.py` | |
 | ksat: native and checked runs, replay, record size | `python scripts/benchmark_ksat.py` | |
+| §6.6 and Table 11: the exploratory study with a language model as proposer of repairs (`examples/llm-repair`); runs need ZTES Minimal with external services (branch `external-services`) and the keys of a provider, except the control | tables from the archived records: `ZTES=<checkout> python examples/llm-repair/analysis.py ROOT --out examples/llm-repair/results`; runs: `examples/llm-repair/DESIGN.md` §6 | minutes for the tables |
 | the ksat system of any DIMACS formula | `python scripts/ksat_system.py formula.cnf DIR` | |

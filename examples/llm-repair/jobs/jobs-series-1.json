@@ -1,0 +1,522 @@
+[
+ {
+  "name": "n30-s101-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s101.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s101-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s101.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s107-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s107.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s107-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s107.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s108-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s108.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s108-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s108.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s115-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s115.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s115-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s115.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s116-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s116.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s116-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s116.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s117-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s117.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s117-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s117.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s119-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s119.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s119-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s119.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s123-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s123.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s123-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s123.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s124-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s124.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s124-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s124.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s126-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s126.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s126-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s126.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s132-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s132.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s132-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s132.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s137-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s137.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s137-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s137.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s139-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s139.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s139-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s139.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s140-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s140.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s140-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s140.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s145-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s145.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s145-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s145.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s148-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s148.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s148-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s148.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s149-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s149.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s149-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s149.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s150-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s150.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s150-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s150.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s151-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s151.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s151-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s151.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s153-R6-1",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s153.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s153-D6vm-pro-1",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s153.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s101-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s101.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s101-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s101.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s107-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s107.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s107-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s107.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s108-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s108.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s108-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s108.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s115-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s115.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s115-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s115.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s116-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s116.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s116-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s116.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s117-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s117.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s117-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s117.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s119-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s119.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s119-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s119.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s123-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s123.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s123-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s123.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s124-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s124.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s124-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s124.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s126-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s126.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s126-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s126.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s132-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s132.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s132-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s132.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s137-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s137.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s137-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s137.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s139-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s139.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s139-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s139.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s140-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s140.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s140-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s140.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s145-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s145.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s145-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s145.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s148-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s148.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s148-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s148.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s149-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s149.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s149-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s149.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s150-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s150.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s150-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s150.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s151-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s151.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s151-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s151.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s153-R6-2",
+  "arm": "D6v",
+  "instance": "$STUDY/instances/series-n30/n30-s153.json",
+  "provider": "random"
+ },
+ {
+  "name": "n30-s153-D6vm-pro-2",
+  "arm": "D6vm",
+  "instance": "$STUDY/instances/series-n30/n30-s153.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ }
+]

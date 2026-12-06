@@ -7,6 +7,14 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `examples/llm-repair`: an exploratory study, not preregistered, of a language model that proposes
+  where to repair a stuck tour, against random sets through the same machinery (companion paper
+  §6.6, Table 11): the series of twenty instances of 30 cities, the job lists of every round, the
+  probe of where, the analysis that regenerates the tables from the records, the tables and the log
+  of the rounds. It runs the example `llm-organize` of ZTES Minimal (external services, development
+  branch). The preregistered `llm-propose` is a different experiment.
+* `examples/llm-mfe`: the design (step 0) of Map–Filter–Emit over the record, with a language model as
+  one cheap, non-deterministic mapper.
 * The base paper is cited by its preprint on Zenodo, version 6
   (https://doi.org/10.5281/zenodo.24665076), in place of version 4 on Preprints.org, whose DOI is
   not yet active. Section, theorem and table numbers are the same. Changed in the README,

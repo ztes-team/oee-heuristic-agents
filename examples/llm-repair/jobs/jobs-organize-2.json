@@ -1,0 +1,218 @@
+[
+ {
+  "name": "n20-s1-F-2",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-F-3",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-F-4",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-D-2",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-D-3",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-D-4",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-FD-2",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-FD-3",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n20-s1-FD-4",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n20-s1.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-F-2",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-F-3",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-F-4",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-D-2",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-D-3",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-D-4",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-FD-2",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-FD-3",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s13-FD-4",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-F-2",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-F-3",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-F-4",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-D-2",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-D-3",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-D-4",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-FD-2",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-FD-3",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n30-s6-FD-4",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-F-2",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-F-3",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-F-4",
+  "arm": "F",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-D-2",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-D-3",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-D-4",
+  "arm": "D",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-FD-2",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-FD-3",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ },
+ {
+  "name": "n40-s2-FD-4",
+  "arm": "FD",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "model": "gpt-6.2-astra"
+ }
+]

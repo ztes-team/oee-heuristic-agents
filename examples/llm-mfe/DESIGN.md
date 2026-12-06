@@ -1,8 +1,9 @@
 # llm-mfe: Map–Filter–Emit over the record, with a language model as one mapper (design, step 0)
 
 *Status: draft for agreement before any run. Builds on `examples/llm-organize` of ZTES Minimal (the
-repair, the memo, the random control R6, the series of twenty instances of 30 cities) and on the
-lessons of its runs, summarised in §1. Nothing here has been run.*
+repair, the memo, the random control R6) and on the exploratory study [`llm-repair`](../llm-repair/DESIGN.md)
+(the series of twenty instances of 30 cities, the probes, the log of the rounds), summarised in §1.
+Nothing here has been run.*
 
 ## 1. What the runs so far show
 
@@ -94,6 +95,6 @@ A hypothesis that fails is reported as such.
 1. Mappers `windows` and `consensus` in `llm-organize` (ZTES Minimal), with the reduce by votes as an
    abstraction; the stand-in and the random control give pinned records for the tests.
 2. Runs of §4 on the laptop (CPU-bound; tokens negligible).
-3. Analysis script, KPI (§4), the experiment log (`LOG.md`), summaries in this directory, raw records
+3. Analysis script, KPI (§4), an experiment log as in `llm-repair`, summaries in this directory, raw records
    archived with the release.
 4. Then the `patterns` mapper and the spectral features, leave-one-out.

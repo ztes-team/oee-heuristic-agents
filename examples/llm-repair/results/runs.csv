@@ -1,0 +1,193 @@
+round,run,instance,arm,model,rep,final,reference,optimum,gap_pct,calls,repairs,improving_repairs,sets,known_sets,sets_to_opt,tokens,prompt_tokens,cached_tokens,completion_tokens,reasoning_tokens,events,replay
+organize-1,n30-s13-D-1,n30-s13,D,gpt-6.2-astra,1,1122,1122,True,0.0,8,8,5,8,0,5,41573,31221,21686,10352,10026,56,True
+organize-1,n30-s13-F-1,n30-s13,F,gpt-6.2-astra,1,1122,1122,True,0.0,1,0,0,0,0,0,9058,3180,3177,5878,5606,25,True
+organize-1,n30-s13-FD-1,n30-s13,FD,gpt-6.2-astra,1,1122,1122,True,0.0,5,4,2,4,0,1,32384,18525,12392,13859,13518,35,True
+organize-1,n30-s13-Z-1,n30-s13,Z,none,1,1192,1122,False,6.239,0,0,0,0,0,,0,0,0,0,0,34,True
+organize-1,n30-s6-D-1,n30-s6,D,gpt-6.2-astra,1,1369,1346,False,1.709,6,6,4,6,0,,35351,23354,19487,11997,11668,59,True
+organize-1,n30-s6-F-1,n30-s6,F,gpt-6.2-astra,1,1389,1346,False,3.195,1,0,0,0,0,,8933,3184,3181,5749,5618,32,True
+organize-1,n30-s6-FD-1,n30-s6,FD,gpt-6.2-astra,1,1346,1346,True,0.0,3,2,0,2,0,0,22539,10857,9385,11682,11383,32,True
+organize-1,n30-s6-Z-1,n30-s6,Z,none,1,1405,1346,False,4.383,0,0,0,0,0,,0,0,0,0,0,42,True
+organize-1,n40-s2-D-1,n40-s2,D,gpt-6.2-astra,1,1618,1618,True,0.0,4,4,2,4,0,1,31501,25043,15849,6458,6236,60,True
+organize-1,n40-s2-F-1,n40-s2,F,gpt-6.2-astra,1,1635,1618,False,1.051,1,0,0,0,0,,15849,5365,5362,10484,10274,38,True
+organize-1,n40-s2-FD-1,n40-s2,FD,gpt-6.2-astra,1,1618,1618,True,0.0,7,6,3,6,0,3,66597,43074,37060,23523,22998,48,True
+organize-1,n40-s2-Z-1,n40-s2,Z,none,1,1698,1618,False,4.944,0,0,0,0,0,,0,0,0,0,0,50,True
+organize-2,n20-s1-D-2,n20-s1,D,gpt-6.2-astra,2,979,979,True,0.0,4,4,2,4,0,1,18295,8270,4548,10025,9777,42,True
+organize-2,n20-s1-D-3,n20-s1,D,gpt-6.2-astra,3,979,979,True,0.0,4,4,2,4,0,1,17139,8270,7092,8869,8629,42,True
+organize-2,n20-s1-D-4,n20-s1,D,gpt-6.2-astra,4,979,979,True,0.0,5,5,2,5,0,2,19310,10446,8078,8864,8593,44,True
+organize-2,n20-s1-F-2,n20-s1,F,gpt-6.2-astra,2,979,979,True,0.0,1,0,0,0,0,0,6855,1598,0,5257,5021,25,True
+organize-2,n20-s1-F-3,n20-s1,F,gpt-6.2-astra,3,979,979,True,0.0,1,0,0,0,0,0,5516,1598,1595,3918,3693,25,True
+organize-2,n20-s1-F-4,n20-s1,F,gpt-6.2-astra,4,979,979,True,0.0,1,0,0,0,0,0,5072,1598,0,3474,3242,25,True
+organize-2,n20-s1-FD-2,n20-s1,FD,gpt-6.2-astra,2,979,979,True,0.0,3,2,0,2,0,0,15635,5669,4627,9966,9735,29,True
+organize-2,n20-s1-FD-3,n20-s1,FD,gpt-6.2-astra,3,979,979,True,0.0,3,2,0,2,0,0,17419,5669,5124,11750,11324,29,True
+organize-2,n20-s1-FD-4,n20-s1,FD,gpt-6.2-astra,4,979,979,True,0.0,3,2,0,2,0,0,18012,5669,5124,12343,11935,31,True
+organize-2,n30-s13-D-2,n30-s13,D,gpt-6.2-astra,2,1122,1122,True,0.0,8,8,6,8,0,5,42343,31195,21686,11148,10800,56,True
+organize-2,n30-s13-D-3,n30-s13,D,gpt-6.2-astra,3,1122,1122,True,0.0,8,8,6,8,0,5,41704,31248,25485,10456,10130,56,True
+organize-2,n30-s13-D-4,n30-s13,D,gpt-6.2-astra,4,1122,1122,True,0.0,8,8,6,8,0,5,43550,30942,25485,12608,12304,56,True
+organize-2,n30-s13-F-2,n30-s13,F,gpt-6.2-astra,2,1122,1122,True,0.0,1,0,0,0,0,0,8271,3180,0,5091,4967,25,True
+organize-2,n30-s13-F-3,n30-s13,F,gpt-6.2-astra,3,1122,1122,True,0.0,1,0,0,0,0,0,8030,3180,3177,4850,4726,25,True
+organize-2,n30-s13-F-4,n30-s13,F,gpt-6.2-astra,4,1141,1122,False,1.693,1,0,0,0,0,,8216,3180,3177,5036,4911,25,True
+organize-2,n30-s13-FD-2,n30-s13,FD,gpt-6.2-astra,2,1122,1122,True,0.0,3,2,0,2,0,0,22769,10810,9373,11959,11694,29,True
+organize-2,n30-s13-FD-3,n30-s13,FD,gpt-6.2-astra,3,1122,1122,True,0.0,3,2,0,2,0,0,19540,10825,10075,8715,8486,31,True
+organize-2,n30-s13-FD-4,n30-s13,FD,gpt-6.2-astra,4,1122,1122,True,0.0,3,2,0,2,0,0,22403,10825,10816,11578,11308,31,True
+organize-2,n30-s6-D-2,n30-s6,D,gpt-6.2-astra,2,1377,1346,False,2.303,4,4,2,4,0,,22578,15437,9306,7141,6925,53,True
+organize-2,n30-s6-D-3,n30-s6,D,gpt-6.2-astra,3,1346,1346,True,0.0,4,4,2,4,0,1,23617,15479,13116,8138,7915,52,True
+organize-2,n30-s6-D-4,n30-s6,D,gpt-6.2-astra,4,1346,1346,True,0.0,5,5,2,5,0,2,27472,19451,16218,8021,7762,54,True
+organize-2,n30-s6-F-2,n30-s6,F,gpt-6.2-astra,2,1389,1346,False,3.195,1,0,0,0,0,,10153,3184,0,6969,6821,32,True
+organize-2,n30-s6-F-3,n30-s6,F,gpt-6.2-astra,3,1457,1346,False,8.247,1,0,0,0,0,,10310,3184,3181,7126,6949,34,True
+organize-2,n30-s6-F-4,n30-s6,F,gpt-6.2-astra,4,1389,1346,False,3.195,1,0,0,0,0,,11126,3184,3181,7942,7650,34,True
+organize-2,n30-s6-FD-2,n30-s6,FD,gpt-6.2-astra,2,1389,1346,False,3.195,3,2,0,2,0,,26605,10849,9385,15756,15402,32,True
+organize-2,n30-s6-FD-3,n30-s6,FD,gpt-6.2-astra,3,1346,1346,True,0.0,3,2,0,2,0,0,28056,10857,9385,17199,16863,36,True
+organize-2,n30-s6-FD-4,n30-s6,FD,gpt-6.2-astra,4,1389,1346,False,3.195,3,2,0,2,0,,27577,10849,10093,16728,16362,34,True
+organize-2,n40-s2-D-2,n40-s2,D,gpt-6.2-astra,2,1618,1618,True,0.0,5,5,2,5,0,2,39832,31408,21132,8424,8159,62,True
+organize-2,n40-s2-D-3,n40-s2,D,gpt-6.2-astra,3,1698,1618,False,4.944,2,2,0,2,0,,17584,12451,11486,5133,5016,54,True
+organize-2,n40-s2-D-4,n40-s2,D,gpt-6.2-astra,4,1633,1618,False,0.927,4,4,1,4,0,,30806,25024,22052,5782,5581,60,True
+organize-2,n40-s2-F-2,n40-s2,F,gpt-6.2-astra,2,1690,1618,False,4.45,1,0,0,0,0,,16693,5365,0,11328,11066,32,True
+organize-2,n40-s2-F-3,n40-s2,F,gpt-6.2-astra,3,1635,1618,False,1.051,1,0,0,0,0,,14804,5365,5362,9439,9235,40,True
+organize-2,n40-s2-F-4,n40-s2,F,gpt-6.2-astra,4,1670,1618,False,3.214,1,0,0,0,0,,15248,5365,5362,9883,9672,27,True
+organize-2,n40-s2-FD-2,n40-s2,FD,gpt-6.2-astra,2,1635,1618,False,1.051,3,2,0,2,0,,34124,17816,15928,16308,15952,52,True
+organize-2,n40-s2-FD-3,n40-s2,FD,gpt-6.2-astra,3,1684,1618,False,4.079,3,2,0,2,0,,36567,17816,15928,18751,18376,36,True
+organize-2,n40-s2-FD-4,n40-s2,FD,gpt-6.2-astra,4,1635,1618,False,1.051,3,2,0,2,0,,32809,17816,16848,14993,14667,36,True
+organize-3,n20-s1-Fm-1,n20-s1,Fm,gpt-6.2-astra,1,979,979,True,0.0,1,0,0,0,0,0,2658,1598,0,1060,832,32,True
+organize-3,n30-s13-Fm-1,n30-s13,Fm,gpt-6.2-astra,1,1166,1122,False,3.922,1,0,0,0,0,,3817,3180,0,637,560,28,True
+organize-3,n30-s6-D3-1,n30-s6,D3,gpt-6.2-astra,1,1377,1346,False,2.303,6,6,2,6,0,,37717,23446,15510,14271,13900,57,True
+organize-3,n30-s6-D3-2,n30-s6,D3,gpt-6.2-astra,2,1346,1346,True,0.0,4,4,1,4,0,1,22168,15452,13116,6716,6505,52,True
+organize-3,n30-s6-D3-3,n30-s6,D3,gpt-6.2-astra,3,1346,1346,True,0.0,8,8,4,8,0,6,43624,31472,25524,12152,11735,63,True
+organize-3,n30-s6-FD3-1,n30-s6,FD3,gpt-6.2-astra,1,1369,1346,False,1.709,9,8,3,8,0,,59858,34911,24816,24947,24267,54,True
+organize-3,n30-s6-FD3-2,n30-s6,FD3,gpt-6.2-astra,2,1369,1346,False,1.709,8,7,4,7,0,,55451,30795,24895,24656,23990,45,True
+organize-3,n30-s6-FD3-3,n30-s6,FD3,gpt-6.2-astra,3,1369,1346,False,1.709,9,8,3,8,0,,57513,34911,29458,22602,21953,52,True
+organize-3,n30-s6-Fm-1,n30-s6,Fm,gpt-6.2-astra,1,1412,1346,False,4.903,1,0,0,0,0,,4452,3184,3102,1268,1186,38,True
+organize-3,n40-s2-D3-1,n40-s2,D3,gpt-6.2-astra,1,1618,1618,True,0.0,5,5,2,5,0,1,43506,31348,21132,12158,11859,62,True
+organize-3,n40-s2-D3-2,n40-s2,D3,gpt-6.2-astra,2,1618,1618,True,0.0,5,5,2,5,0,1,41755,31396,27335,10359,10071,62,True
+organize-3,n40-s2-D3-3,n40-s2,D3,gpt-6.2-astra,3,1618,1618,True,0.0,6,6,2,6,0,2,48578,37801,32618,10777,10434,64,True
+organize-3,n40-s2-FD3-1,n40-s2,FD3,gpt-6.2-astra,1,1635,1618,False,1.051,4,3,0,3,0,,40652,24116,15849,16536,16141,46,True
+organize-3,n40-s2-FD3-2,n40-s2,FD3,gpt-6.2-astra,2,1635,1618,False,1.051,4,3,0,3,0,,40157,24116,22131,16041,15673,46,True
+organize-3,n40-s2-FD3-3,n40-s2,FD3,gpt-6.2-astra,3,1618,1618,True,0.0,9,8,6,8,0,6,74001,55841,47626,18160,17609,52,True
+organize-3,n40-s2-Fm-1,n40-s2,Fm,gpt-6.2-astra,1,1744,1618,False,7.787,1,0,0,0,0,,6405,5365,5283,1040,944,40,True
+deepseek-1,n20-s1-F-pro-1,n20-s1,F,deepseek-v4-pro,1,1036,979,False,5.822,1,0,0,0,0,,33672,1672,0,32000,32000,34,True
+deepseek-1,n30-s13-D-pro-1,n30-s13,D,deepseek-v4-pro,1,1192,1122,False,6.239,2,2,0,0,0,,39762,7762,3840,32000,32000,38,True
+deepseek-1,n30-s13-D-pro-2,n30-s13,D,deepseek-v4-pro,2,1192,1122,False,6.239,2,2,0,0,0,,39762,7762,7680,32000,32000,38,True
+deepseek-1,n30-s13-D-pro-3,n30-s13,D,deepseek-v4-pro,3,1192,1122,False,6.239,2,2,0,0,0,,39762,7762,7680,32000,32000,38,True
+deepseek-1,n30-s6-D3-pro-1,n30-s6,D3,deepseek-v4-pro,1,1405,1346,False,4.383,3,3,0,0,0,,59689,11689,7680,48000,48000,48,True
+deepseek-1,n30-s6-D3-pro-2,n30-s6,D3,deepseek-v4-pro,2,1405,1346,False,4.383,3,3,0,0,0,,59689,11689,7680,48000,48000,48,True
+deepseek-1,n30-s6-D3-pro-3,n30-s6,D3,deepseek-v4-pro,3,1405,1346,False,4.383,3,3,0,0,0,,59689,11689,11520,48000,48000,48,True
+deepseek-1,n40-s2-D3-pro-1,n40-s2,D3,deepseek-v4-pro,1,1698,1618,False,4.944,3,3,0,0,0,,66868,18868,12544,48000,48000,56,True
+deepseek-1,n40-s2-D3-pro-2,n40-s2,D3,deepseek-v4-pro,2,1698,1618,False,4.944,3,3,0,0,0,,66868,18868,18816,48000,48000,56,True
+deepseek-1,n40-s2-D3-pro-3,n40-s2,D3,deepseek-v4-pro,3,1698,1618,False,4.944,3,3,0,0,0,,66868,18868,18816,48000,48000,56,True
+deepseek-2,n30-s13-D6n-pro-1,n30-s13,D6n,deepseek-v4-pro,1,1122,1122,True,0.0,14,14,4,14,0,8,56980,56556,46208,424,0,68,True
+deepseek-2,n30-s13-D6n-pro-2,n30-s13,D6n,deepseek-v4-pro,2,1167,1122,False,4.011,8,8,2,8,0,,31853,31426,30080,427,0,52,True
+deepseek-2,n30-s13-D6n-pro-3,n30-s13,D6n,deepseek-v4-pro,3,1122,1122,True,0.0,13,13,6,13,0,6,52448,52084,48896,364,0,66,True
+deepseek-2,n30-s6-D6n-flash-1,n30-s6,D6n,deepseek-v4-flash,1,1377,1346,False,2.303,12,12,3,9,0,,54307,47683,43904,6624,0,70,True
+deepseek-2,n30-s6-D6n-pro-1,n30-s6,D6n,deepseek-v4-pro,1,1377,1346,False,2.303,11,11,3,11,0,,43787,43516,41088,271,0,68,True
+deepseek-2,n30-s6-D6n-pro-2,n30-s6,D6n,deepseek-v4-pro,2,1384,1346,False,2.823,8,8,2,8,0,,31778,31538,26880,240,0,60,True
+deepseek-2,n30-s6-D6n-pro-3,n30-s6,D6n,deepseek-v4-pro,3,1377,1346,False,2.303,9,9,3,9,0,,35895,35625,33408,270,0,64,True
+deepseek-2,n40-s2-D6n-flash-1,n40-s2,D6n,deepseek-v4-flash,1,1698,1618,False,4.944,6,6,0,4,0,,38320,37574,30464,746,0,62,True
+deepseek-2,n40-s2-D6n-pro-1,n40-s2,D6n,deepseek-v4-pro,1,1618,1618,True,0.0,10,10,3,10,0,3,64645,63643,49408,1002,0,74,True
+deepseek-2,n40-s2-D6n-pro-2,n40-s2,D6n,deepseek-v4-pro,2,1698,1618,False,4.944,6,6,0,6,0,,37955,37771,37248,184,0,62,True
+deepseek-2,n40-s2-D6n-pro-3,n40-s2,D6n,deepseek-v4-pro,3,1698,1618,False,4.944,6,6,0,6,0,,38577,37771,37248,806,0,62,True
+deepseek-3,n30-s13-D6v-pro-1,n30-s13,D6v,deepseek-v4-pro,1,1122,1122,True,0.0,8,8,4,43,3,21,36614,32161,25856,4453,0,55,True
+deepseek-3,n30-s13-D6v-pro-2,n30-s13,D6v,deepseek-v4-pro,2,1122,1122,True,0.0,7,7,2,32,9,13,29494,27681,26368,1813,0,52,True
+deepseek-3,n30-s13-D6v-pro-3,n30-s13,D6v,deepseek-v4-pro,3,1122,1122,True,0.0,11,11,5,47,12,28,46086,43467,41856,2619,0,63,True
+deepseek-3,n30-s13-D6vm-pro-1,n30-s13,D6vm,deepseek-v4-pro,1,1122,1122,True,0.0,8,8,4,46,2,18,35333,31811,22400,3522,0,55,True
+deepseek-3,n30-s13-D6vm-pro-2,n30-s13,D6vm,deepseek-v4-pro,2,1122,1122,True,0.0,8,8,4,40,7,17,36025,32149,28160,3876,0,55,True
+deepseek-3,n30-s13-D6vm-pro-3,n30-s13,D6vm,deepseek-v4-pro,3,1122,1122,True,0.0,8,8,3,42,6,13,34716,31937,30720,2779,0,54,True
+deepseek-3,n30-s6-D6v-pro-1,n30-s6,D6v,deepseek-v4-pro,1,1377,1346,False,2.303,9,9,4,51,3,,38371,36046,30592,2325,0,64,True
+deepseek-3,n30-s6-D6v-pro-2,n30-s6,D6v,deepseek-v4-pro,2,1346,1346,True,0.0,7,7,3,42,0,18,30390,27940,21888,2450,0,61,True
+deepseek-3,n30-s6-D6v-pro-3,n30-s6,D6v,deepseek-v4-pro,3,1377,1346,False,2.303,6,6,2,34,2,,26070,24032,23296,2038,0,56,True
+deepseek-3,n30-s6-D6vm-pro-1,n30-s6,D6vm,deepseek-v4-pro,1,1346,1346,True,0.0,6,6,2,35,1,6,26289,24257,16000,2032,0,56,True
+deepseek-3,n30-s6-D6vm-pro-2,n30-s6,D6vm,deepseek-v4-pro,2,1377,1346,False,2.303,9,9,4,48,6,,38997,36082,22400,2915,0,64,True
+deepseek-3,n30-s6-D6vm-pro-3,n30-s6,D6vm,deepseek-v4-pro,3,1346,1346,True,0.0,9,9,2,47,7,26,38764,36529,31360,2235,0,64,True
+deepseek-3,n40-s2-D6v-pro-1,n40-s2,D6v,deepseek-v4-pro,1,1698,1618,False,4.944,4,4,0,19,5,,29506,26024,19072,3482,0,58,True
+deepseek-3,n40-s2-D6v-pro-2,n40-s2,D6v,deepseek-v4-pro,2,1618,1618,True,0.0,5,5,1,21,7,5,33028,31963,30208,1065,0,62,True
+deepseek-3,n40-s2-D6v-pro-3,n40-s2,D6v,deepseek-v4-pro,3,1618,1618,True,0.0,6,6,2,32,3,6,40267,38910,37504,1357,0,64,True
+deepseek-3,n40-s2-D6vm-pro-1,n40-s2,D6vm,deepseek-v4-pro,1,1618,1618,True,0.0,8,8,3,43,5,17,54121,51588,37632,2533,0,70,True
+deepseek-3,n40-s2-D6vm-pro-2,n40-s2,D6vm,deepseek-v4-pro,2,1618,1618,True,0.0,7,7,2,36,6,12,47262,45190,39424,2072,0,66,True
+deepseek-3,n40-s2-D6vm-pro-3,n40-s2,D6vm,deepseek-v4-pro,3,1618,1618,True,0.0,14,14,3,77,7,56,95646,90797,80640,4849,0,84,True
+r6,n40-R6-1,n40-s2,R6,random sets,1,1618,1618,True,0.0,6,6,2,36,0,12,0,0,0,0,0,65,True
+r6,n40-R6-2,n40-s2,R6,random sets,2,1618,1618,True,0.0,7,7,2,41,1,12,0,0,0,0,0,66,True
+r6,n40-R6-3,n40-s2,R6,random sets,3,1618,1618,True,0.0,5,5,1,30,0,6,0,0,0,0,0,62,True
+r6,s13-R6-1,n30-s13,R6,random sets,1,1122,1122,True,0.0,7,7,3,42,0,18,0,0,0,0,0,52,True
+r6,s13-R6-2,n30-s13,R6,random sets,2,1122,1122,True,0.0,8,8,4,47,1,18,0,0,0,0,0,54,True
+r6,s13-R6-3,n30-s13,R6,random sets,3,1122,1122,True,0.0,7,7,3,42,0,18,0,0,0,0,0,52,True
+r6,s6-R6-1,n30-s6,R6,random sets,1,1346,1346,True,0.0,9,9,4,53,1,30,0,0,0,0,0,67,True
+r6,s6-R6-2,n30-s6,R6,random sets,2,1377,1346,False,2.303,6,6,2,36,0,,0,0,0,0,0,57,True
+r6,s6-R6-3,n30-s6,R6,random sets,3,1346,1346,True,0.0,8,8,4,48,0,18,0,0,0,0,0,62,True
+series-1,n30-s101-D6vm-pro-1,n30-s101,D6vm,deepseek-v4-pro,1,1255,1242,False,1.047,5,5,1,22,2,,21003,19833,9600,1170,0,50,True
+series-1,n30-s101-D6vm-pro-2,n30-s101,D6vm,deepseek-v4-pro,2,1255,1242,False,1.047,6,6,2,31,5,,25444,23968,20480,1476,0,52,True
+series-1,n30-s101-R6-1,n30-s101,R6,random sets,1,1243,1242,False,0.081,11,11,4,65,1,,0,0,0,0,0,66,True
+series-1,n30-s101-R6-2,n30-s101,R6,random sets,2,1242,1242,True,0.0,9,9,3,54,0,30,0,0,0,0,0,60,True
+series-1,n30-s107-D6vm-pro-1,n30-s107,D6vm,deepseek-v4-pro,1,1269,1269,True,0.0,10,10,3,51,9,31,42874,40296,25600,2578,0,57,True
+series-1,n30-s107-D6vm-pro-2,n30-s107,D6vm,deepseek-v4-pro,2,1269,1269,True,0.0,9,9,4,50,4,23,38111,36412,30080,1699,0,54,True
+series-1,n30-s107-R6-1,n30-s107,R6,random sets,1,1269,1269,True,0.0,7,7,3,42,0,18,0,0,0,0,0,50,True
+series-1,n30-s107-R6-2,n30-s107,R6,random sets,2,1269,1269,True,0.0,7,7,3,42,0,18,0,0,0,0,0,50,True
+series-1,n30-s108-D6vm-pro-1,n30-s108,D6vm,deepseek-v4-pro,1,1161,1161,True,0.0,8,8,4,41,7,17,34948,31845,19200,3103,0,61,True
+series-1,n30-s108-D6vm-pro-2,n30-s108,D6vm,deepseek-v4-pro,2,1177,1161,False,1.378,8,8,4,45,3,,34517,31942,26880,2575,0,60,True
+series-1,n30-s108-R6-1,n30-s108,R6,random sets,1,1161,1161,True,0.0,10,10,4,60,0,36,0,0,0,0,0,66,True
+series-1,n30-s108-R6-2,n30-s108,R6,random sets,2,1161,1161,True,0.0,14,14,7,84,0,60,0,0,0,0,0,76,True
+series-1,n30-s115-D6vm-pro-1,n30-s115,D6vm,deepseek-v4-pro,1,1108,1108,True,0.0,5,5,1,18,12,6,21173,19841,9600,1332,0,68,True
+series-1,n30-s115-D6vm-pro-2,n30-s115,D6vm,deepseek-v4-pro,2,1108,1108,True,0.0,6,6,2,30,6,6,25613,23979,21120,1634,0,70,True
+series-1,n30-s115-R6-1,n30-s115,R6,random sets,1,1108,1108,True,0.0,6,6,2,35,1,12,0,0,0,0,0,71,True
+series-1,n30-s115-R6-2,n30-s115,R6,random sets,2,1108,1108,True,0.0,6,6,2,36,0,6,0,0,0,0,0,70,True
+series-1,n30-s116-D6vm-pro-1,n30-s116,D6vm,deepseek-v4-pro,1,1141,1065,False,7.136,4,4,0,22,2,,16836,15946,6400,890,0,56,True
+series-1,n30-s116-D6vm-pro-2,n30-s116,D6vm,deepseek-v4-pro,2,1065,1065,True,0.0,12,12,8,68,3,41,51714,47705,39680,4009,0,81,True
+series-1,n30-s116-R6-1,n30-s116,R6,random sets,1,1065,1065,True,0.0,14,14,5,83,1,59,0,0,0,0,0,84,True
+series-1,n30-s116-R6-2,n30-s116,R6,random sets,2,1065,1065,True,0.0,14,14,7,84,0,54,0,0,0,0,0,84,True
+series-1,n30-s117-D6vm-pro-1,n30-s117,D6vm,deepseek-v4-pro,1,1187,1168,False,1.627,7,7,2,41,1,,30267,28469,16000,1798,0,59,True
+series-1,n30-s117-D6vm-pro-2,n30-s117,D6vm,deepseek-v4-pro,2,1187,1168,False,1.627,6,6,2,30,6,,26308,24128,20480,2180,0,56,True
+series-1,n30-s117-R6-1,n30-s117,R6,random sets,1,1168,1168,True,0.0,8,8,3,48,0,24,0,0,0,0,0,62,True
+series-1,n30-s117-R6-2,n30-s117,R6,random sets,2,1187,1168,False,1.627,6,6,2,36,0,,0,0,0,0,0,57,True
+series-1,n30-s119-D6vm-pro-1,n30-s119,D6vm,deepseek-v4-pro,1,1284,1284,True,0.0,6,6,2,30,6,9,25831,24083,12800,1748,0,49,True
+series-1,n30-s119-D6vm-pro-2,n30-s119,D6vm,deepseek-v4-pro,2,1284,1284,True,0.0,10,10,6,56,0,26,43511,40023,33280,3488,0,60,True
+series-1,n30-s119-R6-1,n30-s119,R6,random sets,1,1284,1284,True,0.0,7,7,3,41,1,17,0,0,0,0,0,52,True
+series-1,n30-s119-R6-2,n30-s119,R6,random sets,2,1284,1284,True,0.0,7,7,3,42,0,18,0,0,0,0,0,52,True
+series-1,n30-s123-D6vm-pro-1,n30-s123,D6vm,deepseek-v4-pro,1,1169,1169,True,0.0,9,9,4,45,9,24,39083,36037,22400,3046,0,66,True
+series-1,n30-s123-D6vm-pro-2,n30-s123,D6vm,deepseek-v4-pro,2,1169,1169,True,0.0,7,7,3,37,5,16,30103,27752,24960,2351,0,62,True
+series-1,n30-s123-R6-1,n30-s123,R6,random sets,1,1169,1169,True,0.0,8,8,3,47,1,24,0,0,0,0,0,64,True
+series-1,n30-s123-R6-2,n30-s123,R6,random sets,2,1169,1169,True,0.0,7,7,1,42,0,18,0,0,0,0,0,60,True
+series-1,n30-s124-D6vm-pro-1,n30-s124,D6vm,deepseek-v4-pro,1,1105,1105,True,0.0,9,9,3,52,2,30,37494,35823,22400,1671,0,66,True
+series-1,n30-s124-D6vm-pro-2,n30-s124,D6vm,deepseek-v4-pro,2,1105,1105,True,0.0,12,12,3,60,12,39,51469,48483,40960,2986,0,72,True
+series-1,n30-s124-R6-1,n30-s124,R6,random sets,1,1122,1105,False,1.538,5,5,1,30,0,,0,0,0,0,0,54,True
+series-1,n30-s124-R6-2,n30-s124,R6,random sets,2,1105,1105,True,0.0,9,9,4,53,1,30,0,0,0,0,0,67,True
+series-1,n30-s126-D6vm-pro-1,n30-s126,D6vm,deepseek-v4-pro,1,1310,1263,False,3.721,4,4,0,22,2,,17647,16423,6400,1224,0,58,True
+series-1,n30-s126-D6vm-pro-2,n30-s126,D6vm,deepseek-v4-pro,2,1269,1263,False,0.475,10,10,4,49,11,,43334,40123,32640,3211,0,74,True
+series-1,n30-s126-R6-1,n30-s126,R6,random sets,1,1269,1263,False,0.475,8,8,2,48,0,,0,0,0,0,0,70,True
+series-1,n30-s126-R6-2,n30-s126,R6,random sets,2,1269,1263,False,0.475,10,10,3,59,1,,0,0,0,0,0,74,True
+series-1,n30-s132-D6vm-pro-1,n30-s132,D6vm,deepseek-v4-pro,1,1250,1250,True,0.0,6,6,2,33,3,12,26612,24252,12800,2360,0,61,True
+series-1,n30-s132-D6vm-pro-2,n30-s132,D6vm,deepseek-v4-pro,2,1250,1250,True,0.0,6,6,2,23,13,6,26487,24433,21120,2054,0,60,True
+series-1,n30-s132-R6-1,n30-s132,R6,random sets,1,1250,1250,True,0.0,6,6,2,35,1,12,0,0,0,0,0,61,True
+series-1,n30-s132-R6-2,n30-s132,R6,random sets,2,1250,1250,True,0.0,6,6,2,36,0,6,0,0,0,0,0,60,True
+series-1,n30-s137-D6vm-pro-1,n30-s137,D6vm,deepseek-v4-pro,1,1107,1107,True,0.0,6,6,2,32,4,6,25411,24010,12800,1401,0,56,True
+series-1,n30-s137-D6vm-pro-2,n30-s137,D6vm,deepseek-v4-pro,2,1107,1107,True,0.0,5,5,1,29,1,6,21034,19858,17280,1176,0,54,True
+series-1,n30-s137-R6-1,n30-s137,R6,random sets,1,1107,1107,True,0.0,6,6,2,35,1,6,0,0,0,0,0,56,True
+series-1,n30-s137-R6-2,n30-s137,R6,random sets,2,1107,1107,True,0.0,6,6,2,34,2,6,0,0,0,0,0,56,True
+series-1,n30-s139-D6vm-pro-1,n30-s139,D6vm,deepseek-v4-pro,1,1391,1369,False,1.607,5,5,1,29,1,,22305,19962,9600,2343,0,48,True
+series-1,n30-s139-D6vm-pro-2,n30-s139,D6vm,deepseek-v4-pro,2,1369,1369,True,0.0,7,7,3,37,5,18,30086,27955,23040,2131,0,55,True
+series-1,n30-s139-R6-1,n30-s139,R6,random sets,1,1369,1369,True,0.0,10,10,3,59,1,30,0,0,0,0,0,60,True
+series-1,n30-s139-R6-2,n30-s139,R6,random sets,2,1369,1369,True,0.0,9,9,4,54,0,24,0,0,0,0,0,59,True
+series-1,n30-s140-D6vm-pro-1,n30-s140,D6vm,deepseek-v4-pro,1,1371,1371,True,0.0,8,8,3,46,2,23,34171,32023,19200,2148,0,56,True
+series-1,n30-s140-D6vm-pro-2,n30-s140,D6vm,deepseek-v4-pro,2,1407,1371,False,2.626,6,6,2,36,0,,25396,24040,19840,1356,0,50,True
+series-1,n30-s140-R6-1,n30-s140,R6,random sets,1,1407,1371,False,2.626,6,6,2,36,0,,0,0,0,0,0,50,True
+series-1,n30-s140-R6-2,n30-s140,R6,random sets,2,1371,1371,True,0.0,11,11,4,66,0,42,0,0,0,0,0,64,True
+series-1,n30-s145-D6vm-pro-1,n30-s145,D6vm,deepseek-v4-pro,1,1306,1306,True,0.0,5,5,1,29,1,6,20487,19837,9600,650,0,44,True
+series-1,n30-s145-D6vm-pro-2,n30-s145,D6vm,deepseek-v4-pro,2,1306,1306,True,0.0,6,6,2,34,2,6,25669,24312,20480,1357,0,46,True
+series-1,n30-s145-R6-1,n30-s145,R6,random sets,1,1306,1306,True,0.0,6,6,2,35,1,6,0,0,0,0,0,46,True
+series-1,n30-s145-R6-2,n30-s145,R6,random sets,2,1306,1306,True,0.0,6,6,2,36,0,6,0,0,0,0,0,46,True
+series-1,n30-s148-D6vm-pro-1,n30-s148,D6vm,deepseek-v4-pro,1,1251,1242,False,0.725,7,7,3,35,7,,29335,27764,16000,1571,0,54,True
+series-1,n30-s148-D6vm-pro-2,n30-s148,D6vm,deepseek-v4-pro,2,1242,1242,True,0.0,10,10,6,56,4,27,41852,39884,33920,1968,0,62,True
+series-1,n30-s148-R6-1,n30-s148,R6,random sets,1,1242,1242,True,0.0,11,11,6,65,1,35,0,0,0,0,0,64,True
+series-1,n30-s148-R6-2,n30-s148,R6,random sets,2,1242,1242,True,0.0,10,10,5,59,1,35,0,0,0,0,0,62,True
+series-1,n30-s149-D6vm-pro-1,n30-s149,D6vm,deepseek-v4-pro,1,1173,1173,True,0.0,13,13,4,74,4,50,55674,52677,35200,2997,0,74,True
+series-1,n30-s149-D6vm-pro-2,n30-s149,D6vm,deepseek-v4-pro,2,1220,1173,False,4.007,4,4,0,21,3,,17213,16353,13440,860,0,50,True
+series-1,n30-s149-R6-1,n30-s149,R6,random sets,1,1176,1173,False,0.256,9,9,3,54,0,,0,0,0,0,0,64,True
+series-1,n30-s149-R6-2,n30-s149,R6,random sets,2,1173,1173,True,0.0,8,8,2,48,0,24,0,0,0,0,0,62,True
+series-1,n30-s150-D6vm-pro-1,n30-s150,D6vm,deepseek-v4-pro,1,1394,1347,False,3.489,6,6,2,33,3,,25766,24057,12800,1709,0,48,True
+series-1,n30-s150-D6vm-pro-2,n30-s150,D6vm,deepseek-v4-pro,2,1368,1347,False,1.559,8,8,4,44,3,,33779,32033,26880,1746,0,54,True
+series-1,n30-s150-R6-1,n30-s150,R6,random sets,1,1368,1347,False,1.559,9,9,3,54,0,,0,0,0,0,0,57,True
+series-1,n30-s150-R6-2,n30-s150,R6,random sets,2,1357,1347,False,0.742,9,9,5,54,0,,0,0,0,0,0,59,True
+series-1,n30-s151-D6vm-pro-1,n30-s151,D6vm,deepseek-v4-pro,1,1117,1069,False,4.49,5,5,1,28,2,,21670,19874,9600,1796,0,48,True
+series-1,n30-s151-D6vm-pro-2,n30-s151,D6vm,deepseek-v4-pro,2,1113,1069,False,4.116,7,7,1,34,8,,30983,28032,23040,2951,0,52,True
+series-1,n30-s151-R6-1,n30-s151,R6,random sets,1,1113,1069,False,4.116,5,5,1,30,0,,0,0,0,0,0,48,True
+series-1,n30-s151-R6-2,n30-s151,R6,random sets,2,1113,1069,False,4.116,7,7,2,42,0,,0,0,0,0,0,52,True
+series-1,n30-s153-D6vm-pro-1,n30-s153,D6vm,deepseek-v4-pro,1,1224,1208,False,1.325,9,9,3,49,4,,39570,36421,22400,3149,0,58,True
+series-1,n30-s153-D6vm-pro-2,n30-s153,D6vm,deepseek-v4-pro,2,1224,1208,False,1.325,9,9,4,42,12,,40225,36430,30720,3795,0,59,True
+series-1,n30-s153-R6-1,n30-s153,R6,random sets,1,1224,1208,False,1.325,9,9,3,54,0,,0,0,0,0,0,58,True
+series-1,n30-s153-R6-2,n30-s153,R6,random sets,2,1232,1208,False,1.987,6,6,2,36,0,,0,0,0,0,0,50,True

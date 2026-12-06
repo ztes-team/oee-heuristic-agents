@@ -1,0 +1,79 @@
+[
+ {
+  "name": "n30-s6-D6n-pro-1",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n40-s2-D6n-pro-1",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s13-D6n-pro-1",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s6-D6n-pro-2",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n40-s2-D6n-pro-2",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s13-D6n-pro-2",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s6-D6n-pro-3",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n40-s2-D6n-pro-3",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s13-D6n-pro-3",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s13.json",
+  "provider": "deepseek",
+  "model": "deepseek-v4-pro"
+ },
+ {
+  "name": "n30-s6-D6n-flash-1",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n30-s6.json",
+  "provider": "deepseek",
+  "model": "deepseek-flash"
+ },
+ {
+  "name": "n40-s2-D6n-flash-1",
+  "arm": "D6n",
+  "instance": "$ZTES/examples/llm-organize/instances/n40-s2.json",
+  "provider": "deepseek",
+  "model": "deepseek-flash"
+ }
+]
