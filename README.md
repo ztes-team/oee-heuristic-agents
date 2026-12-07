@@ -2,6 +2,14 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24416246.svg)](https://doi.org/10.5281/zenodo.24416246)
 
+> **Runs on [ZTES Minimal](https://github.com/ztes-team/ztes-minimal).** ZTES is the minimal
+> zero-tier execution substrate of the OEE calculus: the fixed admission procedure (Axiom 0), the one
+> append-only record, governed changes (R1), replay (R2), workers and external services. It is
+> installed here as a package and holds nothing specific to these heuristics; its repository has the
+> substrate, its documentation (a guided tour, a glossary, a guide to writing a system) and the
+> examples of the base paper. This repository holds the heuristic systems and the experiments of
+> the companion paper.
+
 Heuristic agents lifted into the OEE calculus of execution on the ZTES substrate: metaheuristics as interacting abstractions over one record, starting with cooperative parallel variable neighborhood search. Executable supplement to two papers; see [the two papers](#the-two-papers).
 
 A heuristic is lifted here as a system of abstractions: each step of the method is a candidate
