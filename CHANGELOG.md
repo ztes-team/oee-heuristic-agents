@@ -7,6 +7,12 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* README as an entrance: one sentence, the flow in one line, what ZTES Minimal is, the table
+  "Start here", and the examples in three groups (laboratories, preregistered experiments,
+  exploratory studies and designs) with their status and sections of the companion paper. The
+  paragraphs on each laboratory move, unchanged, to `docs/laboratories.md`. The common protocol,
+  the library and the changelog are linked from the README; every document is at most three clicks
+  from it, checked by `tests/test_docs.py` with every relative link and heading.
 * `examples/llm-repair`: an exploratory study, not preregistered, of a language model that proposes
   where to repair a stuck tour, against random sets through the same machinery (companion paper
   §6.6, Table 11): the series of twenty instances of 30 cities, the job lists of every round, the
