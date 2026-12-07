@@ -21,7 +21,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 
 | What would you like to do? | Where to start |
 |---|---|
-| Run a laboratory: cooperative VNS, a Held–Karp bound, an adaptive agent, clause learning | [Laboratories](#laboratories-release-103) · [in brief](docs/laboratories.md) |
+| Run a laboratory: cooperative VNS, a Held–Karp bound, an adaptive agent, clause learning as evolutive consensus | [Laboratories](#laboratories-release-103) · [in brief](docs/laboratories.md) |
 | See the preregistered experiments and their status | [Preregistered experiments](#preregistered-experiments) · [common protocol](protocol/PROTOCOL-COMMON.md) |
 | See the study with a language model as proposer | [`llm-repair`](examples/llm-repair/DESIGN.md) · [log of the rounds](examples/llm-repair/LOG.md) |
 | Look up a general unit that the agents start from | [Library G1–G15](library/README.md) |
@@ -43,7 +43,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | [`vns-adaptive`](examples/vns-adaptive/DESIGN.md) | the searchers and an agent that changes their form | 6 | 393 | a change of strategy authorized by evidence in the record, in force at the same position under every schedule |
 | [`cptl`](examples/cptl/DESIGN.md) | parity and a strict budget along a path | 3 | 21 | a certified obstruction, and a governed change that builds the optimum from it |
 | [`sat4`](examples/sat4/DESIGN.md) | propagation and resolution on two 4-CNF clauses | 6 | 21 | a checked resolvent reused after a governed change |
-| [`ksat`](examples/ksat/DESIGN.md) | clause learning, every clause an abstraction: PHP(4,3) and a random 3-CNF | 5 + one per clause | 174, 460 | evolutive consensus: a model voted by every clause, or a checked refutation; learned clauses brought in under governance |
+| [`ksat`](examples/ksat/DESIGN.md) | clause learning, every clause an abstraction: PHP(4,3) and a random 3-CNF | 5 + one per clause | 174, 460 | evolutive consensus of the FUEE paper [5]: a model voted by every clause, or a checked refutation; learned clauses brought in under governance |
 
 Each laboratory in a paragraph, with its main numbers: [docs/laboratories.md](docs/laboratories.md).
 
@@ -89,6 +89,13 @@ This repository is the executable supplement of two papers.
   preparation [2]. It studies the heuristics of this repository as observable, governable and
   cooperative agents. The KPI profiles, the results over many seeds and the worker trials of the
   scripts are its measurements. Its numbering is not final.
+
+The calculus also stands in two peer-reviewed journals: the substrate in *Systems* [4], and a large
+part of the calculus in *Facta Universitatis, Series: Electronics and Energetics* [5] (the FUEE paper,
+[the article on the journal's site](https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966)).
+Its evolutive consensus, a composite criterion τ = τ₁ ∧ … ∧ τₘ that grows under governance, is what
+[`ksat`](examples/ksat/DESIGN.md) executes: every clause is an abstraction with authority over that
+clause alone, and learned clauses are brought in as new abstractions.
 
 [`REPRODUCING.md`](REPRODUCING.md) gives, for both papers, every result that comes from this
 repository, the command that produces it and the test that checks it.

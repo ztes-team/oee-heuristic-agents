@@ -7,6 +7,8 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* README: the FUEE paper, where a large part of the calculus is published, and `ksat` as the
+  execution of its evolutive consensus.
 * README as an entrance: one sentence, the flow in one line, what ZTES Minimal is, the table
   "Start here", and the examples in three groups (laboratories, preregistered experiments,
   exploratory studies and designs) with their status and sections of the companion paper. The
