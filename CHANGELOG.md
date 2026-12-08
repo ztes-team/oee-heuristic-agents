@@ -7,6 +7,11 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `tsp-anomaly` and `tsp-coop`: results of the 1,556 main runs (native; the ZTES check of seeds 1–3
+  is open), `analysis.py` run unchanged (`examples/tsp-anomaly/results`), with the decisions of the
+  authors after the runs recorded in the designs: the order of the analysis and the ZTES check, the
+  judgment of H1 by invalid certificates, and the two instances without windows measured against the
+  best tour known. The records go to Zenodo with the release.
 * README: the FUEE paper, where a large part of the calculus is published, and `ksat` as the
   execution of its evolutive consensus.
 * README as an entrance: one sentence, the flow in one line, what ZTES Minimal is, the table

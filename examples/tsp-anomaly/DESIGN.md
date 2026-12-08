@@ -147,3 +147,48 @@ Before this design the authors had seen every result of tsp-zero and nothing of 
 | ZTES check | F at w = 250 and 750, window seed 101 | every arm except GVNS | 1–3, small budget | 54 |
 
 1,480 native runs at B = 10^8, each with every certificate checked; with the 76 runs of tsp-coop, about two to three days on the machine of change 7.
+
+## Results of the main runs (8 December 2026)
+
+The 1,556 main runs (76 of tsp-coop, 600 of Q2, 880 of Q1) ran natively from 5 December 22:18 to 8 December
+10:46 on PyPy 3.12 under Windows 11, eight at a time, from the kit `oee-main-2026-12-05` (revision b808697;
+every file equal to its manifest). The records, `main_runs.jsonl` (165,162,539 bytes, SHA-256
+6bd43f3d22866424d906f5ca5d477ace28ede5ddf2332d598ca0891b123506a9), go to Zenodo with the release, not to
+git. `analysis.py` ran on them unchanged, with `exact_for_runs.json` as the exact values; its output is
+[`results/analysis.md`](results/analysis.md) and `results/analysis.json`, and
+[`results/figure-width-profile.png`](results/figure-width-profile.png) draws Q1 from it.
+Every number is native; its ZTES degree is open (C8).
+
+**Decisions of the authors after the runs (8 December 2026).**
+
+1. *Order.* The analysis was run before the ZTES check of seeds 1–3, which change 8 of Amendment 1 placed
+   before it. The runs are deterministic and the script frozen, so the order changes no number; until the
+   check is made and agrees, no number carries the label of a ZTES check.
+2. *H1.* The script reports H1 as "rejected" because it counts every certified exclusion of a prefix of the
+   given optimal tour as a counterexample. All 1,533 such exclusions, in 79 runs, are dominances (G6) whose
+   certificates passed the independent check (`valid: true`), and 77 of these runs reached the optimal value.
+   A dominance may exclude one optimal tour for another at least as good (protocol, C3), and §6 refutes H1
+   only by an invalid certificate, of which there are 0 in 1.17 × 10^11. H1 is therefore judged
+   **supported** as §6 states it, and the count of the script is reported beside it.
+3. *Exact values.* HiGHS proved the optimum of 48 instances before the freeze; for the two instances without
+   windows of window seeds 101 and 103 the computation of 24 h of Amendment 1 (change 5) has not been run,
+   and their gaps are against the best tour known (any run), as change 5 provides.
+
+**Results.**
+
+| Hypothesis | Result |
+|---|---|
+| H1 | supported: 0 invalid of 116,848,744,427 certificates; 1,533 checked dominances excluded the given tour |
+| H2 (Z3 against Z2) | supported: 52 / 8 / 0 of 60 pairs, p (Holm) = 1.6e-8 |
+| H3a (Z4a against Z3) | no reliable difference at this budget: 31 / 29 / 0, p = 0.90 |
+| H3b (Z4b against Z3) | supported: 30 / 4 / 26, p (Holm) = 1.2e-5 |
+| H5 | supported: Z5 lost the optimum in 39 of 60 runs (no tour in 36) |
+| H-W1 | supported: Spearman's rho = -0.62, one-sided p = 2.4e-6; Y_s = 0 on the 5 instances without windows |
+| H-W2 | not supported: 250 against 100, 34 / 2 / 14 (p = 3.9e-8); 250 against 750, 20 / 27 / 3 (p = 0.38) |
+
+Described: without the units of the windows (Z0, Z1−W) no run found a tour at half-width 250 or 750. At 750
+the median gaps at 10^8 were 17.9 % (Z2), 12.8 % (Z3), 8.7 % (Z4a), 3.7 % (Z4b). GVNS reached the optimum in
+all 60 runs (Kaplan–Meier medians: first tour after 426 and 1,006 operations, optimum after 10,157 and 196,999).
+In Q1, Z1 reached the optimum in 50, 50, 50, 44, 26, 3, 0, 0, 0 of 50 runs at half-widths 100–750, Z4 in
+50, 50, 50, 50, 50, 49, 46, 36, 7; without windows, medians of 132 % and 90 % above the best tour known.
+The median Y_s over the five window seeds fell from 0.75 at half-width 100 to 0.68 at 750.

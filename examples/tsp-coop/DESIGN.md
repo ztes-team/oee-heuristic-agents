@@ -89,3 +89,16 @@ Before this design the authors had seen every result of tsp-zero, none of which 
 | ZTES segments | RR, PR | 1, the first 2,000 decisions; and the segment of every example the paper shows | 2 + examples |
 
 **Outcome of the gate (5 December 2026, 20:20).** The second pilot gave 5, 4, 3, 3, 3 and 3 joint changes per run (RR 904–906: 5, 3, 3; PR 904–906: 4, 3, 3), median 3, with 2,571–3,374 decisions per run with two fresh reports and best tours of 3,415–3,596 from the start of 3,786; every certificate passed the check. The gate of change 3 is not met: the 76 main runs are made, and HC1 is reported as *not decidable at this rate*, with the pooled rate and its exact 95 % upper bound. Records: `results/coop_pilot2.jsonl`.
+
+## Results of the main runs (8 December 2026)
+
+The 76 main runs are in the records of tsp-anomaly (same kit, same file and SHA-256; see its DESIGN, "Results
+of the main runs", with the decision on the order of the analysis and the ZTES check). Every number is native;
+its ZTES degree is open (C8).
+
+| Hypothesis | Result |
+|---|---|
+| HC2 | supported: 0 invalid of 91,341,540 certificates, every contribution included |
+| HC1 | not decidable at this rate (gate not met): 234 joint changes in 3,800,000 openings, 0.062 per 1,000 (exact 95 % upper bound 0.070), among 225,808 decisions with two fresh reports; described pairs 19 / 14 / 5, p = 0.49 |
+| first improvement, PR against RR | no reliable difference at this budget: 24 / 13 / 1, p (Holm) = 0.20 |
+| final tour, PR against RR | no reliable difference at this budget: 23 / 14 / 1, p (Holm) = 0.20 |

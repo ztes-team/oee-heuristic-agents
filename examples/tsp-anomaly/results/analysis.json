@@ -1,0 +1,868 @@
+{
+ "status": {
+  "source": "native",
+  "ztes": "open"
+ },
+ "anomaly": {
+  "H1": {
+   "runs": 1480,
+   "certificates_checked": 116848744427,
+   "invalid": 0,
+   "counterexamples_certified": 1533,
+   "verdict": "rejected"
+  },
+  "H2": {
+   "pairs": 60,
+   "wins": 52,
+   "losses": 8,
+   "ties": 0,
+   "wins_wilson": [
+    0.7583484032350039,
+    0.9308589051941303
+   ],
+   "losses_wilson": [
+    0.06914109480586972,
+    0.24165159676499615
+   ],
+   "ties_wilson": [
+    0.0,
+    0.06017185214208986
+   ],
+   "p_sign": 5.205691473372798e-09,
+   "arm": "Z3",
+   "against": "Z2",
+   "per_width": {
+    "250": {
+     "pairs": 30,
+     "median_gap_difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "coverage": 0.9572260547429323
+    },
+    "750": {
+     "pairs": 30,
+     "median_gap_difference": -0.05477253401360545,
+     "ci95": [
+      -0.07738095238095238,
+      -0.043758765778401126
+     ],
+     "coverage": 0.9572260547429323
+    }
+   },
+   "p_holm": 1.5617074420118393e-08,
+   "verdict": "supported"
+  },
+  "H3a": {
+   "pairs": 60,
+   "wins": 31,
+   "losses": 29,
+   "ties": 0,
+   "wins_wilson": [
+    0.39307810032592494,
+    0.6382495046026722
+   ],
+   "losses_wilson": [
+    0.36175049539732784,
+    0.6069218996740751
+   ],
+   "ties_wilson": [
+    0.0,
+    0.06017185214208986
+   ],
+   "p_sign": 0.8974218269914305,
+   "arm": "Z4a",
+   "against": "Z3",
+   "per_width": {
+    "250": {
+     "pairs": 30,
+     "median_gap_difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "coverage": 0.9572260547429323
+    },
+    "750": {
+     "pairs": 30,
+     "median_gap_difference": -0.02612416728349371,
+     "ci95": [
+      -0.04908835904628331,
+      0.00863095238095238
+     ],
+     "coverage": 0.9572260547429323
+    }
+   },
+   "p_holm": 0.8974218269914305,
+   "verdict": "no reliable difference at this budget"
+  },
+  "H3b": {
+   "pairs": 60,
+   "wins": 30,
+   "losses": 4,
+   "ties": 26,
+   "wins_wilson": [
+    0.3773502424155577,
+    0.6226497575844423
+   ],
+   "losses_wilson": [
+    0.026228698724506214,
+    0.1592535731319717
+   ],
+   "ties_wilson": [
+    0.3157239680468677,
+    0.5589656122387444
+   ],
+   "p_sign": 6.16488978266716e-06,
+   "arm": "Z4b",
+   "against": "Z3",
+   "per_width": {
+    "250": {
+     "pairs": 30,
+     "median_gap_difference": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "coverage": 0.9572260547429323
+    },
+    "750": {
+     "pairs": 30,
+     "median_gap_difference": -0.08457223001402525,
+     "ci95": [
+      -0.10892857142857143,
+      -0.06823979591836735
+     ],
+     "coverage": 0.9572260547429323
+    }
+   },
+   "p_holm": 1.232977956533432e-05,
+   "verdict": "supported"
+  },
+  "H5": {
+   "runs": 60,
+   "lost_optimum": 39,
+   "pruned": 60,
+   "optimal_tour_given": 60,
+   "verdict": "supported"
+  },
+  "HW1": {
+   "instances_with_windows": 45,
+   "spearman_rho": -0.6229401717819096,
+   "p_one_sided": 2.4401191341417695e-06,
+   "instances_without_windows": 5,
+   "ys_without_windows": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "median_ys_by_instance": {
+    "101/None": 0.0,
+    "101/100": 0.7517146787580797,
+    "101/150": 0.751004147909576,
+    "101/200": 0.7589038024360558,
+    "101/250": 0.7422561182820298,
+    "101/300": 0.7367655300948348,
+    "101/350": 0.752417595325481,
+    "101/400": 0.7270435295611742,
+    "101/500": 0.7130832541421392,
+    "101/750": 0.7062074029334258,
+    "102/None": 0.0,
+    "102/100": 0.7572248825245522,
+    "102/150": 0.7499343389509316,
+    "102/200": 0.7434457067792033,
+    "102/250": 0.7383437258249965,
+    "102/300": 0.7348869487222303,
+    "102/350": 0.7241706619218817,
+    "102/400": 0.7098057135923327,
+    "102/500": 0.7075859730078704,
+    "102/750": 0.6794926590902843,
+    "103/None": 0.0,
+    "103/100": 0.7288244053780211,
+    "103/150": 0.7309146974884735,
+    "103/200": 0.7160580926593189,
+    "103/250": 0.7124970016246395,
+    "103/300": 0.7046363685174698,
+    "103/350": 0.7020901716894603,
+    "103/400": 0.7058194323121697,
+    "103/500": 0.6929454104167154,
+    "103/750": 0.6819210623739138,
+    "104/None": 0.0,
+    "104/100": 0.7841312671445767,
+    "104/150": 0.7892775804281207,
+    "104/200": 0.7850711729283419,
+    "104/250": 0.7837305408050526,
+    "104/300": 0.7838820824054067,
+    "104/350": 0.7697811883553092,
+    "104/400": 0.756853750639032,
+    "104/500": 0.7555614417770852,
+    "104/750": 0.7155615593007143,
+    "105/None": 0.0,
+    "105/100": 0.7401677757295366,
+    "105/150": 0.7298072389655637,
+    "105/200": 0.7221351925786451,
+    "105/250": 0.7249012089706957,
+    "105/300": 0.717074147094003,
+    "105/350": 0.7071890750355846,
+    "105/400": 0.7075382647052328,
+    "105/500": 0.7058575987495925,
+    "105/750": 0.675042936115708
+   },
+   "verdict": "supported"
+  },
+  "HW2": {
+   "250_vs_100": {
+    "pairs": 50,
+    "wins": 34,
+    "losses": 2,
+    "ties": 14,
+    "wins_wilson": [
+     0.5418970269185592,
+     0.7924178373934316
+    ],
+    "losses_wilson": [
+     0.011038884327619805,
+     0.1346009068750702
+    ],
+    "ties_wilson": [
+     0.17474170665911232,
+     0.4166512369595657
+    ],
+    "p_sign": 1.941225491464138e-08,
+    "against_width": 100,
+    "p_holm": 3.882450982928276e-08
+   },
+   "250_vs_750": {
+    "pairs": 50,
+    "wins": 20,
+    "losses": 27,
+    "ties": 3,
+    "wins_wilson": [
+     0.27608389730256544,
+     0.5381856225241064
+    ],
+    "losses_wilson": [
+     0.40398871399157477,
+     0.6703034780777566
+    ],
+    "ties_wilson": [
+     0.02061497034897397,
+     0.16217091688838173
+    ],
+    "p_sign": 0.38169339766321286,
+    "against_width": 750,
+    "p_holm": 0.38169339766321286
+   },
+   "verdict": "not supported"
+  },
+  "described": {
+   "GVNS|250": {
+    "runs": 30,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 1.4432593004308249e-05,
+    "km_median_ops_to_optimum": 10157,
+    "reached_optimum": 30,
+    "km_median_ops_to_first": 426
+   },
+   "GVNS|750": {
+    "runs": 30,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.00012939566356646846,
+    "km_median_ops_to_optimum": 196999,
+    "reached_optimum": 30,
+    "km_median_ops_to_first": 1006
+   },
+   "Z0|250": {
+    "runs": 30,
+    "median_gap_percent": null,
+    "no_tour": 30,
+    "median_primal_integral": 1.0,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": null
+   },
+   "Z0|750": {
+    "runs": 30,
+    "median_gap_percent": null,
+    "no_tour": 30,
+    "median_primal_integral": 1.0,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": null
+   },
+   "Z1-W|250": {
+    "runs": 30,
+    "median_gap_percent": null,
+    "no_tour": 30,
+    "median_primal_integral": 1.0,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": null
+   },
+   "Z1-W|750": {
+    "runs": 30,
+    "median_gap_percent": null,
+    "no_tour": 30,
+    "median_primal_integral": 1.0,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": null
+   },
+   "Z1|100": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 7.438965343049196e-06,
+    "km_median_ops_to_optimum": 1482,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 741
+   },
+   "Z1|150": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 1.182e-05,
+    "km_median_ops_to_optimum": 5437,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 1182
+   },
+   "Z1|200": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 3.663281738890188e-05,
+    "km_median_ops_to_optimum": 139104,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 1632
+   },
+   "Z1|250": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.0010165503290834226,
+    "km_median_ops_to_optimum": 16985283,
+    "reached_optimum": 44,
+    "km_median_ops_to_first": 2295
+   },
+   "Z1|300": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.004823554169996452,
+    "km_median_ops_to_optimum": 85643241,
+    "reached_optimum": 26,
+    "km_median_ops_to_first": 1832
+   },
+   "Z1|350": {
+    "runs": 50,
+    "median_gap_percent": 1.0647649293937504,
+    "no_tour": 0,
+    "median_primal_integral": 0.016746299653303393,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 3,
+    "km_median_ops_to_first": 2083
+   },
+   "Z1|400": {
+    "runs": 50,
+    "median_gap_percent": 1.8958133462065707,
+    "no_tour": 0,
+    "median_primal_integral": 0.023678447965678542,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 4035
+   },
+   "Z1|500": {
+    "runs": 50,
+    "median_gap_percent": 5.010551648046052,
+    "no_tour": 0,
+    "median_primal_integral": 0.05579437622799846,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 2561
+   },
+   "Z1|750": {
+    "runs": 50,
+    "median_gap_percent": 15.23319881231181,
+    "no_tour": 0,
+    "median_primal_integral": 0.1431582833303962,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 3459
+   },
+   "Z1|None": {
+    "runs": 50,
+    "median_gap_percent": 131.7028824277111,
+    "no_tour": 0,
+    "median_primal_integral": 0.5758255027329716,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 741
+   },
+   "Z2|250": {
+    "runs": 30,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.0018015275562837528,
+    "km_median_ops_to_optimum": 5745393,
+    "reached_optimum": 28,
+    "km_median_ops_to_first": 2668
+   },
+   "Z2|750": {
+    "runs": 30,
+    "median_gap_percent": 17.90724196410682,
+    "no_tour": 0,
+    "median_primal_integral": 0.1556921440456402,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 3695
+   },
+   "Z3|250": {
+    "runs": 30,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.00018295206681636993,
+    "km_median_ops_to_optimum": 759922,
+    "reached_optimum": 30,
+    "km_median_ops_to_first": 1965
+   },
+   "Z3|750": {
+    "runs": 30,
+    "median_gap_percent": 12.847684842503494,
+    "no_tour": 0,
+    "median_primal_integral": 0.12141657346307203,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 3357
+   },
+   "Z4a|250": {
+    "runs": 30,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.0007642298228585075,
+    "km_median_ops_to_optimum": 896847,
+    "reached_optimum": 30,
+    "km_median_ops_to_first": 2668
+   },
+   "Z4a|750": {
+    "runs": 30,
+    "median_gap_percent": 8.727974796475968,
+    "no_tour": 0,
+    "median_primal_integral": 0.10970867554329194,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 3695
+   },
+   "Z4b|250": {
+    "runs": 30,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.00018295206681636993,
+    "km_median_ops_to_optimum": 759922,
+    "reached_optimum": 30,
+    "km_median_ops_to_first": 1965
+   },
+   "Z4b|750": {
+    "runs": 30,
+    "median_gap_percent": 3.670120898100173,
+    "no_tour": 0,
+    "median_primal_integral": 0.042984329485840106,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 3,
+    "km_median_ops_to_first": 3357
+   },
+   "Z4|100": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 7.438965343049196e-06,
+    "km_median_ops_to_optimum": 1482,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 741
+   },
+   "Z4|150": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 1.182e-05,
+    "km_median_ops_to_optimum": 3419,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 1182
+   },
+   "Z4|200": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 3.560795045372542e-05,
+    "km_median_ops_to_optimum": 38597,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 2085
+   },
+   "Z4|250": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.0010547200848174641,
+    "km_median_ops_to_optimum": 977056,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 2668
+   },
+   "Z4|300": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.00043830225660376645,
+    "km_median_ops_to_optimum": 1096517,
+    "reached_optimum": 50,
+    "km_median_ops_to_first": 4940
+   },
+   "Z4|350": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 1,
+    "median_primal_integral": 0.001305885930939614,
+    "km_median_ops_to_optimum": 2388274,
+    "reached_optimum": 49,
+    "km_median_ops_to_first": 2258
+   },
+   "Z4|400": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.0029157927330442177,
+    "km_median_ops_to_optimum": 4816797,
+    "reached_optimum": 46,
+    "km_median_ops_to_first": 11913
+   },
+   "Z4|500": {
+    "runs": 50,
+    "median_gap_percent": 0.0,
+    "no_tour": 0,
+    "median_primal_integral": 0.0068027883071513605,
+    "km_median_ops_to_optimum": 8199639,
+    "reached_optimum": 36,
+    "km_median_ops_to_first": 4565
+   },
+   "Z4|750": {
+    "runs": 50,
+    "median_gap_percent": 5.150685706061353,
+    "no_tour": 0,
+    "median_primal_integral": 0.05692914933339779,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 7,
+    "km_median_ops_to_first": 3695
+   },
+   "Z4|None": {
+    "runs": 50,
+    "median_gap_percent": 89.69704956789828,
+    "no_tour": 0,
+    "median_primal_integral": 0.49343829578881515,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 2,
+    "km_median_ops_to_first": 741
+   },
+   "Z5|250": {
+    "runs": 30,
+    "median_gap_percent": null,
+    "no_tour": 30,
+    "median_primal_integral": 1.0,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": null
+   },
+   "Z5|750": {
+    "runs": 30,
+    "median_gap_percent": 14.055111847695875,
+    "no_tour": 6,
+    "median_primal_integral": 0.13351252446543785,
+    "km_median_ops_to_optimum": null,
+    "reached_optimum": 0,
+    "km_median_ops_to_first": 148443
+   }
+  },
+  "optima": {
+   "101/None": [
+    2623,
+    "best known"
+   ],
+   "101/100": [
+    5444,
+    "proved"
+   ],
+   "101/150": [
+    5151,
+    "proved"
+   ],
+   "101/200": [
+    5107,
+    "proved"
+   ],
+   "101/250": [
+    4513,
+    "proved"
+   ],
+   "101/300": [
+    4514,
+    "proved"
+   ],
+   "101/350": [
+    4743,
+    "proved"
+   ],
+   "101/400": [
+    4298,
+    "proved"
+   ],
+   "101/500": [
+    3735,
+    "proved"
+   ],
+   "101/750": [
+    3360,
+    "proved"
+   ],
+   "102/None": [
+    1626,
+    "proved"
+   ],
+   "102/100": [
+    5522,
+    "proved"
+   ],
+   "102/150": [
+    5522,
+    "proved"
+   ],
+   "102/200": [
+    5213,
+    "proved"
+   ],
+   "102/250": [
+    4600,
+    "proved"
+   ],
+   "102/300": [
+    4789,
+    "proved"
+   ],
+   "102/350": [
+    4194,
+    "proved"
+   ],
+   "102/400": [
+    3830,
+    "proved"
+   ],
+   "102/500": [
+    3519,
+    "proved"
+   ],
+   "102/750": [
+    2989,
+    "proved"
+   ],
+   "103/None": [
+    3098,
+    "best known"
+   ],
+   "103/100": [
+    4891,
+    "proved"
+   ],
+   "103/150": [
+    4696,
+    "proved"
+   ],
+   "103/200": [
+    4049,
+    "proved"
+   ],
+   "103/250": [
+    4339,
+    "proved"
+   ],
+   "103/300": [
+    3933,
+    "proved"
+   ],
+   "103/350": [
+    3850,
+    "proved"
+   ],
+   "103/400": [
+    3900,
+    "proved"
+   ],
+   "103/500": [
+    3691,
+    "proved"
+   ],
+   "103/750": [
+    3136,
+    "proved"
+   ],
+   "104/None": [
+    1617,
+    "proved"
+   ],
+   "104/100": [
+    5493,
+    "proved"
+   ],
+   "104/150": [
+    5486,
+    "proved"
+   ],
+   "104/200": [
+    4962,
+    "proved"
+   ],
+   "104/250": [
+    5121,
+    "proved"
+   ],
+   "104/300": [
+    4753,
+    "proved"
+   ],
+   "104/350": [
+    4580,
+    "proved"
+   ],
+   "104/400": [
+    4408,
+    "proved"
+   ],
+   "104/500": [
+    4047,
+    "proved"
+   ],
+   "104/750": [
+    3565,
+    "proved"
+   ],
+   "105/None": [
+    1555,
+    "proved"
+   ],
+   "105/100": [
+    5536,
+    "proved"
+   ],
+   "105/150": [
+    5466,
+    "proved"
+   ],
+   "105/200": [
+    5365,
+    "proved"
+   ],
+   "105/250": [
+    4807,
+    "proved"
+   ],
+   "105/300": [
+    4697,
+    "proved"
+   ],
+   "105/350": [
+    4490,
+    "proved"
+   ],
+   "105/400": [
+    4455,
+    "proved"
+   ],
+   "105/500": [
+    3837,
+    "proved"
+   ],
+   "105/750": [
+    3474,
+    "proved"
+   ]
+  }
+ },
+ "coop": {
+  "HC2": {
+   "runs": 76,
+   "certificates_checked": 91341540,
+   "invalid": 0,
+   "verdict": "supported"
+  },
+  "HC1": {
+   "gate": "not met (second pilot: median 3 joint changes per run; Amendment 1)",
+   "standing": "not decidable at this rate",
+   "joint_changes": 234,
+   "openings": 3800000,
+   "per_1000": 0.06157894736842105,
+   "upper95_per_1000": 0.06999508780912411,
+   "decisions_with_two_fresh": 225808,
+   "described_pairs": {
+    "pairs": 38,
+    "wins": 19,
+    "losses": 14,
+    "ties": 5,
+    "wins_wilson": [
+     0.34849928364395105,
+     0.6515007163560489
+    ],
+    "losses_wilson": [
+     0.23384219247155955,
+     0.5271604044299099
+    ],
+    "ties_wilson": [
+     0.05753867690120133,
+     0.2732685944229131
+    ],
+    "p_sign": 0.48685024166479707
+   }
+  },
+  "first_improvement": {
+   "pairs": 38,
+   "wins": 24,
+   "losses": 13,
+   "ties": 1,
+   "wins_wilson": [
+    0.47283959557009003,
+    0.7661578075284404
+   ],
+   "losses_wilson": [
+    0.21212415179959412,
+    0.5010789644821693
+   ],
+   "ties_wilson": [
+    0.004660587685768783,
+    0.1349487611595213
+   ],
+   "p_sign": 0.09887174959294498,
+   "p_holm": 0.19774349918588996,
+   "verdict": "no reliable difference at this budget"
+  },
+  "final_tour": {
+   "pairs": 38,
+   "wins": 23,
+   "losses": 14,
+   "ties": 1,
+   "wins_wilson": [
+    0.4471786799604255,
+    0.744019242518399
+   ],
+   "losses_wilson": [
+    0.23384219247155955,
+    0.5271604044299099
+   ],
+   "ties_wilson": [
+    0.004660587685768783,
+    0.1349487611595213
+   ],
+   "p_sign": 0.18774155899882317,
+   "p_holm": 0.19774349918588996,
+   "verdict": "no reliable difference at this budget"
+  }
+ }
+}
