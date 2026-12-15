@@ -7,6 +7,9 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `pytest -m "not slow"`: a fast subset of the tests (`tests/conftest.py`); the full suite and CI run all.
+  `examples/ksat-sym/small/complete-proof/verify_proofs.py` checks the 24 proofs and their saved costs on
+  any platform (`tests/test_complete_proof.py`); only the recount of instructions needs the frozen interpreter.
 * ZTES Minimal pinned at revision 0c29c17 instead of v0.1.2: one version of the substrate for every
   example, with the external services and the language reference (all tests pass on it). The ksat-sym
   witness records keep v0.1.2 through their own `requirements-witness.txt`. README, REPRODUCING and

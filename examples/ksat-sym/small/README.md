@@ -88,6 +88,15 @@ and compares the recomputed totals and every other result field with the saved J
 python -B examples/ksat-sym/small/complete-proof/measure.py --check
 ```
 
+On any other CPython 3.12 or later, [verify_proofs.py](complete-proof/verify_proofs.py) checks
+everything except the recount of instructions: the archives against their SHA-256, the 24 proofs
+by the independent checker, the saved proof fields and costs, and the sums and medians built on
+the saved instruction counts (`tests/test_complete_proof.py` runs it).
+
+```text
+python -B examples/ksat-sym/small/complete-proof/verify_proofs.py
+```
+
 ## Finding
 
 On both renamings of PHP(4,3) and both renamings of PHP(5,4), the blind recognizer found
