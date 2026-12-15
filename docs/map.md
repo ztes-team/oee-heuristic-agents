@@ -52,6 +52,7 @@ flowchart LR
 | to write a system | [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md) · [language reference](https://github.com/ztes-team/ztes-minimal/blob/main/docs/language.md) | the laboratories as examples, smallest first: [`vns`](https://github.com/ztes-team/oee-heuristic-agents/blob/main/examples/vns/DESIGN.md) |
 | how the substrate works | [the substrate](https://github.com/ztes-team/ztes-minimal/blob/main/docs/substrate.md) · [distribution](https://github.com/ztes-team/ztes-minimal/blob/main/docs/distribution.md) | — |
 | outside services | [external services](https://github.com/ztes-team/ztes-minimal/blob/main/docs/external-services.md): the boundary and its record | studies that use them: [`llm-repair`](https://github.com/ztes-team/oee-heuristic-agents/blob/main/examples/llm-repair/DESIGN.md) |
+| where the data are | — | [DATA-AVAILABILITY.md](https://github.com/ztes-team/oee-heuristic-agents/blob/main/DATA-AVAILABILITY.md): every deposit of both repositories, its revision, license and limitations |
 | to check a result | [REPRODUCING](https://github.com/ztes-team/ztes-minimal/blob/main/REPRODUCING.md): every result of the base paper | [evidence index](https://github.com/ztes-team/oee-heuristic-agents/blob/main/docs/evidence-index.md): every main result of the companion paper |
 
 ## Three kinds of result

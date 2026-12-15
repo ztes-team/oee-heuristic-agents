@@ -7,6 +7,9 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `DATA-AVAILABILITY.md`: every deposit of both repositories, its revision, license and limitations;
+  the paper refers to it in place of a long statement.
+
 * The [tsp-zero deposit](results/tsp-zero/README.md) separates 346 supplied records from
   314 later native reruns. Its checker verifies coverage, paired results and the pilot analysis.
 

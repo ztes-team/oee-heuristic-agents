@@ -30,7 +30,8 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
   [guided tour](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md), then run
   [`vns`](examples/vns/DESIGN.md), the smallest laboratory (`python -m ztes run examples/vns`), and
   follow [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md).
-* **You want to check a number.** The [evidence index](docs/evidence-index.md) gives, for each main
+* **You want to check a number.** [DATA-AVAILABILITY.md](DATA-AVAILABILITY.md) says where every
+  deposit is, under which license and with which limitations. The [evidence index](docs/evidence-index.md) gives, for each main
   result, the data, the command and the expected output; the [ledger of runs](docs/all-runs.md)
   lists every study and run set, with the outcomes that went against a hypothesis; [REPRODUCING.md](REPRODUCING.md) does the
   same for every result of both papers.
@@ -215,6 +216,7 @@ docs/evidence-index.md    each main result of the companion paper: data, command
 docs/laboratories.md      each laboratory in a paragraph
 docs/tests.md             what each test shows
 REPRODUCING.md            every result of both papers: command, output, test
+DATA-AVAILABILITY.md      every deposit of both repositories: revision, license, limitations
 CHANGELOG.md              what changed between versions
 requirements.txt          ZTES Minimal at db8926c, the revision the examples were checked with
 ```
