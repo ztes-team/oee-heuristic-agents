@@ -174,6 +174,18 @@ Every number is native; its ZTES degree is open (C8).
 3. *Exact values.* HiGHS proved the optimum of 48 instances before the freeze; for the two instances without
    windows of window seeds 101 and 103 the computation of 24 h of Amendment 1 (change 5) has not been run,
    and their gaps are against the best tour known (any run), as change 5 provides.
+4. *Exact values completed (15 December 2026).* The 24-hour HiGHS runs of change 5 were then made for the
+   five instances without windows (`exact.py --set main --only open --limit-open 86400 --workers 5`, CPython
+   3.13 on Windows 11; records in [`exact_main.jsonl`](exact_main.jsonl), each tour checked by `tour_check`).
+   They reproduce the three optima already known (seeds 102, 104, 105), prove the optimum of seed 101
+   (1,643, after 20,672 s), and leave seed 103 at the limit with a tour of 1,673 and a lower bound of 1,635
+   (2.3 %). [`exact_complete.json`](exact_complete.json) is `exact_for_runs.json` with the two new records
+   added. `analysis.py`, unchanged, run on it gives
+   [`results/analysis-exact-complete.md`](results/analysis-exact-complete.md) (and `.json`); against the
+   frozen output only two rows change, Z1 and Z4 without windows: medians of 135 % and 96.6 % (were 132 % and
+   89.7 %), and Z4 reaches the target in 0 runs (were 2, which had reached the best tour known among the runs,
+   not the optimum). No hypothesis changes. The figure with these values is
+   [`results/figure-width-profile-exact-complete.png`](results/figure-width-profile-exact-complete.png).
 
 **Results.**
 
@@ -191,5 +203,6 @@ Described: without the units of the windows (Z0, Z1−W) no run found a tour at 
 the median gaps at 10^8 were 17.9 % (Z2), 12.8 % (Z3), 8.7 % (Z4a), 3.7 % (Z4b). GVNS reached the optimum in
 all 60 runs (Kaplan–Meier medians: first tour after 426 and 1,006 operations, optimum after 10,157 and 196,999).
 In Q1, Z1 reached the optimum in 50, 50, 50, 44, 26, 3, 0, 0, 0 of 50 runs at half-widths 100–750, Z4 in
-50, 50, 50, 50, 50, 49, 46, 36, 7; without windows, medians of 132 % and 90 % above the best tour known.
+50, 50, 50, 50, 50, 49, 46, 36, 7; without windows, medians of 132 % and 90 % above the best tour known
+(135 % and 97 % against the completed exact values, decision 4).
 The median Y_s over the five window seeds fell from 0.75 at half-width 100 to 0.68 at 750.

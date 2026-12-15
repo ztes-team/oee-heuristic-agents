@@ -57,7 +57,7 @@ paper and may still change.
 | Example | Question | Status | Companion paper |
 |---|---|---|---|
 | [`tsp-zero`](examples/tsp-zero/DESIGN.md) | can agents that hold only general units find and certify knowledge on ftv38 with time windows? | run and analysed; the pilot of tsp-anomaly and tsp-coop | §5.3, §6.2 |
-| [`ksat-sym`](examples/ksat-sym/DESIGN.md) | do agents recognize and use the symmetry of PHP(n+1, n)? | Amendment 1; runs pending | §5.4, §6.4, Table 9 |
+| [`ksat-sym`](examples/ksat-sym/DESIGN.md) | do agents recognize and use the symmetry of PHP(n+1, n)? | Amendment 1; [small study](examples/ksat-sym/small/README.md) run (four PHP formulas, transfers); growth and masking comparisons open | §5.4, §6.1, Table 9 |
 | [`tsp-anomaly`](examples/tsp-anomaly/DESIGN.md) | what does a recognized anomaly yield, from zero? | main runs done; results native, ZTES check open | §5.3, §6.3, Table 10 |
 | [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when does shared knowledge change a constructor's decision? | [corrected fresh-report count](examples/tsp-coop/fresh_mask_summary.json), native, ZTES check open | §5.3, §6.2, Table 10 |
 | [`tsp-repr`](examples/tsp-repr/DESIGN.md) | does recognition give back what an encoding hides? (eil51) | not run | §7.2 |

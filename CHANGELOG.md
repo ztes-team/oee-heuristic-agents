@@ -7,6 +7,15 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* Release `jair-v10.62` (patch of the co-authors): the small `ksat-sym` study (schema, language and
+  metarule transfer, recognizer comparison, complete proof), `rule-revision` (four- and five-city
+  studies, language-model context pilots, the ZTES replay lab), the H1 audit of `tsp-anomaly`, and the
+  recount of `tsp-coop` with the corrected mask (202 joint changes in place of 234).
+* After the patch: links of the replay lab point to ztes-minimal at 3dd8b71, the small `ksat-sym` study
+  is linked from the README and its design, the local freeze commit f67c75a is explained (checked by
+  `FREEZE.json`), and the 24-hour exact runs of the instances without windows are added
+  (`exact_main.jsonl`, `exact_complete.json`, `results/analysis-exact-complete.*`): seed 101 proved
+  optimal at 1,643, seed 103 bounded (1,673 / 1,635); no hypothesis changes.
 * `tsp-anomaly` and `tsp-coop`: results of the 1,556 main runs (native; the ZTES check of seeds 1–3
   is open), `analysis.py` run unchanged (`examples/tsp-anomaly/results`), with the decisions of the
   authors after the runs recorded in the designs: the order of the analysis and the ZTES check, the

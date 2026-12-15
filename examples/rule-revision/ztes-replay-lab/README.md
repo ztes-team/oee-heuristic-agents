@@ -1,9 +1,11 @@
 # ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus
 
+> This directory is a copy of the ZTES substrate used by the replay lab. Its README is the ztes-minimal README of that time; the links below point to the guides in ztes-minimal at revision 3dd8b71.
+
 A minimal executable substrate for the calculus in *A Calculus of Execution for
 Interacting Binary Relations: Contextual Resolution, Separated Admission, and an Inseparable
 Substrate* (Škarić, Ivanović, M. Radenković, Prokhorov, Labus, B. Radenković) [2].
-The [reproduction guide](REPRODUCE.md) links the manuscript results to the example plans and tests.
+The [reproduction guide](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/REPRODUCING.md) links the manuscript results to the example plans and tests.
 
 This repository is one possible implementation of the ZTES execution model [3], which is
 independent of infrastructure and design method; here it serves to demonstrate the calculus.
@@ -14,7 +16,7 @@ abstractions: it applies Axiom 0, records every admitted step in one shared reco
 writer to that record, from which every step can be verified later. The substrate is small on
 purpose: it shows the ideas of the paper, not every case.
 
-New here? [`docs/tour.md`](docs/tour.md) follows one invocation from start to finish, maps the paper
+New here? [`docs/tour.md`](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/docs/tour.md) follows one invocation from start to finish, maps the paper
 to the code, and walks through the examples.
 
 ## Theory in brief
@@ -81,9 +83,9 @@ abstraction then is either **closed** (it has a candidate, but the criterion ref
 
 This README describes the substrate only. Two separate documents complete it:
 
-* [`docs/writing-a-system.md`](docs/writing-a-system.md): how to write a system, with the full
+* [`docs/writing-a-system.md`](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/docs/writing-a-system.md): how to write a system, with the full
   reference of the JSON files (part of the substrate documentation);
-* [`examples/README.md`](examples/README.md): the examples from the paper, each in its own directory,
+* [`examples/README.md`](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/examples/README.md): the examples from the paper, each in its own directory,
   described separately from the substrate.
 
 ## Quick start
@@ -214,8 +216,8 @@ specifications are carried goes back on the agenda, and one the system did not h
 (`System.adopt`), by workers with a worker of its own. Whether a change takes effect at the same
 position under every schedule is a property of the system: the proposer decides at every point
 where a decision is due, and the abstractions it may change wait for that decision. The design is
-in [`docs/specifications-in-execution.md`](docs/specifications-in-execution.md); how to write such
-a system, in [`docs/writing-a-system.md`](docs/writing-a-system.md).
+in [`docs/specifications-in-execution.md`](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/docs/specifications-in-execution.md); how to write such
+a system, in [`docs/writing-a-system.md`](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/docs/writing-a-system.md).
 
 ### Atomic append
 
@@ -344,7 +346,7 @@ it holds no state of its own, so a failure is a delay (180 runs with 6,270 injec
 
 This is a demonstration that the execution can be distributed as an option of the configuration.
 It is one possible distribution, kept small, and not the widest or the fastest one.
-[`docs/distribution.md`](docs/distribution.md) explains what stays in one place, what was
+[`docs/distribution.md`](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/docs/distribution.md) explains what stays in one place, what was
 tested, and the limits.
 
 Three properties make the distributed form simple. There is one writer path: Z₀ appends to the
@@ -512,7 +514,7 @@ These tests concern the model and the substrate and are grouped by package (`tes
 `test_decoders.py`, `test_frozen.py`, `test_replay_modes.py` for the optimizations, `test_carried.py` for
 specifications carried in execution); they use `examples/sqrt2` and
 `tests/systems/counter`, a small system written in the same standard form. The examples have their
-own tests (`tests/test_examples.py`), described in [`examples/README.md`](examples/README.md).
+own tests (`tests/test_examples.py`), described in [`examples/README.md`](https://github.com/ztes-team/ztes-minimal/blob/3dd8b71b556e6cebcaa4857e5206f9cf1a77807c/examples/README.md).
 
 ## Repository layout
 

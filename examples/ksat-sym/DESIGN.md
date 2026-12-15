@@ -4,6 +4,11 @@
 
 **What this example adds.** One anomaly, symmetry, recognized during the run and built upon. The pigeonhole formulas PHP(n+1, n) need refutations of size exponential in n in resolution (Haken 1985), and with a rule of symmetry they have short proofs (Krishnamurthy 1985; Urquhart 1999). They are the cleanest case in which the discovery of an anomaly changes how the work grows. The agents start from the clause abstractions of `ksat` with no knowledge of the symmetry. A permutation is admitted only with its check. Every clause built upon it carries the permutation that justifies it, and replay checks the permutation again. A masking ladder separates the cost of recognizing the symmetry from the work after it.
 
+The small study run under Amendment 1 (four relabeled PHP formulas, three arms, the schema,
+language and metarule transfers) is in [small/README.md](small/README.md), with its
+[protocol](small/PROTOCOL.md) and [results](small/results/RESULTS.md). The growth and masking
+comparisons below remain open.
+
 ## 1. Instances
 
 | Family | Sizes | Variables | Clauses | Verdict |

@@ -115,8 +115,12 @@ of a particular run and are excluded from deterministic equality checks.
 
 Regenerate the tables from the supplied records using
 `python examples/ksat-sym/small/analyze.py --out fresh-small-report`.
-The pre-run local Git commit was `f67c75ab24def87cc8629e244c384d55260c9a46`
-on the base repository at `d951221690f371c56143ec69ab7ba37366499ae7`.
+Before the runs, the protocol, code and inputs were frozen in the local Git commit
+`f67c75ab24def87cc8629e244c384d55260c9a46` on the base revision
+`d951221690f371c56143ec69ab7ba37366499ae7`. That commit is not in the public history: the
+study reached the repository as one patch (release `jair-v10.62`). The freeze is checked by
+[FREEZE.json](FREEZE.json), which records the SHA-256 of every frozen file; the files in this
+directory match it.
 
 ## ZTES checks of the observed uses
 
