@@ -6,6 +6,10 @@ come from three sources: constants of the earlier `tsp-zero` prototype, fixed be
 ("tsp-zero"); a pilot of the design, before the freeze ("pilot"); or a choice of the design, made before
 any run ("design"). Changes after a pilot are dated amendments in each `DESIGN.md`.
 
+The [bounded ZTES comparison](../examples/tsp-replay/README.md) followed the analyses.
+Its 20,000 operations per short run were chosen then from `tests/test_tsp_engine.py`.
+The amended design fixes the 54 configurations and leaves the small budget unspecified.
+
 ## tsp-anomaly (`protocol/tsp_engine.py`, `examples/tsp-anomaly/run_main.py`)
 
 | Parameter | Value | Meaning | Source |

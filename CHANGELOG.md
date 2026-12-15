@@ -7,6 +7,12 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `examples/tsp-replay` compares native and ZTES decisions for 54 short runs and four
+  cooperative prefixes. The P3 fixture is a separate control. The records include the active
+  specifications and a manifest for replay. Full-scale results are native. The 59 records are
+  committed in `examples/tsp-replay/records`; regenerated from the inputs under CPython 3.13 they are
+  byte-identical to the manifest, which was made under CPython 3.12.
+
 * Records, results and documentation, the release assets included, are licensed under CC BY 4.0
   (`LICENSE-DATA.md`); the code stays under MIT. Third-party instances and the text returned by language
   models keep their own terms.
@@ -32,7 +38,7 @@ OEE Calculus*, is in preparation and is named by its title only.
   each marked as executed in ZTES or native; linked from the README.
 * `docs/parameters.md`: every setting of tsp-anomaly, tsp-coop and the small ksat-sym study, where it
   is fixed and how it was chosen, and the counter-based draws; linked from the README.
-* Release `jair-v10.62` (patch of the co-authors): the small `ksat-sym` study (schema, language and
+* The co-authors’ `jair-v10.62` patch added the small `ksat-sym` study (schema, language and
   metarule transfer, recognizer comparison, complete proof), `rule-revision` (four- and five-city
   studies, language-model context pilots, the ZTES replay lab), the H1 audit of `tsp-anomaly`, and the
   recount of `tsp-coop` with the corrected mask (202 joint changes in place of 234).
@@ -41,8 +47,7 @@ OEE Calculus*, is in preparation and is named by its title only.
   `FREEZE.json`), and the 24-hour exact runs of the instances without windows are added
   (`exact_main.jsonl`, `exact_complete.json`, `results/analysis-exact-complete.*`): seed 101 proved
   optimal at 1,643, seed 103 bounded (1,673 / 1,635); no hypothesis changes.
-* `tsp-anomaly` and `tsp-coop`: results of the 1,556 main runs (native; the ZTES check of seeds 1–3
-  is open), `analysis.py` run unchanged (`examples/tsp-anomaly/results`), with the decisions of the
+* `tsp-anomaly` and `tsp-coop`: results of the 1,556 main runs (native), `analysis.py` run unchanged (`examples/tsp-anomaly/results`), with the decisions of the
   authors after the runs recorded in the designs: the order of the analysis and the ZTES check, the
   judgment of H1 by invalid certificates, and the two instances without windows measured against the
   best tour known. The records go to Zenodo with the release.

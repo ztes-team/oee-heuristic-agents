@@ -1,0 +1,11 @@
+{
+ "decisions": 1,
+ "events": 4,
+ "native_sha256": "2b5c39497667086bf7ddafe79759c8a6223714cce489f0036cf34e24ef851eb4",
+ "record_sha256": "8b30f54e47e37ddd3e8e89a1621838fafa844e9892f39061504771c455111bf5",
+ "summary": {
+  "openings": 1,
+  "source": "controlled P3 fixture"
+ },
+ "tip": "a4641ed6a23b971bda761d4b84d2fd5ad4a9fa3d11d8c9022db0e831c4f68bea"
+}

@@ -1,0 +1,158 @@
+{
+ "decisions": 654,
+ "events": 657,
+ "native_sha256": "b8f70a20c736621a331e951886881186fbeb821167aba0668123471dc13114ae",
+ "record_sha256": "f86d7ce3d1a2ec08c17b1eae11be515ac123a048672f0dbd15b4fede75155a2b",
+ "summary": {
+  "arm": "Z4a",
+  "attempts": 92,
+  "best": 4742,
+  "best_walk": [
+   0,
+   13,
+   38,
+   35,
+   30,
+   23,
+   4,
+   14,
+   8,
+   16,
+   26,
+   36,
+   20,
+   10,
+   15,
+   3,
+   11,
+   7,
+   9,
+   25,
+   27,
+   22,
+   6,
+   12,
+   33,
+   34,
+   19,
+   37,
+   1,
+   31,
+   17,
+   29,
+   24,
+   28,
+   32,
+   5,
+   18,
+   21,
+   2
+  ],
+  "budget": 20000,
+  "checks": 18301,
+  "counterexamples": [],
+  "curve": [
+   [
+    852,
+    4950
+   ],
+   [
+    18227,
+    4742
+   ]
+  ],
+  "decisions": 654,
+  "diagnostics": {
+   "changed": {
+    "G12": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "G13": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "bound": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "dominance": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "empirical": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "precedence": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "windows": {
+     "city": 1,
+     "distribution": 1,
+     "forced_end": 0,
+     "refused": 1,
+     "set": 1
+    }
+   },
+   "reproduced": 1,
+   "sampled": 1,
+   "ys_den": 26,
+   "ys_num": 20
+  },
+  "evals": 564,
+  "exclusions": {
+   "A5": 0,
+   "G3": 0,
+   "G4": 3915,
+   "G5": 0,
+   "G5d": 14261,
+   "G6": 125,
+   "G7": 0
+  },
+  "feasible": 2,
+  "first_invalid": null,
+  "invalid": 0,
+  "ops": 20000,
+  "optimum": null,
+  "saturated_at": null,
+  "seed": 3,
+  "snapshots": [
+   {
+    "arcs_g12": 1,
+    "evals": 2,
+    "good": 0,
+    "incumbent": null,
+    "memo": 2,
+    "ops": 0,
+    "saturated": false
+   }
+  ],
+  "targets": {
+   "first": 852,
+   "gap10": null,
+   "gap5": null,
+   "optimum": null
+  }
+ },
+ "tip": "f0fe0a3451a55aedcdf07b9cf72b83bbe01b32ea37d5b2d28942bf794353e36b"
+}

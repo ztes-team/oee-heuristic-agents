@@ -1,0 +1,109 @@
+{
+ "decisions": 608,
+ "events": 611,
+ "native_sha256": "c1757cf9b2464e5b7ad87c4e870733a2d6493a8394d676fd3588c5056fa37f53",
+ "record_sha256": "21b9f4695d6d979356c53d813a31da984468f22b374aed22760513f86af4c4b9",
+ "summary": {
+  "arm": "Z4",
+  "attempts": 84,
+  "best": null,
+  "best_walk": null,
+  "budget": 20000,
+  "checks": 19163,
+  "counterexamples": [],
+  "curve": [],
+  "decisions": 608,
+  "diagnostics": {
+   "changed": {
+    "G12": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "G13": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "bound": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "dominance": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "empirical": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "precedence": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "windows": {
+     "city": 1,
+     "distribution": 1,
+     "forced_end": 0,
+     "refused": 1,
+     "set": 1
+    }
+   },
+   "reproduced": 1,
+   "sampled": 1,
+   "ys_den": 38,
+   "ys_num": 30
+  },
+  "evals": 524,
+  "exclusions": {
+   "A5": 0,
+   "G3": 0,
+   "G4": 3959,
+   "G5": 0,
+   "G5d": 15153,
+   "G6": 51,
+   "G7": 0
+  },
+  "feasible": 0,
+  "first_invalid": null,
+  "invalid": 0,
+  "ops": 20000,
+  "optimum": null,
+  "saturated_at": null,
+  "seed": 1,
+  "snapshots": [
+   {
+    "arcs_g12": 1,
+    "evals": 3,
+    "good": 0,
+    "incumbent": null,
+    "memo": 3,
+    "ops": 0,
+    "saturated": false
+   }
+  ],
+  "targets": {
+   "first": null,
+   "gap10": null,
+   "gap5": null,
+   "optimum": null
+  }
+ },
+ "tip": "9cf06d75d310e3e036235cd264445570ad000a9719f0882ae9e98cd10b49504b"
+}

@@ -12,8 +12,9 @@ taxonomy (origin, warrant, scope) can be read off the code. Two points apply thr
 
 * **Executed in ZTES or native.** The laboratories (`vns`, `vns-adaptive`, `vns-hk`, `ksat`, `cptl`)
   and the ZTES witness records of `ksat-sym` are ZTES systems. The main TSP studies (`tsp-anomaly`,
-  `tsp-coop`) are native protocols: they check their certificates themselves, and their
-  event-by-event comparison with ZTES is open (DESIGN files, §5.6 of the paper).
+  `tsp-coop`) report native results. A [subsequent comparison](../examples/tsp-replay/README.md)
+  re-derived and replayed the decisions in 54 short runs, four prefixes and the P3 control in ZTES.
+  The full native aggregates remain outside that check (§5.6).
 * **Earlier than the structure.** The experiments were written before Part II. Their records carry the
   information the structure asks for, under their own field names; they do not use the field names
   of `constructs.types.json`.

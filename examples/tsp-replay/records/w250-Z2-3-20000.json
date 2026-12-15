@@ -1,0 +1,133 @@
+{
+ "decisions": 619,
+ "events": 622,
+ "native_sha256": "2260bea86907feea57c346ef786256f02b0308f915fed9793b89879719c2381b",
+ "record_sha256": "829f4c5f3fcae4f85a2ff9b315cb58853b8e3477dff19dbbdd963422dd0a9180",
+ "summary": {
+  "arm": "Z2",
+  "attempts": 82,
+  "best": 4988,
+  "best_walk": [
+   0,
+   38,
+   13,
+   35,
+   30,
+   23,
+   4,
+   14,
+   20,
+   10,
+   16,
+   8,
+   36,
+   26,
+   15,
+   7,
+   11,
+   9,
+   3,
+   25,
+   6,
+   27,
+   22,
+   12,
+   34,
+   33,
+   19,
+   37,
+   17,
+   29,
+   24,
+   31,
+   1,
+   32,
+   28,
+   18,
+   21,
+   5,
+   2
+  ],
+  "budget": 20000,
+  "checks": 19155,
+  "counterexamples": [],
+  "curve": [
+   [
+    1047,
+    4988
+   ]
+  ],
+  "decisions": 619,
+  "diagnostics": {
+   "changed": {
+    "bound": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "dominance": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "precedence": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "windows": {
+     "city": 1,
+     "distribution": 1,
+     "forced_end": 0,
+     "refused": 1,
+     "set": 1
+    }
+   },
+   "reproduced": 1,
+   "sampled": 1,
+   "ys_den": 36,
+   "ys_num": 26
+  },
+  "evals": 538,
+  "exclusions": {
+   "A5": 0,
+   "G3": 0,
+   "G4": 3963,
+   "G5": 0,
+   "G5d": 15144,
+   "G6": 48,
+   "G7": 0
+  },
+  "feasible": 1,
+  "first_invalid": null,
+  "invalid": 0,
+  "ops": 20000,
+  "optimum": null,
+  "saturated_at": null,
+  "seed": 3,
+  "snapshots": [
+   {
+    "arcs_g12": 0,
+    "evals": 8,
+    "good": 0,
+    "incumbent": null,
+    "memo": 8,
+    "ops": 0,
+    "saturated": false
+   }
+  ],
+  "targets": {
+   "first": 1047,
+   "gap10": null,
+   "gap5": null,
+   "optimum": null
+  }
+ },
+ "tip": "b99c4842891d734b95402bffa35b80cac693c405f66584da9c51971b2daf5cd2"
+}

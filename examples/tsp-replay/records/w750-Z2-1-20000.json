@@ -1,0 +1,137 @@
+{
+ "decisions": 661,
+ "events": 664,
+ "native_sha256": "30d659d055a091c91f5562eedcc5d90053b4111033047abf4fd63a1642c66107",
+ "record_sha256": "336b2ff60464e3307eb88b40e04baecc238b5ca34867d774850d4432dadbc346",
+ "summary": {
+  "arm": "Z2",
+  "attempts": 99,
+  "best": 4486,
+  "best_walk": [
+   0,
+   38,
+   23,
+   30,
+   35,
+   13,
+   14,
+   10,
+   4,
+   8,
+   26,
+   36,
+   20,
+   3,
+   16,
+   11,
+   15,
+   7,
+   27,
+   22,
+   9,
+   6,
+   25,
+   12,
+   37,
+   17,
+   34,
+   31,
+   32,
+   33,
+   19,
+   24,
+   1,
+   5,
+   29,
+   18,
+   28,
+   21,
+   2
+  ],
+  "budget": 20000,
+  "checks": 18261,
+  "counterexamples": [],
+  "curve": [
+   [
+    6410,
+    4927
+   ],
+   [
+    10081,
+    4486
+   ]
+  ],
+  "decisions": 661,
+  "diagnostics": {
+   "changed": {
+    "bound": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "dominance": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "precedence": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "windows": {
+     "city": 1,
+     "distribution": 1,
+     "forced_end": 0,
+     "refused": 1,
+     "set": 1
+    }
+   },
+   "reproduced": 1,
+   "sampled": 1,
+   "ys_den": 37,
+   "ys_num": 26
+  },
+  "evals": 564,
+  "exclusions": {
+   "A5": 0,
+   "G3": 0,
+   "G4": 3885,
+   "G5": 0,
+   "G5d": 14260,
+   "G6": 116,
+   "G7": 0
+  },
+  "feasible": 2,
+  "first_invalid": null,
+  "invalid": 0,
+  "ops": 20000,
+  "optimum": null,
+  "saturated_at": null,
+  "seed": 1,
+  "snapshots": [
+   {
+    "arcs_g12": 0,
+    "evals": 3,
+    "good": 0,
+    "incumbent": null,
+    "memo": 3,
+    "ops": 0,
+    "saturated": false
+   }
+  ],
+  "targets": {
+   "first": 6410,
+   "gap10": null,
+   "gap5": null,
+   "optimum": null
+  }
+ },
+ "tip": "69c573e43fa28356a5401cd670e6a8105491d8b41c8fea35871d2ed60927b17a"
+}

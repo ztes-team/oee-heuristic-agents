@@ -1,0 +1,142 @@
+{
+ "decisions": 2000,
+ "events": 2003,
+ "native_sha256": "02395779059900047aa93aca8ee6be93f485cf56a2cc869a22c49fe6c0a7c3ac",
+ "record_sha256": "576236b2c7719a9202e3956e8f9d19683f10a897efe94ccdfba94998032af78c",
+ "summary": {
+  "attempts": 224,
+  "best": 3786,
+  "best_walk": [
+   0,
+   29,
+   9,
+   5,
+   37,
+   8,
+   16,
+   17,
+   13,
+   21,
+   26,
+   32,
+   33,
+   1,
+   4,
+   7,
+   14,
+   20,
+   24,
+   31,
+   15,
+   38,
+   34,
+   6,
+   12,
+   11,
+   19,
+   28,
+   27,
+   30,
+   22,
+   23,
+   25,
+   18,
+   2,
+   3,
+   36,
+   10,
+   35
+  ],
+  "checks": 42574,
+  "curve": [
+   [
+    0,
+    3786
+   ]
+  ],
+  "decisions_with_two_fresh": 614,
+  "examples": [
+   {
+    "constructor": 2,
+    "decision": 617,
+    "opening": 1851,
+    "prefix": [
+     0,
+     29,
+     9,
+     5,
+     37,
+     8,
+     16,
+     17,
+     13,
+     21,
+     26,
+     32,
+     33,
+     1,
+     4,
+     7,
+     14,
+     20,
+     24,
+     31,
+     15,
+     38,
+     34,
+     6,
+     11,
+     19,
+     23,
+     28,
+     30,
+     22,
+     12,
+     2
+    ],
+    "report_openings": [
+     1851,
+     1851
+    ],
+    "reports": [
+     18,
+     25
+    ],
+    "worlds": [
+     27,
+     27,
+     27,
+     18
+    ]
+   }
+  ],
+  "exclusions": {
+   "G3": 0,
+   "G4": 11487,
+   "G5": 0,
+   "G5d": 30353,
+   "G6": 689,
+   "G7": 45
+  },
+  "first_improvement": null,
+  "first_invalid": null,
+  "forced_ends": 221,
+  "invalid": 0,
+  "joint_changes": 1,
+  "joint_per_1000": 0.5,
+  "openings": 2000,
+  "ops": {
+   "contributions": 7921,
+   "judgments": 47652,
+   "ranking": 19069
+  },
+  "order": "RR",
+  "replays": 614,
+  "reproduced": 614,
+  "restarted": 113,
+  "seed": 1,
+  "start": 3786,
+  "tours": 0
+ },
+ "tip": "6a36236e3ff18c8085a867102b94827dad05389a7234a52928dbbcabb5dcf314"
+}

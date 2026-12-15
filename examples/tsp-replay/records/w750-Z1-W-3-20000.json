@@ -1,0 +1,67 @@
+{
+ "decisions": 543,
+ "events": 546,
+ "native_sha256": "bb1b82e7556156bd5fb383a5f43bcfc2366455f562a07496618bf449bd4740cb",
+ "record_sha256": "7aa1bd1c8db6f955c5ccf4672d1f393ba25336b1094d5b4c4e6c6cc2c69feb4a",
+ "summary": {
+  "arm": "Z1-W",
+  "attempts": 181,
+  "best": null,
+  "best_walk": null,
+  "budget": 20000,
+  "checks": 3735,
+  "counterexamples": [],
+  "curve": [],
+  "decisions": 543,
+  "diagnostics": {
+   "changed": {
+    "precedence": {
+     "city": 0,
+     "distribution": 1,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 1
+    }
+   },
+   "reproduced": 1,
+   "sampled": 1,
+   "ys_den": 36,
+   "ys_num": 0
+  },
+  "evals": 542,
+  "exclusions": {
+   "A5": 0,
+   "G3": 0,
+   "G4": 3735,
+   "G5": 0,
+   "G5d": 0,
+   "G6": 0,
+   "G7": 0
+  },
+  "feasible": 0,
+  "first_invalid": null,
+  "invalid": 0,
+  "ops": 20000,
+  "optimum": null,
+  "saturated_at": null,
+  "seed": 3,
+  "snapshots": [
+   {
+    "arcs_g12": 0,
+    "evals": 3,
+    "good": 0,
+    "incumbent": null,
+    "memo": 0,
+    "ops": 0,
+    "saturated": false
+   }
+  ],
+  "targets": {
+   "first": null,
+   "gap10": null,
+   "gap5": null,
+   "optimum": null
+  }
+ },
+ "tip": "8269100d75e9f12358a6f2333bf1c7a964709c3bec275ea0be4e1f4c4c01be28"
+}

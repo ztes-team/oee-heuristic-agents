@@ -1,0 +1,137 @@
+{
+ "decisions": 655,
+ "events": 658,
+ "native_sha256": "4bcdc4741e139e620d58b0b644d40cab8c57655efb827ca2e18fd087c84bafe0",
+ "record_sha256": "2db216c982bfab56217c4165eed8e867aa8e2f7fdff34656a4ada5a95b8619d7",
+ "summary": {
+  "arm": "Z2",
+  "attempts": 91,
+  "best": 4742,
+  "best_walk": [
+   0,
+   13,
+   38,
+   35,
+   30,
+   23,
+   4,
+   14,
+   8,
+   16,
+   26,
+   36,
+   20,
+   10,
+   15,
+   3,
+   11,
+   7,
+   9,
+   25,
+   27,
+   22,
+   6,
+   12,
+   33,
+   34,
+   19,
+   37,
+   1,
+   31,
+   17,
+   29,
+   24,
+   28,
+   32,
+   5,
+   18,
+   21,
+   2
+  ],
+  "budget": 20000,
+  "checks": 18298,
+  "counterexamples": [],
+  "curve": [
+   [
+    852,
+    4950
+   ],
+   [
+    18227,
+    4742
+   ]
+  ],
+  "decisions": 655,
+  "diagnostics": {
+   "changed": {
+    "bound": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "dominance": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "precedence": {
+     "city": 0,
+     "distribution": 0,
+     "forced_end": 0,
+     "refused": 0,
+     "set": 0
+    },
+    "windows": {
+     "city": 1,
+     "distribution": 1,
+     "forced_end": 0,
+     "refused": 1,
+     "set": 1
+    }
+   },
+   "reproduced": 1,
+   "sampled": 1,
+   "ys_den": 26,
+   "ys_num": 20
+  },
+  "evals": 566,
+  "exclusions": {
+   "A5": 0,
+   "G3": 0,
+   "G4": 3914,
+   "G5": 0,
+   "G5d": 14260,
+   "G6": 124,
+   "G7": 0
+  },
+  "feasible": 2,
+  "first_invalid": null,
+  "invalid": 0,
+  "ops": 20000,
+  "optimum": null,
+  "saturated_at": null,
+  "seed": 3,
+  "snapshots": [
+   {
+    "arcs_g12": 0,
+    "evals": 2,
+    "good": 0,
+    "incumbent": null,
+    "memo": 2,
+    "ops": 0,
+    "saturated": false
+   }
+  ],
+  "targets": {
+   "first": 852,
+   "gap10": null,
+   "gap5": null,
+   "optimum": null
+  }
+ },
+ "tip": "19ca4a4a2efd316963be83e03513e6b153dca340d19c4ce70a893ff1ca3f7c9c"
+}

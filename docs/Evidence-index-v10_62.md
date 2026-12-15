@@ -1,14 +1,29 @@
 # Evidence index for *Observable, Governable, Cooperative* (manuscript v10.62 and later)
 
 Each entry identifies the evidence, the command and the expected result. Run the commands with
-Python 3.12 or later from the root of a checkout of release `jair-v10.62`, the revision cited in
-[11]. `main_runs.jsonl` (165,162,539 bytes, CC BY 4.0) is published as an asset of that release and
-with its Zenodo archive (Data Availability Statement of the paper); put it in the root of the
-checkout for the checks that read the original rows. The other checks need only the checkout.
+Python 3.12 or later from the root of a checkout of the revision cited in [11]. The original
+`main_runs.jsonl` is not part of the checkout; it is to be published with the release of that
+revision. Use the checks that read original rows only with a copy matching the byte count and
+digest given below; every other check needs only the checkout.
 
 ZTES Minimal ([ztes-team/ztes-minimal](https://github.com/ztes-team/ztes-minimal)) holds the
 substrate, the external-service examples and the language reference; its checks are marked
 **ztes-minimal** and run from the root of its checkout at the revision cited in [15].
+
+## Decision replay (Section 5.6, Table 10)
+
+The [reproduction guide](../examples/tsp-replay/README.md) and
+[manifest](../examples/tsp-replay/verified.json) cover 54 short native reruns
+(128,731 decisions), four cooperative prefixes (58,148 openings including a pilot) and
+one constructed P3 control. The 59 decision records are in `examples/tsp-replay/records`; all
+replay in full within that scope (`59` lines ending in `full replay OK`).
+The 202 changes in the main study and the original certificate totals remain native.
+
+```sh
+python -B examples/tsp-replay/check_records.py examples/tsp-replay/records --workers 3
+python -B examples/tsp-replay/study.py all ../regenerated --workers 3
+python -B examples/tsp-replay/check_records.py ../regenerated --workers 3
+```
 
 ## The raw run log
 
