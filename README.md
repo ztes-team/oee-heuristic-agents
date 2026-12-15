@@ -107,8 +107,7 @@ This repository is the executable supplement of two papers.
   describes these examples in §8.9 and Table 8, and relies on them in Table 10 (its contributions
   and their executable confirmation). Section, table, theorem and corollary numbers in this
   repository, wherever a paper is not named otherwise, refer to version 6 of this paper.
-* **The companion paper**: *Observable, Governable, Cooperative: Execution Analytics and Adaptive
-  Heuristic Agents in the OEE Calculus* (M. Radenković, Prokhorov, Labus, B. Radenković), in
+* **The companion paper**: *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus* (M. Radenković, Prokhorov, Labus, B. Radenković), in
   preparation [2]. It studies the heuristics of this repository as observable, governable and
   cooperative agents. The KPI profiles, the results over many seeds and the worker trials of the
   scripts are its measurements. Its numbering is not final.
@@ -237,7 +236,7 @@ result of the papers.
    Execution for Interacting Binary Relations*. Preprint, version 6. Zenodo **2026**.
    https://doi.org/10.5281/zenodo.24665076
 2. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *Observable, Governable, Cooperative:
-   Execution Analytics and Adaptive Heuristic Agents in the OEE Calculus*. In preparation.
+   A Taxonomy of Heuristic Knowledge in the OEE Calculus*. In preparation.
 3. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *ZTES: a minimal Zero Tier Execution
    Substrate for the OEE calculus*, software, version 0.1.2, Zenodo, 2026. https://doi.org/10.5281/zenodo.24608321;
    used here at revision db8926c

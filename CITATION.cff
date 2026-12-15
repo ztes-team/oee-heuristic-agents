@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 title: "OEE heuristic agents: lifted heuristic search and k-SAT on the zero-tier execution substrate"
 type: software
-version: 1.0.3
-date-released: 2026-11-27
+version: 1.1.0
+date-released: 2026-12-15
 doi: "10.5281/zenodo.24416246"
 identifiers:
   - type: doi
@@ -48,8 +48,7 @@ abstract: >-
   record, and every run replays. Cooperative variable neighborhood search on the travelling
   salesman problem, an adaptive agent, an exact reference (CPTL) and k-SAT as evolutive consensus.
   Executable supplement to "A Calculus of Execution for Interacting Binary Relations" and to
-  "Observable, Governable, Cooperative: Execution Analytics and Adaptive Heuristic Agents in the OEE
-  Calculus" (in preparation).
+  "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus" (in preparation).
 keywords: [execution calculus, metaheuristics, variable neighborhood search, travelling salesman problem, SAT, clause learning, evolutive consensus, replay]
 references:
   - type: software
@@ -93,7 +92,7 @@ references:
     notes: "DOI 10.2298/FUEE2604723R"
     url: "https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966"
   - type: unpublished
-    title: "Observable, Governable, Cooperative: Execution Analytics and Adaptive Heuristic Agents in the OEE Calculus"
+    title: "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus"
     authors:
       - {family-names: "Radenković", given-names: "Miloš"}
       - {family-names: "Prokhorov", given-names: "Sergei"}

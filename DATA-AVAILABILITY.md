@@ -12,17 +12,17 @@ lists every study and run set.
 
 | Repository | Zenodo (all versions) | Revision cited in the paper | Holds |
 |---|---|---|---|
-| [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents) | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) | release `jair-v10.62`; frozen analyses at `d9512216` | the laboratories, the preregistered experiments, the exploratory studies of rule revision and language-model repair, their records and analyses |
+| [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents) | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) | release `v1.1.0`; frozen analyses at `d9512216` | the laboratories, the preregistered experiments, the exploratory studies of rule revision and language-model repair, their records and analyses |
 | [ZTES Minimal](https://github.com/ztes-team/ztes-minimal) | [10.5281/zenodo.24416119](https://doi.org/10.5281/zenodo.24416119) | `db8926cf` (pinned in [requirements.txt](requirements.txt)) | the substrate, the language reference, the external-service examples (language models, quantum processors, GPU routing) and their records |
 
-The cited Zenodo versions (1.0.3 of this repository, 0.1.2 and 0.1.3 of ZTES Minimal) predate the
-revisions above; the revisions are the reference.
+Version 1.1.0 of this repository and version 0.1.4 of ZTES Minimal archive these revisions on
+Zenodo; the earlier versions (1.0.3 of this repository, 0.1.2 and 0.1.3 of ZTES Minimal) predate them.
 
 ## What each study deposits
 
 | Study (paper) | Execution | Records and results | Where |
 |---|---|---|---|
-| tsp-anomaly, tsp-coop: main runs (§5.3, §6.2–6.4, Tables 8, 10, 11) | native | the raw run log `main_runs.jsonl` (165,162,539 bytes, SHA-256 `6bd43f3d22866424d906f5ca5d477ace28ede5ddf2332d598ca0891b123506a9`), an asset of release `jair-v10.62`; the frozen analyses; the corrected fresh-report count (234 joint changes in the frozen analysis, 202 after the correction); the exact HiGHS values | release asset; [`examples/tsp-anomaly/results`](examples/tsp-anomaly/results), [`examples/tsp-coop/fresh_mask_runs.jsonl`](examples/tsp-coop/fresh_mask_runs.jsonl), [`examples/tsp-anomaly/exact_complete.json`](examples/tsp-anomaly/exact_complete.json) |
+| tsp-anomaly, tsp-coop: main runs (§5.3, §6.2–6.4, Tables 8, 10, 11) | native | the raw run log `main_runs.jsonl` (165,162,539 bytes, SHA-256 `6bd43f3d22866424d906f5ca5d477ace28ede5ddf2332d598ca0891b123506a9`), an asset of release `v1.1.0`; the frozen analyses; the corrected fresh-report count (234 joint changes in the frozen analysis, 202 after the correction); the exact HiGHS values | release asset; [`examples/tsp-anomaly/results`](examples/tsp-anomaly/results), [`examples/tsp-coop/fresh_mask_runs.jsonl`](examples/tsp-coop/fresh_mask_runs.jsonl), [`examples/tsp-anomaly/exact_complete.json`](examples/tsp-anomaly/exact_complete.json) |
 | tsp-anomaly: H1 audit (§5.6, Table 11) | native | the recount of 1,533 saved G6 cuts in 79 runs against the designated optimal tours, with archived witness tours for all eight cases | [`examples/tsp-anomaly/h1-audit`](examples/tsp-anomaly/h1-audit/README.md) |
 | tsp-zero pilot (§5.3, §6.2) | native | 660 run summaries: 346 preserved and 314 native reruns of jobs whose records were not preserved, each row with its source | [`results/tsp-zero`](results/tsp-zero/README.md) |
 | decision replay (§5.6) | ZTES | 59 ZTES records (54 short tsp-anomaly runs, four tsp-coop prefixes, P3) with their manifest | [`examples/tsp-replay`](examples/tsp-replay/README.md) |
@@ -39,7 +39,7 @@ costs and probes later shortened from the paper, is archived in
 ## Limitations
 
 * `main_runs.jsonl` is not in the Git history because of its size; it is published as an asset of
-  release `jair-v10.62` and in its Zenodo archive. The checks that read the original rows need it;
+  release `v1.1.0` and in a Zenodo dataset. The checks that read the original rows need it;
   all other checks run from a checkout.
 * The tsp-zero records are native run summaries. The event-by-event ZTES check planned for its
   seeds 1–3 was not made, and the 314 reruns stand in for records that were not preserved.

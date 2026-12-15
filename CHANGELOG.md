@@ -2,10 +2,12 @@
 
 Section, table and theorem numbers refer to version 6 of the base paper, *A Calculus of Execution
 for Interacting Binary Relations* (https://doi.org/10.5281/zenodo.24665076). The companion
-paper, *Observable, Governable, Cooperative: Execution Analytics and Adaptive Heuristic Agents in the
-OEE Calculus*, is in preparation and is named by its title only.
+paper, *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*, is in preparation and is named by its title only.
 
-## Unreleased
+## 1.1.0 (2026-12-15)
+
+* Version 1.1.0 archives the revision cited by the companion paper. The metadata name the paper by its
+  current title, and the original run log `main_runs.jsonl` is an asset of this release.
 
 * `docs/appendix-a-v10_75.md`: the full text of the paper's Appendix A in manuscript v10.75,
   archived before the appendix was shortened; linked from `DATA-AVAILABILITY.md`.
