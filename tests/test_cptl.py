@@ -116,7 +116,7 @@ def test_the_same_lineages_by_workers_under_random_schedules_and_killed_workers(
         rnd = random.Random(seed)
         store = MemoryStore()
         workers.run(case_system(guard_sequence(size)), store, log=lambda *_: None,
-                    hesitate=lambda: time.sleep(rnd.random() * 0.002))
+                    hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
         C = list(read(store))
         assert verify(C) == [] and lineages(C) == expected
     for seed in range(2):

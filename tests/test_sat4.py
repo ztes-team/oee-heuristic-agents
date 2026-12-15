@@ -66,7 +66,7 @@ def test_example_meets_its_expected_end_and_replays(agenda):
 
 def test_workers_meet_the_same_expectations_and_replay():
     system, store = System(EXAMPLE), MemoryStore()
-    workers.run(system, store, log=quiet)
+    workers.run(system, store, log=quiet, timeout=300.0)
     record = list(read(store))
     assert check_expect(system, record, log=quiet, any_schedule=True) == []
     assert verify(record) == []
@@ -157,7 +157,7 @@ def test_the_same_lineages_under_random_schedules_and_killed_workers(agenda):
     for seed in range(3):
         rnd = random.Random(seed)
         store = MemoryStore()
-        workers.run(System(EXAMPLE), store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.003))
+        workers.run(System(EXAMPLE), store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.003), timeout=300.0)
         record = list(read(store))
         assert verify(record) == [] and lineages(record) == expected
     for seed in range(3):

@@ -7,6 +7,9 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* Tests: every run by workers waits up to 300 s, as the ksat tests already did. Under parallel load
+  the default 60 s of `workers.run` expired in two VNS tests that pass when run alone.
+
 * `examples/tsp-replay` compares native and ZTES decisions for 54 short runs and four
   cooperative prefixes. The P3 fixture is a separate control. The records include the active
   specifications and a manifest for replay. Full-scale results are native. The 59 records are

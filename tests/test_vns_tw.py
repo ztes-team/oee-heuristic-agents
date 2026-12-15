@@ -262,7 +262,7 @@ def test_without_the_chance_constraint_the_search_is_blind_to_the_environment(pl
 def test_the_synchronous_form_gives_the_same_histories_by_workers(central):
     rnd = random.Random(1)
     s, store = system(), MemoryStore()
-    workers.run(s, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.002))
+    workers.run(s, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
     C = list(read(store))
     assert verify(C) == [] and lineages(C) == lineages(central[1])
 
@@ -270,7 +270,7 @@ def test_the_synchronous_form_gives_the_same_histories_by_workers(central):
 def test_the_asynchronous_form_is_verifiable_by_workers():
     rnd = random.Random(1)
     s, store = system(), MemoryStore()
-    workers.run(s, store, log=quiet, plan=ASYNC, hesitate=lambda: time.sleep(rnd.random() * 0.002))
+    workers.run(s, store, log=quiet, plan=ASYNC, hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
     C = list(read(store))
     assert verify(C) == []
     v = [b["value"] for b in values(C, "incumbent")]

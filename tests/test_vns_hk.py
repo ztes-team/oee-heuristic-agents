@@ -153,7 +153,7 @@ def test_an_interrupted_run_continues_to_the_same_record(central):
 @pytest.mark.parametrize("backend", STORES)
 def test_by_workers_on_every_store(backend, central, tmp_path):
     system, store = System(HK), STORES[backend](tmp_path)
-    workers.run(system, store, log=quiet)
+    workers.run(system, store, log=quiet, timeout=300.0)
     holds_under_any_schedule(system, read(store), central)
 
 
@@ -164,7 +164,7 @@ def test_the_same_histories_under_random_schedules_and_killed_workers(central):
     for seed in range(3):
         rnd = random.Random(seed)
         system, store = System(HK), MemoryStore()
-        workers.run(system, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.002))
+        workers.run(system, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
         C = read(store)
         holds_under_any_schedule(system, C, central)
         assert lineages(C) == expected

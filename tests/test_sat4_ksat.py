@@ -197,7 +197,7 @@ def test_workers_give_the_lineages_of_the_agenda_for_every_k(k):
     for seed in range(2):
         rnd = random.Random(seed)
         system, store = System.from_dict(d), MemoryStore()
-        workers.run(system, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.003))
+        workers.run(system, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.003), timeout=300.0)
         record = list(read(store))
         assert verify(record) == [] and lineages(record) == expected
         assert check_expect(system, record, log=quiet, any_schedule=True) == []

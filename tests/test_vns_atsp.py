@@ -133,6 +133,6 @@ def test_both_synchronous_forms_give_the_same_histories_by_workers(plan, central
     expected = lineages((central if plan is None else asym)[1])
     rnd = random.Random(1)
     system, store = System(ATSP), MemoryStore()
-    workers.run(system, store, log=quiet, plan=plan, hesitate=lambda: time.sleep(rnd.random() * 0.002))
+    workers.run(system, store, log=quiet, plan=plan, hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
     C = read(store)
     assert verify(list(C)) == [] and lineages(C) == expected

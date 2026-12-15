@@ -119,7 +119,7 @@ def test_an_interrupted_run_continues_to_the_same_record(central):
 @pytest.mark.parametrize("backend", STORES)
 def test_by_workers_on_every_store(backend, central, tmp_path):
     system, store = System(VNS), STORES[backend](tmp_path)
-    workers.run(system, store, log=quiet)
+    workers.run(system, store, log=quiet, timeout=300.0)
     holds_under_any_schedule(system, read(store), central)
 
 
@@ -164,7 +164,7 @@ def run_with_failures(system, store, seed, chance=0.15):
     threads = [threading.Thread(target=supervise, args=(a,), daemon=True) for a in system.abstractions]
     for t in threads:
         t.start()
-    workers.run(system, store, local=False, log=quiet)
+    workers.run(system, store, local=False, log=quiet, timeout=300.0)
     for t in threads:
         t.join(timeout=5)
     return deaths
@@ -267,7 +267,7 @@ def test_synchronous_cooperation_gives_the_same_histories_under_every_schedule(c
     for seed in range(4):
         rnd = random.Random(seed)
         system, store = System(VNS), MemoryStore()
-        workers.run(system, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.002))
+        workers.run(system, store, log=quiet, hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
         C = read(store)
         holds_under_any_schedule(system, C, central)
         assert lineages(C) == expected
@@ -294,7 +294,7 @@ def test_asynchronous_cooperation_is_verifiable_under_every_schedule():
     for seed in range(3):
         rnd = random.Random(seed)
         system, store = System(VNS), MemoryStore()
-        workers.run(system, store, log=quiet, plan=ASYNC, hesitate=lambda: time.sleep(rnd.random() * 0.002))
+        workers.run(system, store, log=quiet, plan=ASYNC, hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
         C = read(store)
         assert verify(list(C)) == []
         lengths = [b["length"] for b in values(C, "incumbent")]
@@ -362,7 +362,7 @@ def test_the_asymmetric_neighborhood_gives_the_same_histories_under_every_schedu
     for seed in range(2):
         rnd = random.Random(seed)
         system, store = System(VNS), MemoryStore()
-        workers.run(system, store, log=quiet, plan=ASYM, hesitate=lambda: time.sleep(rnd.random() * 0.002))
+        workers.run(system, store, log=quiet, plan=ASYM, hesitate=lambda: time.sleep(rnd.random() * 0.002), timeout=300.0)
         C = read(store)
         assert verify(list(C)) == [] and lineages(C) == expected
 
