@@ -24,7 +24,15 @@ conjunction of the clause criteria over the shared record.
 
 `tests/test_ksat.py` checks ksat against definitions written in the test: all assignments, a DPLL
 procedure and a checker of resolution proofs. It also checks that the record is the native
-execution of the same relations.
+execution of the same relations. `test_first_branch_after_adaptation_uses_the_new_policy`
+compares the two decision rules on the same recorded prefix of `random20`.
+
+For the companion paper, `tests/test_sat_prefixes.py` checks all four first-use prefixes
+in both replay modes. `tests/test_complete_proof.py` also exercises duplicate or missing
+pairs and groups, an altered percentage median and a bad proof hash under `python -O`.
+`tests/test_ftv38_evidence.py` reconstructs the four archived draws and verifies the corrected
+summary. `tests/test_h1_summaries.py` checks the public G6 summaries. For new runs,
+`tests/test_g6_evidence.py` checks the actual source of a cut and rejects a later witness.
 
 | Test | What it checks |
 |---|---|

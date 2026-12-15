@@ -1,10 +1,10 @@
 # Evidence index for *Observable, Governable, Cooperative* (manuscript v10.62 and later)
 
-For each main result of the paper: the data it rests on, the command that checks it, and the output
-expected. Run the commands from the root of a checkout of release `jair-v10.62` with Python 3.12 or
-later. `main_runs.jsonl` (165,162,539 bytes) is an asset of that release; put it in the root of the
-checkout. The outputs below were obtained on 15 December 2026; a line in *italics* states a
-requirement instead.
+Each entry identifies the evidence, the command and the expected result. Use Python 3.12 or
+later at the root of the checkout containing this index. The revision cited in manuscript
+v10.69 (`832369da`) precedes the portable complete-proof verifier. Use the scripts and tests
+from this checkout for the additional checks below. The historical source log is a separate
+input. Its public download location remains unconfirmed.
 
 ZTES Minimal ([ztes-team/ztes-minimal](https://github.com/ztes-team/ztes-minimal)) holds the
 substrate, the external-service examples and the language reference; its checks are marked
@@ -12,11 +12,33 @@ substrate, the external-service examples and the language reference; its checks 
 
 ## The raw run log
 
+The two H1 checks against the original rows and both versions of `analysis.py` require
+`main_runs.jsonl` (165,162,539 bytes) in the repository root. Confirm its hash first.
+The public summary checks below run without this file.
+
 | Claim | Data | Command | Expected |
 |---|---|---|---|
 | The archived log is the original | `main_runs.jsonl` | `sha256sum main_runs.jsonl` (PowerShell: `Get-FileHash main_runs.jsonl`) | `6bd43f3d22866424d906f5ca5d477ace28ede5ddf2332d598ca0891b123506a9` |
 
 ## tsp-anomaly (Sections 5.3, 6.3; Tables 8 and 11; Figure 3)
+
+### Interpreting the historical analyses
+
+The two frozen reports use the original classification. Updating the reference tour costs in
+`analysis-exact-complete` leaves that classification in place. Read the results separately.
+
+| Question | Historical observation | Additional check |
+|---|---|---|
+| Was a prefix of the designated optimal tour excluded? | 1,533 saved G6 examples across 79 runs | 11 feasible witnesses for eight cases preserve the optimal cost with the same suffix. The original certifying prefix is unknown. |
+| Was a certificate reported invalid? | The anomaly summary records zero invalid certificates. | Witness substitution checks dominance for the saved examples. It cannot recheck every issued certificate. |
+| Did withholding two fresh reports jointly change the choice in ftv38? | The original city mask gave 234 openings. | Masking the individual publications removes 33 and adds one, giving 202 of 225,808 eligible openings. The pilot median remains 3, below 5. PR versus RR is descriptive. |
+
+Run `python -B examples/tsp-anomaly/h1-audit/check_summaries.py` for the witness costs and
+the coverage of 1,533 references. Run `python -m pytest -q tests/test_ftv38_evidence.py` for
+the native recount summary and the four saved draws. For new runs, see the
+[G6 recording example](../examples/tsp-anomaly/h1-audit/README.md#recording-evidence-in-new-runs).
+
+### Reproduction from the source log
 
 | Claim | Data | Command | Expected |
 |---|---|---|---|
@@ -34,6 +56,12 @@ substrate, the external-service examples and the language reference; its checks 
 | The four-way examples of Table 10 (openings 1,851 and 458 of RR seed 1, 40,954 of RR seed 28) | `examples/tsp-coop/fresh_mask_witnesses.jsonl` | the records with these `seed` and `opening` | the choices and bounds of Table 10 and Section 6.4 |
 
 ## ksat-sym, the small study (Sections 5.4, 6.1)
+
+Run `python -m pytest -q tests/test_sat_prefixes.py` to check all four stored first-use
+records under the installed ZTES in both replay modes (56, 65, 59 and 55 events).
+Regenerating the records still requires the original witness environment below.
+The portable complete-proof check covers all 12 ordered pairs exactly once, both arms and
+all four size groups, including the medians of the individual percentage differences.
 
 | Claim | Data | Command | Expected |
 |---|---|---|---|

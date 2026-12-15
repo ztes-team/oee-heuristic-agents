@@ -46,10 +46,12 @@ any run ("design"). Changes after a pilot are dated amendments in each `DESIGN.m
 
 ## Randomness
 
-Every draw is counter-based (`protocol/rng.py`, rule C2 of `protocol/PROTOCOL-COMMON.md`): the first eight
-bytes of SHA-256 over `[seed, stream, agent, decision, index]`, turned into a choice by integer arithmetic.
-The value is recorded with each decision, so the same seed gives the same draws on every machine and in
-every recomputation.
+For the native TSP protocol, `protocol/rng.py` takes the first eight bytes of SHA-256 over
+`[seed, stream, agent, decision, index]` (rule C2). Integer arithmetic turns the draw into a choice.
+A replay regenerates the draw from this key. The four examples in
+[`fresh_mask_witnesses.jsonl`](../examples/tsp-coop/fresh_mask_witnesses.jsonl) also store it as
+`u64`. The per-run summaries omit the individual draws. Reconstructing a choice also requires
+the eligible candidates in order and their weights.
 
 ## Exploratory studies
 

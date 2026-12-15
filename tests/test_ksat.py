@@ -418,6 +418,33 @@ def test_adapt_puts_the_second_policy_in_force_at_its_event(committed):
     assert not judges(record, switch, other)                              # not the designated version
 
 
+def test_first_branch_after_adaptation_uses_the_new_policy(committed):
+    """PHP ends without another branch. random20 actually invokes both policies."""
+    _, record = committed["random20"]
+    switch, = positions(record, "adapt")
+    assert positions(record, "learn")[2] < switch < positions(record, "learn")[3]
+    carried, = record[switch]["coord"]["carries"]["specs"]
+    decisions = positions(record, "decide")
+    before = [n for n in decisions if n < switch]
+    after = [n for n in decisions if n > switch]
+    assert before and after
+    old = record[before[-1]]["coord"]["ontology"]
+    new = carried["addr"]
+    assert (carried["abstraction"], carried["role"], carried["version"]) == ("decide", "ontology", 2)
+    assert old != new
+    assert all(record[n]["coord"]["ontology"] == old for n in before)
+    assert all(record[n]["coord"]["ontology"] == new for n in after)
+    assert len({record[n]["coord"]["criterion"] for n in decisions}) == 1
+    # The old rule is evaluated on the very same prefix, without appending its proposal.
+    first = after[0]
+    prefix = record[:first]
+    alternative = evaluation.realize(prefix, lookups.load(prefix, old))
+    actual = evaluation.realize(prefix, lookups.load(prefix, new))
+    assert actual == record[first]["payload"]
+    assert (alternative["literals"], actual["literals"]) == ([16], [-7])
+    assert judges(record, first, alternative) and judges(record, first, actual)
+
+
 @pytest.mark.parametrize(("n", "m", "seed"), [(12, 51, 4), (16, 68, 1), (20, 85, 1)])
 def test_the_change_of_policy_changes_the_course_and_not_the_verdict(n, m, seed):
     variables, formula = ks.random_kcnf(n, m, 3, seed)

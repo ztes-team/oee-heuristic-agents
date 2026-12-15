@@ -108,6 +108,10 @@ The disk store with ninety workers is another matter. Every worker polls the sha
    - Every non-empty learned clause carries exactly its two specifications and the next version of `round`. They are active from its event and not before. The next frame is made by the new version of `round`, whose horizon includes the new clause, and the new clause speaks first on the new epoch.
    - $\tau_{root}$ refuses a version with a gap and an ontology without its criterion. The criterion of learn refuses carried specifications that are not exact.
    - `adapt` acts after the third learned clause. Every decision before it is made by version 1 of `decide` and every one after it by version 2, all judged by the same criterion (D2). Between the third conflict and the change, version 1 proposes nothing. The criterion of `adapt` refuses false evidence, a change before the threshold, a second change and another version.
+   - In `php43`, the revision becomes active but there is no later branch. In `random20`, nine
+     decisions use version 2. At the first such decision, the old rule proposes +16 on the same
+     prefix where the active rule proposes −7. Both pass the unchanged criterion. Only −7 is
+     recorded. This comparison isolates the immediate effect of the rule on that decision.
    - With and without the change, the course of the search differs and the verdict does not.
 7. **The checks applied to every example.**
    - An interrupted run continues to the same record, after every event of PHP(3,2) with the change of policy after the first conflict, and before every carrying event of PHP(4,3).
