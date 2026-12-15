@@ -74,7 +74,7 @@ The agents start from the [library of general units G1–G15](library/README.md)
 | [`llm-mfe`](examples/llm-mfe/DESIGN.md) | Map–Filter–Emit over the record, with a language model as one cheap mapper | design | §7.2 |
 
 `llm-repair` runs the example `llm-organize` of ZTES Minimal with its external services. All
-examples run on ZTES Minimal at revision 0c29c17, pinned in `requirements.txt`.
+examples run on ZTES Minimal at revision db8926c, pinned in `requirements.txt`.
 
 ## The two papers
 
@@ -107,11 +107,11 @@ repository, the command that produces it and the test that checks it.
 The examples are systems for [ZTES](https://github.com/ztes-team/ztes-minimal), and their output is
 that of ZTES. If the calculus is new to you, read first, in ztes-minimal:
 
-* [`docs/tour.md`](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/docs/tour.md): one invocation
+* [`docs/tour.md`](https://github.com/ztes-team/ztes-minimal/blob/db8926cf5f105823a6933811b73055a5a445cb97/docs/tour.md): one invocation
   from start to finish, the base paper mapped to the code;
-* [`docs/glossary.md`](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/docs/glossary.md): the
+* [`docs/glossary.md`](https://github.com/ztes-team/ztes-minimal/blob/db8926cf5f105823a6933811b73055a5a445cb97/docs/glossary.md): the
   terms of the papers next to those of the output;
-* [`docs/writing-a-system.md`](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/docs/writing-a-system.md):
+* [`docs/writing-a-system.md`](https://github.com/ztes-team/ztes-minimal/blob/db8926cf5f105823a6933811b73055a5a445cb97/docs/writing-a-system.md):
   the files of an abstraction, which every example here follows.
 
 Eight terms are enough to read this page:
@@ -132,7 +132,7 @@ Eight terms are enough to read this page:
 Python 3.12 or later.
 
 ```
-pip install -r requirements.txt               # ZTES Minimal at 0c29c17 from GitHub, the revision the examples were checked with
+pip install -r requirements.txt               # ZTES Minimal at db8926c from GitHub, the revision the examples were checked with
 python -m ztes run examples/vns               # under the agenda: the report, R2 and the expected end
 python -m ztes run examples/vns --workers     # phase 3 by one worker per abstraction
 python -m ztes run examples/vns --record DIR  # keep the record; then: python -m ztes explain DIR 220
@@ -191,7 +191,7 @@ docs/laboratories.md      each laboratory in a paragraph
 docs/tests.md             what each test shows
 REPRODUCING.md            every result of both papers: command, output, test
 CHANGELOG.md              what changed between versions
-requirements.txt          ZTES Minimal at 0c29c17, the revision the examples were checked with
+requirements.txt          ZTES Minimal at db8926c, the revision the examples were checked with
 ```
 
 ## Tests
@@ -213,7 +213,7 @@ result of the papers.
    Execution Analytics and Adaptive Heuristic Agents in the OEE Calculus*. In preparation.
 3. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *ZTES: a minimal Zero Tier Execution
    Substrate for the OEE calculus*, software, version 0.1.2, Zenodo, 2026. https://doi.org/10.5281/zenodo.24608321;
-   used here at revision 0c29c17
+   used here at revision db8926c
 4. Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. Zero Tier Execution
    Substrate for Evolutionary Software Systems. *Systems* **2026**, 14, 547.
    https://doi.org/10.3390/systems14050547
@@ -232,7 +232,9 @@ result of the papers.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+Code: MIT, see [LICENSE](LICENSE). Records, results and documentation: CC BY 4.0, see
+[LICENSE-DATA.md](LICENSE-DATA.md), which also lists the third-party inputs and service answers that
+keep their own terms.
 
 ## Notice
 

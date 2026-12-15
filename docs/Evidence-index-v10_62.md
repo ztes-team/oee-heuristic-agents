@@ -1,10 +1,10 @@
 # Evidence index for *Observable, Governable, Cooperative* (manuscript v10.62 and later)
 
-Each entry identifies the evidence, the command and the expected result. Use Python 3.12 or
-later at the root of the checkout containing this index. The revision cited in manuscript
-v10.69 (`832369da`) precedes the portable complete-proof verifier. Use the scripts and tests
-from this checkout for the additional checks below. The historical source log is a separate
-input. Its public download location remains unconfirmed.
+Each entry identifies the evidence, the command and the expected result. Run the commands with
+Python 3.12 or later from the root of a checkout of release `jair-v10.62`, the revision cited in
+[11]. `main_runs.jsonl` (165,162,539 bytes, CC BY 4.0) is published as an asset of that release and
+with its Zenodo archive (Data Availability Statement of the paper); put it in the root of the
+checkout for the checks that read the original rows. The other checks need only the checkout.
 
 ZTES Minimal ([ztes-team/ztes-minimal](https://github.com/ztes-team/ztes-minimal)) holds the
 substrate, the external-service examples and the language reference; its checks are marked

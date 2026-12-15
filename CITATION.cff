@@ -21,7 +21,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24608970"
     description: "Version 1.0.3"
-license: MIT
+license:
+  - MIT
+  - CC-BY-4.0
 repository-code: "https://github.com/ztes-team/oee-heuristic-agents"
 authors:
   - family-names: "Radenković"

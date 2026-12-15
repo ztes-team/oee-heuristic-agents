@@ -13,17 +13,17 @@ This repository is the executable supplement of two papers.
 
 The examples of the base paper that run without heuristics (√2, the Dedekind cut, prime witnesses,
 factorization, the payment, exact TSP, the ant colony and the eight defects) are reproduced in
-[ztes-minimal](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/REPRODUCING.md).
+[ztes-minimal](https://github.com/ztes-team/ztes-minimal/blob/db8926cf5f105823a6933811b73055a5a445cb97/REPRODUCING.md).
 
 ```bash
-pip install -r requirements.txt          # Python 3.12 or later; ZTES Minimal at 0c29c17, the revision the examples were checked with
+pip install -r requirements.txt          # Python 3.12 or later; ZTES Minimal at db8926c, the revision the examples were checked with
 python -m pytest -q                      # every check below, in about seven minutes
 python -m pytest -q -m "not slow"        # a fast subset without the repeated runs by workers, about two minutes
 ```
 
 Every `run` ends with `R2  replay of N events: OK` (the whole record replayed from the empty prefix)
 and `Expect  OK` (the end stated in `system.json` holds). The terms of the output are those of
-ZTES; [its glossary](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/docs/glossary.md) gives
+ZTES; [its glossary](https://github.com/ztes-team/ztes-minimal/blob/db8926cf5f105823a6933811b73055a5a445cb97/docs/glossary.md) gives
 them next to the terms of the papers. In particular, the output prints Not Yet for an invocation
 that gave no candidate, which the base paper calls Pending.
 

@@ -7,6 +7,17 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* Records, results and documentation, the release assets included, are licensed under CC BY 4.0
+  (`LICENSE-DATA.md`); the code stays under MIT. Third-party instances and the text returned by language
+  models keep their own terms.
+* ZTES Minimal pinned at revision db8926c: the replay checks hold under `python -O`, `verify` rejects
+  missing, empty or gapped records, and the disk record no longer evicts history. The examples and
+  tests give the same records as with 0c29c17.
+* `verify_proofs.py` requires all 12 ordered pairs, the four groups and the percent medians, with checks
+  that also hold under `python -O`. New tests: the four SAT first-use prefixes, the ftv38 draws and
+  recount, the public H1 summaries, opt-in G6 evidence for new runs, and the first decision after the
+  policy revision in random20.
+
 * `pytest -m "not slow"`: a fast subset of the tests (`tests/conftest.py`); the full suite and CI run all.
   `examples/ksat-sym/small/complete-proof/verify_proofs.py` checks the 24 proofs and their saved costs on
   any platform (`tests/test_complete_proof.py`); only the recount of instructions needs the frozen interpreter.
