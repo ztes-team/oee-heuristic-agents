@@ -31,7 +31,8 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
   [`vns`](examples/vns/DESIGN.md), the smallest laboratory (`python -m ztes run examples/vns`), and
   follow [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md).
 * **You want to check a number.** The [evidence index](docs/evidence-index.md) gives, for each main
-  result, the data, the command and the expected output; [REPRODUCING.md](REPRODUCING.md) does the
+  result, the data, the command and the expected output; the [ledger of runs](docs/all-runs.md)
+  lists every study and run set, with the outcomes that went against a hypothesis; [REPRODUCING.md](REPRODUCING.md) does the
   same for every result of both papers.
 
 ## Start here
@@ -208,6 +209,7 @@ results/                  pilot data of the experiments, as their designs name i
 tests/                    the checks of every example and of the scripts (docs/tests.md)
 docs/map.md               the papers and the two repositories on one page
 docs/one-decision.md      one cooperative decision, from the record to the paper
+docs/all-runs.md          every study and run set, with the outcomes against a hypothesis
 docs/glossary.md          the terms of the companion paper and of this repository
 docs/evidence-index.md    each main result of the companion paper: data, command, expected output
 docs/laboratories.md      each laboratory in a paragraph

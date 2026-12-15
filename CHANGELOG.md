@@ -7,6 +7,10 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `docs/all-runs.md`: every study and run set of the companion paper, preregistered and exploratory,
+  with its pilots, the decisions taken after runs were seen and the outcomes against a hypothesis.
+* `docs/parameters.md`: the settings explored in the pilots, the runs spent and what each fixed.
+
 * `docs/one-decision.md` and `examples/tsp-replay/show_decision.py`: one cooperative decision (opening
   1,851 of RR seed 1, Table 10) from the stored ZTES event to the paper, recomputed and replayed.
 * `docs/map.md`, the same page in both repositories: the four papers and the two repositories.

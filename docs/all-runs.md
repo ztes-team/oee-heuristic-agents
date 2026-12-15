@@ -1,0 +1,53 @@
+# Every study, every run set, every outcome
+
+A ledger of the studies of the companion paper, preregistered and exploratory, kept in this
+repository and in [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): their pilots, their
+main runs, what was decided after a run was seen, and the outcomes that did not favor a hypothesis.
+It answers the question of the JAIR checklist whether results were selected by leaving out runs.
+Compiled on 15 December 2026 from the designs, amendments and records named in each row; section
+and table numbers are those of manuscript v10.72. Terms are explained in the [glossary](glossary.md).
+
+## Preregistered experiments
+
+Each design was committed before its main runs; every change after a pilot or a run is a dated
+amendment in its `DESIGN.md`.
+
+| Study | Pilots | Main runs | Decided after seeing runs | Outcomes against a hypothesis or the plan | Reported |
+|---|---|---|---|---|---|
+| [tsp-zero](../examples/tsp-zero/DESIGN.md) | A0 and A1, draw seeds 1–3, 10⁶ evaluations each (6 runs) | the main runs of §8 (its table lists 480; its *Note on the analysis* says 580) and 80 runs of A4-iso (Amendment 2); the run records (`tsp_zero_runs.jsonl`, `tsp_zero_parallel.jsonl`) are not in this repository | Amendment 1: runs native, target and budget changed; Amendment 2: A4-iso added during the main runs, after A4 had run on seeds 1–13 | the analysis script was written after the runs, not before as the design said; the ZTES check of seeds 1–3, the share rediscovered and the causal measure of provenance were not done (*Note on the analysis*) | the pilot of tsp-anomaly and tsp-coop; §5.3, §6.2 |
+| [tsp-anomaly](../examples/tsp-anomaly/DESIGN.md) | window seed 100, half-widths 250 and 750, draw seeds 901–903, every arm and GVNS (60 runs) | 1,480 native runs at 10⁸ operations (880 of Q1, 600 of Q2) and 50 HiGHS computations | Amendment 1 (nine changes, among them the budget, the decision rule of H2–H3b and the ZTES check after the main runs); the exact values for the five instances without windows completed after the analysis (decision 4) | the frozen script rejected H1 as written (every certified cut on the designated tour flagged); H3a: no reliable difference (31 against 29); H-W2 not supported, as the pilot had indicated and the authors recorded before the main runs | §5.3, §6.3, Tables 8 and 11, Figure 3 |
+| [tsp-coop](../examples/tsp-coop/DESIGN.md) | first pilot RR and PR, seeds 901–903 (6 runs, one joint change in 300,000 openings); second pilot, seeds 904–906 (6 runs) | 76 runs, RR and PR on seeds 1–38 | Amendment 1 after the first pilot: start tour, gate for HC1; the fresh-report mask corrected after the analysis (234 joint changes became 202) | the gate failed (median 3 against 5), so HC1 is descriptive; contributions outside a G7 exclusion are not independently checked (HC2) | §5.3, §6.2, §6.4, Tables 10 and 11 |
+| [tsp-replay](../examples/tsp-replay/README.md) | — | 54 short tsp-anomaly runs, four tsp-coop prefixes and P3 | the small budget (20,000 operations) chosen after the analysis, from the engine tests | none: all 59 records agree with the native reruns and replay | §5.6 |
+| [ksat-sym, small study](../examples/ksat-sym/small/README.md) | — | 12 transfers in two arms (24 proofs), 8 recognizer runs, four ZTES first-use records | frozen in local commit f67c75a before the target runs (`FREEZE.json`) | on all four inputs the recognition time plus solver time exceeded the solver time of B | §5.4, §6.1 |
+| [ksat-sym, growth and masking](../examples/ksat-sym/DESIGN.md) | — | not run | — | the comparisons of growth in n and of masking levels remain open; Amendment 2 is a draft | §5.4, §7.2 |
+| [tsp-repr](../examples/tsp-repr/DESIGN.md), [llm-propose](../examples/llm-propose/DESIGN.md) | — | not run | — | designs only | §7.2 |
+
+## Exploratory studies
+
+Not preregistered: arms and controls were added as results came in, and the paper says so for each.
+
+| Study | Runs | Added after seeing results | Reported |
+|---|---|---|---|
+| [llm-repair](../examples/llm-repair/DESIGN.md) (with `llm-organize` of ZTES Minimal) | 192 runs on four instances of 20–40 cities and a series of twenty 30-city instances | further arms, and the random control R6 after the first comparisons | Appendix A.1, Table 12 |
+| [llm-mfe](../examples/llm-mfe/DESIGN.md) | calls on the series of twenty instances, summarised in its §1 as a hint, not a result | — | §7.2 |
+| [rule-revision](../examples/rule-revision/README.md) | the four-city context study (15 + 5 model calls), the five-city revision, its retrospective tie-break and a prospective transfer, and the context pilots v1–v6 | the activation criterion changed retrospectively, then fixed before the prospective instance, as the README states | Appendix A.1 |
+| quantum processors ([`quantum-sat`](https://github.com/ztes-team/ztes-minimal/tree/main/examples/quantum-sat), [`quantum-sat-core`](https://github.com/ztes-team/ztes-minimal/tree/main/examples/quantum-sat-core), [`quantum-sat-scale`](https://github.com/ztes-team/ztes-minimal/tree/main/examples/quantum-sat-scale)) | one QAOA call and its control (`quantum-sat`); core: 2 instances (8 stalls) on processors and 20 (89 stalls) on a simulator, then 15 instances (60 stalls) with cores of 16 on three processors; scale: four formulas on three processors, two runs, and a repeated job with error suppression | the classical greedy control with the same 256 evaluations, after the 60-stall results (*A fair classical control* in its DESIGN) | Appendix A.2.1, Table 13 |
+| GPU routing ([`gpu-tour`](https://github.com/ztes-team/ztes-minimal/tree/main/examples/gpu-tour)) | two probes of 20 instances that fixed the call; TSPTW benchmarks (40 and 25 instances), renumbered calls on 25, TSPLIB on a T4 (64 rows) with a size diagnosis on T4, L4 and A100, and usa13509 by bisection (48 calls) | the renumbered parallel calls and the splits, each after the preceding runs | Appendix A.2.2, Table 14 |
+
+## Runs not listed
+
+Besides these, the authors made development tests of the code, before ZTES reached its present
+scope, and repeated runs after a fault was found and corrected; a repetition is reported where the
+design requires it (for example, change 8 of Amendment 1 of tsp-anomaly). The authors know of no
+other runs of these studies.
+
+## Laboratories
+
+The laboratories (`vns`, `vns-atsp`, `vns-tw`, `vns-hk`, `vns-adaptive`, `cptl`, `sat4`, `ksat`) are
+deterministic ZTES systems. Each has one expected end, checked by its tests, and the scripts in
+`scripts/` report every seed they sweep ([REPRODUCING](../REPRODUCING.md)).
+
+## Parameters explored before the final runs
+
+The settings tried in the pilots, and what each pilot fixed, are in
+[parameters.md](parameters.md#settings-explored-before-the-final-runs).

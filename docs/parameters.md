@@ -48,6 +48,20 @@ The amended design fixes the 54 configurations and leaves the small budget unspe
 | Recognizer | 100,000 nodes, 12 nonidentity permutations | bound of the search for permutations (R) | design |
 | Inputs | PHP(4,3), PHP(5,4), relabeling seeds 1 and 2 | four anonymous formulas, hashed in `FREEZE.json` | design |
 
+## Settings explored before the final runs
+
+Every setting tried before a main run, the runs spent on it and what it fixed. No setting was
+searched over a grid, and none was changed after the main runs began, except where the row says so.
+The [ledger of runs](all-runs.md) gives the outcomes.
+
+| Study | What was tried | Runs | What it fixed |
+|---|---|---|---|
+| tsp-zero | A0 and A1 at 10⁶ evaluations, draw seeds 1–3 | 6 | native execution, the first feasible tour and the gap at the budget as targets, the budget of 10⁶ evaluations (Amendment 1) |
+| tsp-anomaly | every arm and GVNS at 10⁸ operations, window seed 100, half-widths 250 and 750, draw seeds 901–903; one run of Z1 under three interpreters; a multi-commodity flow formulation for the exact method (600 s) | 60, and the GVNS pilot runs | B = 10⁸ (read at 10⁷, 3·10⁷ and 5·10⁷ as anytime values), the decision rule of H2–H3b, the exact method HiGHS with the formulation of tsp-zero (Amendment 1); the constants marked "tsp-zero" above come from that study, unchanged |
+| tsp-coop | RR and PR from a tour of 4,825, seeds 901–903; then from 3,786, seeds 904–906 | 6 + 6 | the start tour 3,786 and the gate of HC1 (Amendment 1); the gate then failed, so HC1 is descriptive |
+| ksat-sym, small study | — (limits and recognizer bound set by the design and frozen before the target runs) | 0 | — |
+| tsp-replay | the engine tests' budget of 20,000 operations, after the analysis | 0 | the small budget the design had left open |
+
 ## Randomness
 
 For the native TSP protocol, `protocol/rng.py` takes the first eight bytes of SHA-256 over
