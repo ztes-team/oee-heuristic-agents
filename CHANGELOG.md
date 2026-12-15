@@ -7,6 +7,9 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `docs/adaptive-constructs.md`: the experiments in the terms of Part II of the ZTES language reference
+  (patterns and anti-patterns with origin and warrant, matches, analogies, adaptive transformations),
+  each marked as executed in ZTES or native; linked from the README.
 * `docs/parameters.md`: every setting of tsp-anomaly, tsp-coop and the small ksat-sym study, where it
   is fixed and how it was chosen, and the counter-based draws; linked from the README.
 * Release `jair-v10.62` (patch of the co-authors): the small `ksat-sym` study (schema, language and

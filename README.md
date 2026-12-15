@@ -29,6 +29,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | Check a result of a paper | [Commands, expected results and tests](REPRODUCING.md) |
 | Run the examples | [Running](#running) |
 | See what a test shows, or what changed | [Tests](docs/tests.md) · [Parameters](docs/parameters.md) · [Changelog](CHANGELOG.md) |
+| Read the experiments as patterns, analogies and adaptive changes | [The experiments in the terms of the ZTES language](docs/adaptive-constructs.md) |
 | Learn the calculus first | ZTES Minimal: [guided tour](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md) · [glossary](https://github.com/ztes-team/ztes-minimal/blob/main/docs/glossary.md) · [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md) |
 
 ## The examples
