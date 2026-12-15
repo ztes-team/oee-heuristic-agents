@@ -103,3 +103,16 @@ def test_committed_records_match_the_manifest_and_replay(key):
     case, = [c for c in COOP + SMALL if name(c) == key]
     expected = coverage(json.loads((LAB / "verified.json").read_bytes()))[key]
     assert verify_one((case, LAB / "records", expected))[0] == key
+
+
+def test_the_decision_of_docs_one_decision(capsys):
+    """docs/one-decision.md quotes this output: the four worlds of opening 1,851 (Table 10)."""
+    runpy.run_path(str(LAB / "show_decision.py"), run_name="show")["main"]("RR-1-2000", 1851)
+    out = capsys.readouterr().out
+    for line in ("neither report        3645      3577   [18, 27]   27",
+                 "only 18               3645      3743   [18, 27]   27",
+                 "only 25               3691      3623   [18, 27]   27",
+                 "both reports          3691      3789   [18]       18",
+                 "recorded choice 18; joint change: True",
+                 "replay of the record through this event: OK"):
+        assert line in out

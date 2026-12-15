@@ -7,6 +7,11 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `docs/one-decision.md` and `examples/tsp-replay/show_decision.py`: one cooperative decision (opening
+  1,851 of RR seed 1, Table 10) from the stored ZTES event to the paper, recomputed and replayed.
+* `docs/map.md`, the same page in both repositories: the four papers and the two repositories.
+* README: an *Executed* column (ZTES, native, or native with ZTES replay of a sample).
+
 * `docs/glossary.md`: the terms of the companion paper and of this repository (where a result was
   computed, outcomes of an invocation, units and their warrant, anomaly, cooperation, the arms and
   the SAT study), linked to the glossary of ZTES Minimal for the calculus.

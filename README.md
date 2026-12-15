@@ -20,7 +20,9 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 
 ## Three ways in
 
-* **You are reading the paper.** [The two papers](#the-two-papers) says what each paper takes from
+* **You are reading the paper.** The [map](docs/map.md) shows how the papers and the two
+  repositories fit together; [one decision](docs/one-decision.md) follows one cooperative choice
+  from the stored event to Table 10; [the two papers](#the-two-papers) says what each paper takes from
   here; the [glossary](docs/glossary.md) gives the terms of the companion paper (warrant,
   certificate, fresh report, the arms Z0–Z5); [laboratories in brief](docs/laboratories.md) gives
   each laboratory in a paragraph.
@@ -51,6 +53,8 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 
 ### Laboratories (release 1.0.3)
 
+All executed in ZTES: every run is a record that replays.
+
 | Example | Method | Abstractions | Events | What it shows |
 |---|---|---|---|---|
 | [`vns`](examples/vns/DESIGN.md) | VNS by three cooperating searchers on fri26 (optimum 937) | 5 | 390 | every loop is interaction through the record; a local optimum is a certificate; the same history under every schedule |
@@ -70,23 +74,23 @@ Committed before any run ([common protocol](protocol/PROTOCOL-COMMON.md); each d
 amendments, dated, in its own file). Section and table numbers are those of manuscript v10.72 of
 the companion paper. The designs keep the numbering of the version they were written for.
 
-| Example | Question | Status | Companion paper |
-|---|---|---|---|
-| [`tsp-zero`](examples/tsp-zero/DESIGN.md) | can agents that hold only general units find and certify knowledge on ftv38 with time windows? | run and analysed; the pilot of tsp-anomaly and tsp-coop | §5.3, §6.2 |
-| [`ksat-sym`](examples/ksat-sym/DESIGN.md) | do agents recognize and use the symmetry of PHP(n+1, n)? | Amendment 1; [small study](examples/ksat-sym/small/README.md) run (four PHP formulas, transfers); growth and masking comparisons open | §5.4, §6.1, Table 9 |
-| [`tsp-anomaly`](examples/tsp-anomaly/DESIGN.md) | what does a recognized anomaly yield, from zero? | native main results, [54 short runs replayed in ZTES](examples/tsp-replay/README.md) | §5.3, §5.6, §6.3, Table 11 |
-| [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when does shared knowledge change a constructor's decision? | [corrected fresh-report count](examples/tsp-coop/fresh_mask_summary.json), native, [four prefixes and P3 replayed in ZTES](examples/tsp-replay/README.md) | §5.3, §5.6, §6.4, Table 10 |
-| [`tsp-repr`](examples/tsp-repr/DESIGN.md) | does recognition give back what an encoding hides? (eil51) | not run | §7.2 |
-| [`llm-propose`](examples/llm-propose/DESIGN.md) | may a language model's exclusions prune under the warrant rule? | not run | §3.4, §7.2 |
+| Example | Question | Status | Executed | Companion paper |
+|---|---|---|---|---|
+| [`tsp-zero`](examples/tsp-zero/DESIGN.md) | can agents that hold only general units find and certify knowledge on ftv38 with time windows? | run and analysed; the pilot of tsp-anomaly and tsp-coop | native | §5.3, §6.2 |
+| [`ksat-sym`](examples/ksat-sym/DESIGN.md) | do agents recognize and use the symmetry of PHP(n+1, n)? | Amendment 1; [small study](examples/ksat-sym/small/README.md) run (four PHP formulas, transfers); growth and masking comparisons open | native; [ZTES replay of four first-use prefixes](examples/ksat-sym/small/README.md#ztes-checks-of-the-observed-uses) | §5.4, §6.1, Table 9 |
+| [`tsp-anomaly`](examples/tsp-anomaly/DESIGN.md) | what does a recognized anomaly yield, from zero? | main runs done and analysed | native; [ZTES replay of 54 short runs](examples/tsp-replay/README.md) | §5.3, §5.6, §6.3, Table 11 |
+| [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when does shared knowledge change a constructor's decision? | main runs done; [corrected fresh-report count](examples/tsp-coop/fresh_mask_summary.json) | native; [ZTES replay of four prefixes and P3](examples/tsp-replay/README.md) | §5.3, §5.6, §6.4, Table 10 |
+| [`tsp-repr`](examples/tsp-repr/DESIGN.md) | does recognition give back what an encoding hides? (eil51) | not run | — | §7.2 |
+| [`llm-propose`](examples/llm-propose/DESIGN.md) | may a language model's exclusions prune under the warrant rule? | not run | — | §3.4, §7.2 |
 
 The agents start from the [library of general units G1–G15](library/README.md) (§4.5, Table 7).
 
 ### Exploratory studies and designs
 
-| Example | What it is | Status | Companion paper |
-|---|---|---|---|
-| [`llm-repair`](examples/llm-repair/DESIGN.md) | a language model proposes where to repair a stuck tour, against random sets through the same machinery | not preregistered; run and analysed (192 runs) | Appendix A.1, Table 12 |
-| [`llm-mfe`](examples/llm-mfe/DESIGN.md) | Map–Filter–Emit over the record, with a language model as one cheap mapper | design | §7.2 |
+| Example | What it is | Status | Executed | Companion paper |
+|---|---|---|---|---|
+| [`llm-repair`](examples/llm-repair/DESIGN.md) | a language model proposes where to repair a stuck tour, against random sets through the same machinery | not preregistered; run and analysed (192 runs) | ZTES, with the model's replies recorded at the boundary | Appendix A.1, Table 12 |
+| [`llm-mfe`](examples/llm-mfe/DESIGN.md) | Map–Filter–Emit over the record, with a language model as one cheap mapper | design | — | §7.2 |
 
 `llm-repair` runs the example `llm-organize` of ZTES Minimal with its external services. All
 examples run on ZTES Minimal at revision db8926c, pinned in `requirements.txt`.
@@ -202,6 +206,8 @@ protocol/                 the common protocol of the preregistered experiments
 scripts/                  the measurements: profiles, sweeps, trials, timings, benchmarks, ksat_system
 results/                  pilot data of the experiments, as their designs name it
 tests/                    the checks of every example and of the scripts (docs/tests.md)
+docs/map.md               the papers and the two repositories on one page
+docs/one-decision.md      one cooperative decision, from the record to the paper
 docs/glossary.md          the terms of the companion paper and of this repository
 docs/evidence-index.md    each main result of the companion paper: data, command, expected output
 docs/laboratories.md      each laboratory in a paragraph
