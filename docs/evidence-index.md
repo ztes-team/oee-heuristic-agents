@@ -4,14 +4,15 @@ For each main result of the companion paper (manuscript v10.62 and later; sectio
 of v10.72): the data it rests on, the command that checks it and the expected output. Terms are
 explained in the [glossary](glossary.md). The index was earlier
 [`Evidence-index-v10_62.md`](Evidence-index-v10_62.md). Run the commands with
-Python 3.12 or later from the root of a checkout of the revision cited in [11]. The original
+Python 3.12 or later from the root of a checkout of the revision the paper cites for this repository (Radenković, Prokhorov, et al.
+2026a). The original
 `main_runs.jsonl` is not part of the checkout; it is to be published with the release of that
 revision. Use the checks that read original rows only with a copy matching the byte count and
 digest given below; every other check needs only the checkout.
 
 ZTES Minimal ([ztes-team/ztes-minimal](https://github.com/ztes-team/ztes-minimal)) holds the
 substrate, the external-service examples and the language reference; its checks are marked
-**ztes-minimal** and run from the root of its checkout at the revision cited in [15].
+**ztes-minimal** and run from the root of its checkout at the revision the paper cites for it (Radenković, Prokhorov, et al. 2026b).
 
 ## Decision replay (Section 5.6, Table 10)
 

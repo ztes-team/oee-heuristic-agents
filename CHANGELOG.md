@@ -7,6 +7,9 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `docs/appendix-a-v10_75.md`: the full text of the paper's Appendix A in manuscript v10.75,
+  archived before the appendix was shortened; linked from `DATA-AVAILABILITY.md`.
+
 * `DATA-AVAILABILITY.md`: every deposit of both repositories, its revision, license and limitations;
   the paper refers to it in place of a long statement.
 
