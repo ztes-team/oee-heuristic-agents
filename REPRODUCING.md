@@ -73,6 +73,7 @@ number is the same on every host.
 
 | Measurement | Command | Time, as the script states it |
 |---|---|---|
+| the [tsp-zero pilot](results/tsp-zero/README.md) in Sections 5.3 and 6.2, including provenance and paired sign tests from 346 supplied and 314 rerun summaries | `python -B examples/tsp-zero/check_records.py` | |
 | the KPI profile of every form of the searchers | `python scripts/profiles.py` | about two minutes |
 | the forms over seeds 1–40, on fri26 and ftv38, with and without the chance constraint, the adaptive agent against the fixed forms, the shares of variance of algorithm and environment | `python scripts/sweeps.py` | about twenty minutes |
 | runs by workers under random schedules and with workers killed | `python scripts/trials.py` (`--quick`: minutes) | about half an hour |

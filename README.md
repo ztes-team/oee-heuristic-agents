@@ -77,7 +77,7 @@ the companion paper. The designs keep the numbering of the version they were wri
 
 | Example | Question | Status | Executed | Companion paper |
 |---|---|---|---|---|
-| [`tsp-zero`](examples/tsp-zero/DESIGN.md) | can agents that hold only general units find and certify knowledge on ftv38 with time windows? | run and analysed; the pilot of tsp-anomaly and tsp-coop | native | §5.3, §6.2 |
+| [`tsp-zero`](examples/tsp-zero/DESIGN.md) | can agents that hold only general units find and certify knowledge on ftv38 with time windows? | pilot of tsp-anomaly and tsp-coop. [346 supplied records and 314 reruns](results/tsp-zero/README.md) | native | §5.3, §6.2 |
 | [`ksat-sym`](examples/ksat-sym/DESIGN.md) | do agents recognize and use the symmetry of PHP(n+1, n)? | Amendment 1; [small study](examples/ksat-sym/small/README.md) run (four PHP formulas, transfers); growth and masking comparisons open | native; [ZTES replay of four first-use prefixes](examples/ksat-sym/small/README.md#ztes-checks-of-the-observed-uses) | §5.4, §6.1, Table 9 |
 | [`tsp-anomaly`](examples/tsp-anomaly/DESIGN.md) | what does a recognized anomaly yield, from zero? | main runs done and analysed | native; [ZTES replay of 54 short runs](examples/tsp-replay/README.md) | §5.3, §5.6, §6.3, Table 11 |
 | [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when does shared knowledge change a constructor's decision? | main runs done; [corrected fresh-report count](examples/tsp-coop/fresh_mask_summary.json) | native; [ZTES replay of four prefixes and P3](examples/tsp-replay/README.md) | §5.3, §5.6, §6.4, Table 10 |

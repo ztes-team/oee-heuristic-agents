@@ -1,0 +1,2 @@
+# Keep the exact bytes of the supplied logs and of the rerun supplements.
+*.jsonl -text

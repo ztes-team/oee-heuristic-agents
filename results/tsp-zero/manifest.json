@@ -1,0 +1,51 @@
+{
+  "study": "tsp-zero",
+  "execution": "native",
+  "rerun_revision": "e126ab9d04cec62be26439beeaeb9e54137cb6db",
+  "analysis_revision": "fbd0077944549d67e0d4ff72d6f2917afb082ec7",
+  "rerun_runtime": "PyPy 8.0.1 (Python 3.12.15), Linux x86_64",
+  "analysis_runtime": "CPython 3.12.14, Linux x86_64",
+  "budget": 1000000,
+  "run_key": [
+    "set",
+    "variant",
+    "k",
+    "seed",
+    "width",
+    "budget"
+  ],
+  "files": {
+    "supplied/tsp_zero_runs.jsonl": {
+      "rows": 273,
+      "bytes": 138994,
+      "sha256": "2e25cb2695551a1b14ed1d4cb2d588b35735eeef55086204fe5b1cd2d8b2a8e0"
+    },
+    "supplied/tsp_zero_parallel.jsonl": {
+      "rows": 73,
+      "bytes": 52513,
+      "sha256": "fae934901a0702f2b2e2147bb4d2e21b1376ac3bd28dde238e3bd5a5bcf8bef0"
+    },
+    "rerun/tsp_zero_runs.jsonl": {
+      "rows": 307,
+      "bytes": 146045,
+      "sha256": "4671fbd17e828b98e5a99053055f297f5ed80c4a36536ac08cd0ddb50f1f029d"
+    },
+    "rerun/tsp_zero_parallel.jsonl": {
+      "rows": 7,
+      "bytes": 4979,
+      "sha256": "f8dc54b190728b6f26a9ededf61eb282d761ebc1950a963cbf7e94b2c2daac5a"
+    }
+  },
+  "source_sha256_lf": {
+    "examples/tsp-zero/batch.py": "48116e4c45bb77d6c4288686225f73450db8321233c0bb5d0983dcb7da8e78fb",
+    "examples/tsp-zero/parallel.py": "0a391593a0513ccf4e56bffbd7f4c22600c43cb400e0c46ee667d670c827581a",
+    "examples/tsp-zero/prototype.py": "cc1069b236591634c6a61de5ef97314f3af238af8cf8c0f8deb2b26f7817f212",
+    "examples/tsp-zero/vns.py": "15b381c5b5f3d7d0816ff80e86231b12bb81651bfcc2de151b004b17648b9fa7",
+    "examples/tsp-zero/family.json": "810179c7794059354964a471616fc19714d590cf4090058b81ac89c54444f39c",
+    "examples/tsp-zero/DESIGN.md": "e8f3ee1f65d78ddf419b26b4054c2e152941f498e27db7d2d058d45c74f1646e",
+    "examples/vns-tw/system.json": "f392123cc52ee2ac70998edece79613a25db5a058858966859157f268e393be2",
+    "examples/vns-tw/lib.py": "a7bd92ff151f057548aa929b87247408c97d84429e4e3e3d58e277a7bc6a7745",
+    "library/general.py": "17f0c57d424e281f0fb57d5ae6d4ba7b2730280446ddcb03a8eeb1714debbb52",
+    "scripts/zero.py": "997d061ad947ed9047470e980bc3864374e26cb6cabc501191037a908c363270"
+  }
+}

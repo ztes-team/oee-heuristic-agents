@@ -1,0 +1,35 @@
+== The instance: ftv38 with windows of half-width 750, seeds 1-20, budget 10^6 ==
+ A0 k=1: runs with a tour  0; median gap - %; optimum reached 0; median first tour - (none in 20)
+ A1 k=1: runs with a tour 20; median gap 19.2 %; optimum reached 0; median first tour 218.5 (none in 0)
+ A2 k=1: runs with a tour 20; median gap 11.7 %; optimum reached 0; median first tour 121.0 (none in 0)
+ A3 k=1: runs with a tour 20; median gap 4.0 %; optimum reached 3; median first tour 165.0 (none in 0)
+ A4 k=1: runs with a tour 20; median gap 4.0 %; optimum reached 3; median first tour 165.0 (none in 0)
+ A4 k=3: runs with a tour 20; median gap 2.9 %; optimum reached 5; median first tour 178.0 (none in 0)
+ A4 k=6: runs with a tour 20; median gap 6.2 %; optimum reached 1; median first tour 133.5 (none in 0)
+ A5 k=1: runs with a tour  0; median gap - %; optimum reached 0; median first tour - (none in 20)
+VNS k=1: runs with a tour 20; median gap 3.8 %; optimum reached 0; median first tour 155363.0 (none in 0)
+H1: runs of A1-A4 whose certified exclusions remove the optimum: 0 of 120 | exclusions of A1 by unit (%): {'G4': 25.1, 'G5d': 72.1, 'G6': 2.9, 'G7': 0.0}
+H2: A2 against A1, gap at the budget: (17, 3, 0, 0.0026) | feasible rate: (17, 3, 0, 0.0026)
+H3: A3 against A2, gap at the budget: (17, 3, 0, 0.0026) | replay: open (the ZTES runs of seeds 1-3, Amendment 1)
+H4: first tour, k = 3 against 1: (9, 8, 3, 1.0) | k = 6 against 3: (9, 5, 6, 0.424)
+    A4 with k = 1 equals A3 in every seed: True
+H5: runs of A5 that lose the optimum: 20 | runs in which the uncertified unit pruned: 20 | runs with a tour: 0
+Reference: VNS first tour [155363] | A3 against VNS, gap at the budget: (6, 12, 2, 0.2379)
+== The window family: H-W ==
+width  100: median yield +0.9993, 95 % interval [+0.9993, +0.9993], censored 20
+width  250: median yield +0.9816, 95 % interval [+0.9269, +0.9956], censored 20
+width  500: median yield +0.9991, 95 % interval [+0.9978, +0.9992], censored 20
+width  750: median yield +0.9992, 95 % interval [+0.9992, +0.9993], censored 20
+width None: median yield -0.0789, 95 % interval [-0.0789, -0.0789], censored 0
+width  100: A0: tours 0, optimum 0, median gap - % | A1-: tours 0, optimum 0, median gap - % | A1: tours 20, optimum 20, median gap 0.0 % | A3: tours 20, optimum 20, median gap 0.0 %
+width  250: A0: tours 0, optimum 0, median gap - % | A1-: tours 0, optimum 0, median gap - % | A1: tours 20, optimum 15, median gap 0.0 % | A3: tours 20, optimum 20, median gap 0.0 %
+width  500: A0: tours 0, optimum 0, median gap - % | A1-: tours 0, optimum 0, median gap - % | A1: tours 20, optimum 0, median gap 15.9 % | A3: tours 19, optimum 4, median gap 2.7 %
+width  750: A0: tours 0, optimum 0, median gap - % | A1-: tours 0, optimum 0, median gap - % | A1: tours 20, optimum 0, median gap 19.2 % | A3: tours 20, optimum 3, median gap 4.0 %
+width None: A0: tours 20, optimum 0, median gap 125.2 % | A1-: tours 20, optimum 0, median gap 123.5 % | A1: tours 20, optimum 0, median gap 123.5 % | A3: tours 20, optimum 0, median gap 94.3 %
+== Sharing against isolation: H4b and provenance (Amendment 2) ==
+k=3: H4b (11, 9, 0, 0.8238) | median best 3513.0 against 3551.0 | optimum 5 against 1 | median feasible 330.5 against 609.0
+      G6 own/another's/joint (%): 24/49/27; improvements built on others 97 %, joint tours 60 %
+      traced runs equal the main batch in best tour, curve and first tour: True
+k=6: H4b (6, 14, 0, 0.1153) | median best 3626.0 against 3552.0 | optimum 1 against 1 | median feasible 401.5 against 609.5
+      G6 own/another's/joint (%): 12/62/26; improvements built on others 95 %, joint tours 67 %
+      traced runs equal the main batch in best tour, curve and first tour: True

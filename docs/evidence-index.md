@@ -28,6 +28,17 @@ python -B examples/tsp-replay/study.py all ../regenerated --workers 3
 python -B examples/tsp-replay/check_records.py ../regenerated --workers 3
 ```
 
+## tsp-zero pilot (Sections 5.3 and 6.2)
+
+The [tsp-zero records](../results/tsp-zero/README.md) cover 580 main and 80 comparison jobs.
+The deposit distinguishes 346 supplied rows from 314 later native reruns. Run
+`python -B examples/tsp-zero/check_records.py` to verify coverage and reproduce the
+[analysis](../results/tsp-zero/analysis.txt). All 40 traced A4 runs agree with their main
+counterparts. With three and six constructors, 342/352 and 308/323 incumbent improvements
+used another constructor's contribution. The paired two-sided sign tests for final tour length
+give p = 0.8238 and 0.1153. These are provenance counts and paired outcomes. The separate
+tsp-coop study below tests the effect of withholding reports on choices.
+
 ## The raw run log
 
 The two H1 checks against the original rows and both versions of `analysis.py` require

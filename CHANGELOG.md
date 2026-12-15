@@ -7,6 +7,9 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* The [tsp-zero deposit](results/tsp-zero/README.md) separates 346 supplied records from
+  314 later native reruns. Its checker verifies coverage, paired results and the pilot analysis.
+
 * `docs/all-runs.md`: every study and run set of the companion paper, preregistered and exploratory,
   with its pilots, the decisions taken after runs were seen and the outcomes against a hypothesis.
 * `docs/parameters.md`: the settings explored in the pilots, the runs spent and what each fixed.
