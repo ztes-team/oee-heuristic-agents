@@ -7,6 +7,8 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `docs/Evidence-index-v10_62.md`: for each main result of the companion paper, the data, the command
+  that checks it and the expected output, each run on 15 December 2026.
 * `docs/adaptive-constructs.md`: the experiments in the terms of Part II of the ZTES language reference
   (patterns and anti-patterns with origin and warrant, matches, analogies, adaptive transformations),
   each marked as executed in ZTES or native; linked from the README.
