@@ -1,0 +1,59 @@
+{
+  "development": [
+    "EACBD",
+    "CDABE",
+    "DABCE",
+    "ACDBE",
+    "EABCD",
+    "BCDAE"
+  ],
+  "validation": [
+    "CBEAD",
+    "ACBDE",
+    "DECAB",
+    "EBACD",
+    "DEBAC",
+    "CDEAB",
+    "ABDCE",
+    "BCADE",
+    "ADCBE",
+    "CEBAD"
+  ],
+  "test": [
+    "BCEAD",
+    "AECBD",
+    "BEDAC",
+    "CBDAE",
+    "BAECD",
+    "EBCAD",
+    "ECDAB",
+    "CEDAB",
+    "ACEBD",
+    "BECAD",
+    "BDEAC",
+    "ABECD",
+    "AEBCD",
+    "CABDE",
+    "EBDAC",
+    "BDCAE",
+    "CBADE",
+    "ABCDE",
+    "CAEBD",
+    "EDCAB",
+    "BEACD",
+    "DBCAE",
+    "ECABD",
+    "ADBCE",
+    "DCABE",
+    "CADBE",
+    "DACBE",
+    "BADCE",
+    "CDBAE",
+    "BDACE"
+  ],
+  "unused": [
+    "CEABD",
+    "DBACE",
+    "BACDE"
+  ]
+}

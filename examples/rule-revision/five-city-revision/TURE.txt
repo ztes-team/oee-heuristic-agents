@@ -1,0 +1,45 @@
+Sve preostale ture sa unutrašnjim gradom odabranim za zamenu.
+P1 je roditelj i aktivno pravilo, P2 je provereni kandidat. Dobitak je krajnja dužina P1 minus krajnja dužina P2.
+Krajnja tura je ona koju izvršilac zadržava posle jednog pokušaja.
+
+Skup         Početak  Rezerva  Poč.duž.  P1 smer  P1 tura  P1 duž.  P2 smer  P2 tura  P2 duž.  Dobitak
+validacija   ACBDE       11       27  LEFT     ABCDE      12  LEFT     ABCDE      12        0
+validacija   DEABC        5       27  LEFT     DEABC      27  LEFT     DEABC      27        0
+validacija   ABCDE       22       12  LEFT     ABCDE      12  LEFT     ABCDE      12        0
+validacija   CDBAE        5       31  LEFT     CDABE      18  LEFT     CDABE      18        0
+validacija   CBADE       11       22  RIGHT    CBADE      22  RIGHT    CBADE      22        0
+validacija   AECBD        1       41  LEFT     AEBCD      27  LEFT     AEBCD      27        0
+validacija   ECABD        1       41  LEFT     ECBAD      36  LEFT     ECBAD      36        0
+validacija   EADBC        0       32  RIGHT    EADBC      32  LEFT     EADBC      32        0
+validacija   CABED       11       32  LEFT     CABED      32  LEFT     CABED      32        0
+validacija   CBAED       11       36  LEFT     CABED      32  LEFT     CABED      32        0
+test         EACBD        0       42  LEFT     EABCD      27  LEFT     EABCD      27        0
+test         EBACD        7       32  RIGHT    EBADC      27  RIGHT    EBADC      27        0
+test         ACEBD        4       38  LEFT     ACBED      32  LEFT     ACBED      32        0
+test         ACBED       11       32  RIGHT    ACBED      32  RIGHT    ACBED      32        0
+test         BACDE        8       27  RIGHT    BACDE      27  RIGHT    BACDE      27        0
+test         CABDE       11       27  LEFT     CBADE      22  LEFT     CBADE      22        0
+test         CDABE       14       18  LEFT     CDABE      18  LEFT     CDABE      18        0
+test         CEBAD        4       33  RIGHT    CEBAD      33  RIGHT    CEBAD      33        0
+test         DACBE        0       32  RIGHT    DACBE      32  LEFT     DABCE      27        5
+test         DCABE        1       31  LEFT     DCABE      31  LEFT     DCABE      31        0
+test         ACDBE        5       27  RIGHT    ACDBE      27  RIGHT    ACDBE      27        0
+test         DCBAE        1       35  LEFT     DCABE      31  LEFT     DCABE      31        0
+test         ADCBE       10       22  RIGHT    ADCBE      22  RIGHT    ADCBE      22        0
+test         BCADE        6       27  RIGHT    BCADE      27  RIGHT    BCADE      27        0
+test         BDACE        1       38  LEFT     BDACE      38  LEFT     BDACE      38        0
+test         BCAED        6       41  LEFT     BCAED      41  LEFT     BCAED      41        0
+test         ADEBC       14       18  RIGHT    ADEBC      18  RIGHT    ADEBC      18        0
+test         ECBAD        1       36  RIGHT    ECBAD      36  RIGHT    ECBAD      36        0
+test         EABCD       11       27  LEFT     EABCD      27  LEFT     EABCD      27        0
+test         BCDAE        9       27  LEFT     BCDAE      27  LEFT     BCDAE      27        0
+test         AEDBC        1       31  RIGHT    AEDBC      31  RIGHT    AEDBC      31        0
+test         ABCED       22       27  LEFT     ABCED      27  LEFT     ABCED      27        0
+test         DAEBC        0       32  RIGHT    DAEBC      32  LEFT     DAEBC      32        0
+test         DABCE       11       27  LEFT     DABCE      27  LEFT     DABCE      27        0
+test         BACED        8       42  LEFT     BCAED      41  LEFT     BCAED      41        0
+test         CEABD        4       38  LEFT     CEBAD      33  LEFT     CEBAD      33        0
+test         EDABC       10       22  LEFT     EDABC      22  LEFT     EDABC      22        0
+test         BEACD        1       38  RIGHT    BEADC      33  RIGHT    BEADC      33        0
+test         AEBCD       11       27  RIGHT    AEBCD      27  RIGHT    AEBCD      27        0
+test         CBDAE        4       32  LEFT     CBADE      22  LEFT     CBADE      22        0

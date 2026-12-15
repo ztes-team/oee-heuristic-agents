@@ -1,0 +1,56 @@
+Cost of widening only on a certificate, four-city study
+
+Status: retrospective evaluation on the ten already studied feasible starting
+tours on each of the original two matrices. The Table 17 repair outcomes are
+known. Freeze the accounting and timing design before their cost comparisons.
+No new model call, training, or test instance. The two matrices are not independent
+replicates. Do not use the optimum, retrospective outcomes or timings in a decision.
+
+Compare always narrow, always wide and a selector that defaults to narrow and
+switches to wide on the exact Appendix B.3 bound plus input-witness certificate.
+One decision is made before any reinsertion. Never run a narrow repair and then
+restart it. Skip the bound only where the two candidate sets coincide, when its
+answer cannot change the action. Evaluate every other certificate request, pay
+also for declines, do not cache or reuse the bound between starts. Revalidate the
+three E01 witness tours once per matrix batch and charge this only to the gated
+policy. This is a series of ten distinct start orders using a shared matrix.
+
+Primary controlled resource: actual cost-matrix entry reads. Every reinsertion
+examines all five route arcs even when infeasible. Count actual lookup calls
+for each degree bound and all five arcs for each of three input witness tours.
+The common starting packets and data definitions are supplied to all policies.
+At an equal allowance of 60 reads per start, reserve 15/10 of a read per start
+for witness setup (the actual 15 reads occur once per batch). Use the removal
+sets and certificate before spending the rest of that start's allowance. The
+number of attempts is the largest whole number that fits, at most 12. Charge
+infeasible candidates, and the incumbent if sampled; known incumbent is fallback.
+Report actual per-start and aggregate work, and unused allowance. This cap may
+strand a few reads because a tour check consumes five reads.
+
+Batch sensitivity: pool 600 reads across the same ten starts. Pay all certificate
+and witness reads upfront. Allocate full remaining checks equally, then one extra
+check to successive starts in a cyclic alphabetical order, keeping the 12-attempt
+ceiling. Average exactly over all ten cyclic starting positions. This sensitivity
+does not allocate based on solution quality. Also show the three policies with
+12 actual repair trials per start, charging the gated policy extra for the checker.
+Compute expected returned tour length exactly over the uniform common priority
+order, then average equally over ten starts; smaller is better. Keep the existing
+fixed SHA order for a concrete replay and verification. Report results per matrix.
+
+Sensitivity to relative checker price: reserve three repair-check equivalents for
+setup per batch as above, and charge a uniform k repair-check equivalents per
+attempted certificate for integral k=0..11. Report any change of winner versus
+the fixed baselines. A price beyond the available allowance makes a requested
+check infeasible. These prices are illustrative; they do not express elapsed time.
+
+Measure actual performance separately using the shipped Python implementation.
+15 interleaved seeded paired rounds per matrix, 256 repeats of a warmed ten-tour
+batch per policy per round, process CPU time primary and elapsed time secondary.
+Use 12 repair attempts for each policy. Include selector work, enumeration or
+filtering of compatible orders, travel and feasibility tests, fallback/selection,
+all certificate attempts and cold per-batch witness validation for the gated
+policy. Inputs and a common priority order may be prebuilt once. Do not cache
+answers, bound results, witness validity or candidate outcomes across batches.
+Report timing dispersion and the scope of work outside the timer. A matrix read
+does not price all CPU operations. Treat quality, reads and measured CPU time as
+separate quantities; no implicit price for one unit of tour length or CPU time.

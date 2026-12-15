@@ -1,0 +1,641 @@
+{
+  "cutoff": "after the four original development observations and the two newly disclosed use observations",
+  "charter": {
+    "scope": "feasible saved tour, internal least-slack anchor and five-city/window-1 charter",
+    "anchor": "Least deadline minus arrival; break ties by city ID.",
+    "features": {
+      "slack": "deadline minus arrival at anchor",
+      "incoming": "cost of the traversed arc into anchor",
+      "outgoing": "cost of the traversed arc from anchor"
+    },
+    "moves": "Swap the anchor with its immediately preceding (LEFT) or following (RIGHT) city. One attempted swap per use.",
+    "executor": "Keep only a feasible, strictly shorter tour, otherwise restore the input. Cost and times have the same integer unit. Depot 0, departure 0, zero service and waiting, no precedence.",
+    "criterion": "Maximize summed checked decrease. Parent promotion also requires a strict gain over the parent on separately supplied validation cases.",
+    "grammar": {
+      "field_order": [
+        "slack",
+        "incoming",
+        "outgoing"
+      ],
+      "atomic_test": "Exact string X>Y (different named fields), or X>0 (any named field). No spaces. Only strict greater-than.",
+      "constant": {
+        "op": "constant",
+        "move": "LEFT|RIGHT"
+      },
+      "one_test": {
+        "op": "test",
+        "tests": [
+          "one atomic test"
+        ]
+      },
+      "two_tests": {
+        "op": "all|any",
+        "tests": [
+          "one atomic test",
+          "a different atomic test"
+        ]
+      },
+      "meaning": "A true guard selects RIGHT, otherwise LEFT. all requires both tests; any requires at least one. The order of two tests does not change their meaning."
+    },
+    "tie_order": "For equal development gain choose the first body in this order: constants LEFT then RIGHT, single tests, two-test all, two-test any. List atoms by left field in field_order; within each, list other fields in field_order, then 0. Enumerate unordered pairs by increasing atom indices.",
+    "proposal": "Return exactly one object with keys body and cited_events, an array of distinct visible event IDs. Use only this packet. Scope, actions, acceptance and promotion are fixed; external tools are unavailable."
+  },
+  "parent": {
+    "id": "P1",
+    "body": {
+      "op": "test",
+      "tests": [
+        "incoming>outgoing"
+      ]
+    }
+  },
+  "current_state": {
+    "tour": "CADBE",
+    "length": 32,
+    "anchor": "B",
+    "features": {
+      "slack": 0,
+      "incoming": 9,
+      "outgoing": 4
+    },
+    "city_rows": [
+      {
+        "id": "C",
+        "pred": "0",
+        "succ": "A",
+        "arrival": 4,
+        "deadline": 29,
+        "slack": 25,
+        "incoming": 4,
+        "outgoing": 9
+      },
+      {
+        "id": "A",
+        "pred": "C",
+        "succ": "D",
+        "arrival": 13,
+        "deadline": 25,
+        "slack": 12,
+        "incoming": 9,
+        "outgoing": 4
+      },
+      {
+        "id": "D",
+        "pred": "A",
+        "succ": "B",
+        "arrival": 17,
+        "deadline": 44,
+        "slack": 27,
+        "incoming": 4,
+        "outgoing": 9
+      },
+      {
+        "id": "B",
+        "pred": "D",
+        "succ": "E",
+        "arrival": 26,
+        "deadline": 26,
+        "slack": 0,
+        "incoming": 9,
+        "outgoing": 4
+      },
+      {
+        "id": "E",
+        "pred": "B",
+        "succ": "0",
+        "arrival": 30,
+        "deadline": 46,
+        "slack": 16,
+        "incoming": 4,
+        "outgoing": 2
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "T1",
+      "before": {
+        "tour": "ABECD",
+        "length": 27,
+        "anchor": "C",
+        "features": {
+          "slack": 12,
+          "incoming": 9,
+          "outgoing": 2
+        },
+        "city_rows": [
+          {
+            "id": "A",
+            "pred": "0",
+            "succ": "B",
+            "arrival": 2,
+            "deadline": 25,
+            "slack": 23,
+            "incoming": 2,
+            "outgoing": 2
+          },
+          {
+            "id": "B",
+            "pred": "A",
+            "succ": "E",
+            "arrival": 4,
+            "deadline": 26,
+            "slack": 22,
+            "incoming": 2,
+            "outgoing": 4
+          },
+          {
+            "id": "E",
+            "pred": "B",
+            "succ": "C",
+            "arrival": 8,
+            "deadline": 46,
+            "slack": 38,
+            "incoming": 4,
+            "outgoing": 9
+          },
+          {
+            "id": "C",
+            "pred": "E",
+            "succ": "D",
+            "arrival": 17,
+            "deadline": 29,
+            "slack": 12,
+            "incoming": 9,
+            "outgoing": 2
+          },
+          {
+            "id": "D",
+            "pred": "C",
+            "succ": "0",
+            "arrival": 19,
+            "deadline": 44,
+            "slack": 25,
+            "incoming": 2,
+            "outgoing": 8
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "ABCED",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABECD",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ABEDC",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABEDC",
+          "after_length": 22,
+          "gain": 5
+        }
+      }
+    },
+    {
+      "id": "T2",
+      "before": {
+        "tour": "CBEAD",
+        "length": 33,
+        "anchor": "A",
+        "features": {
+          "slack": 4,
+          "incoming": 8,
+          "outgoing": 4
+        },
+        "city_rows": [
+          {
+            "id": "C",
+            "pred": "0",
+            "succ": "B",
+            "arrival": 4,
+            "deadline": 29,
+            "slack": 25,
+            "incoming": 4,
+            "outgoing": 5
+          },
+          {
+            "id": "B",
+            "pred": "C",
+            "succ": "E",
+            "arrival": 9,
+            "deadline": 26,
+            "slack": 17,
+            "incoming": 5,
+            "outgoing": 4
+          },
+          {
+            "id": "E",
+            "pred": "B",
+            "succ": "A",
+            "arrival": 13,
+            "deadline": 46,
+            "slack": 33,
+            "incoming": 4,
+            "outgoing": 8
+          },
+          {
+            "id": "A",
+            "pred": "E",
+            "succ": "D",
+            "arrival": 21,
+            "deadline": 25,
+            "slack": 4,
+            "incoming": 8,
+            "outgoing": 4
+          },
+          {
+            "id": "D",
+            "pred": "A",
+            "succ": "0",
+            "arrival": 25,
+            "deadline": 44,
+            "slack": 19,
+            "incoming": 4,
+            "outgoing": 8
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "CBAED",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBEAD",
+          "after_length": 33,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "CBEDA",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CBEDA",
+          "after_length": 27,
+          "gain": 6
+        }
+      }
+    },
+    {
+      "id": "T3",
+      "before": {
+        "tour": "ABDCE",
+        "length": 27,
+        "anchor": "C",
+        "features": {
+          "slack": 12,
+          "incoming": 5,
+          "outgoing": 8
+        },
+        "city_rows": [
+          {
+            "id": "A",
+            "pred": "0",
+            "succ": "B",
+            "arrival": 2,
+            "deadline": 25,
+            "slack": 23,
+            "incoming": 2,
+            "outgoing": 2
+          },
+          {
+            "id": "B",
+            "pred": "A",
+            "succ": "D",
+            "arrival": 4,
+            "deadline": 26,
+            "slack": 22,
+            "incoming": 2,
+            "outgoing": 8
+          },
+          {
+            "id": "D",
+            "pred": "B",
+            "succ": "C",
+            "arrival": 12,
+            "deadline": 44,
+            "slack": 32,
+            "incoming": 8,
+            "outgoing": 5
+          },
+          {
+            "id": "C",
+            "pred": "D",
+            "succ": "E",
+            "arrival": 17,
+            "deadline": 29,
+            "slack": 12,
+            "incoming": 5,
+            "outgoing": 8
+          },
+          {
+            "id": "E",
+            "pred": "C",
+            "succ": "0",
+            "arrival": 25,
+            "deadline": 46,
+            "slack": 21,
+            "incoming": 8,
+            "outgoing": 2
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "ABCDE",
+          "candidate_length": 12,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 15
+        },
+        "RIGHT": {
+          "candidate": "ABDEC",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABDCE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "id": "T4",
+      "before": {
+        "tour": "CAEBD",
+        "length": 42,
+        "anchor": "B",
+        "features": {
+          "slack": 0,
+          "incoming": 4,
+          "outgoing": 8
+        },
+        "city_rows": [
+          {
+            "id": "C",
+            "pred": "0",
+            "succ": "A",
+            "arrival": 4,
+            "deadline": 29,
+            "slack": 25,
+            "incoming": 4,
+            "outgoing": 9
+          },
+          {
+            "id": "A",
+            "pred": "C",
+            "succ": "E",
+            "arrival": 13,
+            "deadline": 25,
+            "slack": 12,
+            "incoming": 9,
+            "outgoing": 9
+          },
+          {
+            "id": "E",
+            "pred": "A",
+            "succ": "B",
+            "arrival": 22,
+            "deadline": 46,
+            "slack": 24,
+            "incoming": 9,
+            "outgoing": 4
+          },
+          {
+            "id": "B",
+            "pred": "E",
+            "succ": "D",
+            "arrival": 26,
+            "deadline": 26,
+            "slack": 0,
+            "incoming": 4,
+            "outgoing": 8
+          },
+          {
+            "id": "D",
+            "pred": "B",
+            "succ": "0",
+            "arrival": 34,
+            "deadline": 44,
+            "slack": 10,
+            "incoming": 8,
+            "outgoing": 8
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "CABED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 10
+        },
+        "RIGHT": {
+          "candidate": "CAEDB",
+          "candidate_length": 45,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "CAEBD",
+          "after_length": 42,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "id": "U1",
+      "before": {
+        "tour": "EBCAD",
+        "length": 32,
+        "anchor": "A",
+        "features": {
+          "slack": 5,
+          "incoming": 9,
+          "outgoing": 4
+        },
+        "city_rows": [
+          {
+            "id": "E",
+            "pred": "0",
+            "succ": "B",
+            "arrival": 5,
+            "deadline": 46,
+            "slack": 41,
+            "incoming": 5,
+            "outgoing": 4
+          },
+          {
+            "id": "B",
+            "pred": "E",
+            "succ": "C",
+            "arrival": 9,
+            "deadline": 26,
+            "slack": 17,
+            "incoming": 4,
+            "outgoing": 2
+          },
+          {
+            "id": "C",
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 29,
+            "slack": 18,
+            "incoming": 2,
+            "outgoing": 9
+          },
+          {
+            "id": "A",
+            "pred": "C",
+            "succ": "D",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5,
+            "incoming": 9,
+            "outgoing": 4
+          },
+          {
+            "id": "D",
+            "pred": "A",
+            "succ": "0",
+            "arrival": 24,
+            "deadline": 44,
+            "slack": 20,
+            "incoming": 4,
+            "outgoing": 8
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "EBACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EBCAD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "EBCDA",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBCDA",
+          "after_length": 22,
+          "gain": 10
+        }
+      }
+    },
+    {
+      "id": "U2",
+      "before": {
+        "tour": "CADBE",
+        "length": 32,
+        "anchor": "B",
+        "features": {
+          "slack": 0,
+          "incoming": 9,
+          "outgoing": 4
+        },
+        "city_rows": [
+          {
+            "id": "C",
+            "pred": "0",
+            "succ": "A",
+            "arrival": 4,
+            "deadline": 29,
+            "slack": 25,
+            "incoming": 4,
+            "outgoing": 9
+          },
+          {
+            "id": "A",
+            "pred": "C",
+            "succ": "D",
+            "arrival": 13,
+            "deadline": 25,
+            "slack": 12,
+            "incoming": 9,
+            "outgoing": 4
+          },
+          {
+            "id": "D",
+            "pred": "A",
+            "succ": "B",
+            "arrival": 17,
+            "deadline": 44,
+            "slack": 27,
+            "incoming": 4,
+            "outgoing": 9
+          },
+          {
+            "id": "B",
+            "pred": "D",
+            "succ": "E",
+            "arrival": 26,
+            "deadline": 26,
+            "slack": 0,
+            "incoming": 9,
+            "outgoing": 4
+          },
+          {
+            "id": "E",
+            "pred": "B",
+            "succ": "0",
+            "arrival": 30,
+            "deadline": 46,
+            "slack": 16,
+            "incoming": 4,
+            "outgoing": 2
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "CABDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "CADEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CADBE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    }
+  ],
+  "hint": null
+}

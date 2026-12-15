@@ -1,0 +1,128 @@
+{
+  "source": "h4-s1",
+  "target": "h4-s2",
+  "arm": "given_both",
+  "target_sha256": "7976d6b7a72999ab95b0ab9e3254ccee4d26c4145a90a3743c17a3664eb466d6",
+  "source_sha256": "f1997e86a007e52ddcbeed3bb46eb2b487096e9f052c5c2ad08e04ca62da2f06",
+  "status": "used",
+  "first_direct": {
+    "orbit_clause_id": 50,
+    "orbit_event_index": 26,
+    "image": [
+      1,
+      2,
+      3,
+      -11,
+      14
+    ],
+    "source_clause_id": 46,
+    "source": [
+      1,
+      2,
+      3,
+      -13,
+      14
+    ],
+    "perm_id": 6,
+    "permutation": [
+      1,
+      2,
+      3,
+      10,
+      5,
+      6,
+      8,
+      7,
+      9,
+      4,
+      13,
+      19,
+      11,
+      14,
+      15,
+      20,
+      17,
+      18,
+      12,
+      16
+    ],
+    "source_event_index": 22,
+    "source_proof": {
+      "type": "learn",
+      "id": 46,
+      "clause": [
+        -13,
+        1,
+        2,
+        3,
+        14
+      ],
+      "start": 38,
+      "chain": [
+        [
+          16,
+          35
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          19,
+          34
+        ]
+      ]
+    },
+    "event_index": 30,
+    "event_type": "propagate",
+    "use": "trail",
+    "event": {
+      "type": "propagate",
+      "lit": -11,
+      "clause": 50
+    },
+    "without_image": {
+      "type": "decision available"
+    },
+    "action_type_or_literal_changed": true,
+    "in_final_proof": true
+  },
+  "verified": {
+    "replay_errors": [],
+    "record_events": 10,
+    "maps": 12,
+    "target_address": "8ac26c3a6f546361c5ee341e67bd17a119e7ca5ed48d92b40b212d1ac507ec48",
+    "addresses": {
+      "grammar": "09fcdd595e8c0b4c5f86f9c2b104020b071cea2b9030101390545cd8b9d25cbc",
+      "policy": "74d68099773c0d19fd5292bbfed14274bc6012a8967a632aeaf2d793af27592f",
+      "vocab": "ed10f9f4955bd1848acf5cbd8b25b046f8492782358334de44a7b33bbbddc649",
+      "schema": "db4cec125de6bdec1a254279793be1a54da0690b9e28f857521eb62d4f1e6a14"
+    }
+  },
+  "maps": 12,
+  "work": {
+    "source_setup": 9843785,
+    "source_ingest": 3939,
+    "grammar": 19141,
+    "policy": 216545,
+    "vocab": 142683,
+    "schema": 100395,
+    "source_export": 1097,
+    "source_online": 483800,
+    "source_cold": 10327585,
+    "pair_online": 814398,
+    "pair_cold": 14052149,
+    "target_setup": 3393966,
+    "application": 120866,
+    "admission": 32737,
+    "solver_to_first_direct": 176995,
+    "solver_to_verdict": 647933,
+    "admission_and_solver_to_first_direct": 209732,
+    "target_online": 330598,
+    "target_cold": 3724564
+  }
+}

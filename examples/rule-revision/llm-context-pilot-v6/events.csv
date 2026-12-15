@@ -1,0 +1,21 @@
+matrix,start,retained_narrow,retained_wide,cache,bound_event,bound,witness,matrix_bound_reads,probes,insertions,action
+base,BACD,CD,D,miss,BACD,7,"(10, 'BACD')",14,1,1,narrow
+base,BADC,DC,C,miss,BADC,15,"(10, 'BACD')",14,1,1,wide
+base,BCAD,BD,B,miss,BCAD,7,"(10, 'BACD')",15,1,1,narrow
+base,BCDA,BC,BC,skipped,,,,0,0,0,narrow
+base,BDAC,BC,B,miss,BDAC,9,"(10, 'BACD')",15,1,1,narrow
+base,CBAD,CD,C,hit,BACD,7,"(10, 'BACD')",0,1,0,narrow
+base,CBDA,CB,CB,skipped,,,,0,0,0,narrow
+base,CDBA,CD,CD,skipped,,,,0,0,0,narrow
+base,DBAC,DC,D,hit,BADC,15,"(10, 'BACD')",0,1,0,wide
+base,DCBA,DC,DC,skipped,,,,0,0,0,narrow
+db8,BACD,CD,D,miss,BACD,7,"(10, 'BACD')",14,1,1,narrow
+db8,BADC,DC,C,miss,BADC,15,"(10, 'BACD')",14,1,1,wide
+db8,BCAD,BD,B,miss,BCAD,7,"(10, 'BACD')",15,1,1,narrow
+db8,BCDA,BC,BC,skipped,,,,0,0,0,narrow
+db8,BDAC,BC,B,miss,BDAC,9,"(10, 'BACD')",15,1,1,narrow
+db8,CBAD,CD,C,hit,BACD,7,"(10, 'BACD')",0,1,0,narrow
+db8,CBDA,CB,CB,skipped,,,,0,0,0,narrow
+db8,CDBA,CD,CD,skipped,,,,0,0,0,narrow
+db8,DBAC,DC,D,hit,BADC,15,"(10, 'BACD')",0,1,0,wide
+db8,DCBA,DC,DC,skipped,,,,0,0,0,narrow

@@ -1,0 +1,28 @@
+Prospektivna provera dva kriterijuma aktivacije na novoj petogradskoj instanci
+8. decembar 2026.
+
+Primarni ishod: razlika u zbirnom skraćenju između aktivnog pravila po kriterijumu sa dopunskim merilom i aktivnog pravila po strogom kriterijumu iznosi 0 na 30 izdvojenih testnih tura. Oba kriterijuma izabrala su P2 pre bodovanja testa. P2 je već na validaciji postigao strogo veće skraćenje, 12 prema 11. Ova instanca je pokazala prenos koristi paterna sa vremenskom rezervom. Dodatno merilo nije promenilo aktivaciju, pa njegov efekat u situaciji izjednačenja ovde nije ispitan.
+
+                              Zbirno skraćenje   Pokušaji koji krše rok   Prihvaćena skraćenja
+                                  P1     P2             P1     P2               P1     P2
+Razvoj (6 početnih tura)           2      4              1      0                1      2
+Validacija (10)                   11     12              3      2                4      5
+Izdvojeni test (30)               56     59             10      9               10     11
+
+P1 pomera grad sa najmanjom rezervom udesno ako je ulazna grana skuplja od izlazne, inače ulevo. P2 za potez udesno dodatno zahteva pozitivnu vremensku rezervu. U oba postupka postoji jedan pokušaj po pravilu i turi. Izvršilac zadržava turu ako zamena krši rok ili ne daje strogo kraći put. Oba kriterijuma aktivacije traže strogu razvojnu prednost. Na validaciji prvi traži i strogo bolje zbirno skraćenje. Drugi pri jednakom skraćenju daje prednost manjem broju pokušaja koji krše makar jedan rok. Kada su oba pokazatelja jednaka, ostaje P1.
+
+Na validacionoj turi CBEAD dužine 36 grad A ima rezervu 0, uz ulaznu cenu 9 i izlaznu cenu 8. P1 pokušava CBEDA, kasni u A i ostaje na 36. P2 dobija CBAED dužine 35. To je razlika zbog koje su oba kriterijuma aktivirala P2.
+
+Na testnoj turi BCEAD isti lokalni podaci kod grada A dovode do različitih poteza. P1 pokušava BCEDA i kasni u A, a P2 dobija BCAED dužine 33 umesto 36. To je ceo dodatni dobitak P2 prema P1. Na EDCAB su pravila takođe izabrala različite smerove, ali su oba pokušaja prekršila rok i dužina je ostala 31. Poređenje P2 prema P1 na testu tako daje jednu pobedu, 29 izjednačenja i nijedan gubitak. Poređenje stvarno aktivnih pravila prema dva kriterijuma daje svih 30 izjednačenja. Od početnog zbira dužina 944 oba postupka aktivacije stigla su do 885.
+
+Protokol, generator i kod ocenjivača lokalno su zaključani pre izvlačenja slučajnog seed-a; digest je d9552155e4dbf15169bcffd3d3aa1df1e775607e2917ee15189bf18d3c6b5677. Kod i protokol su unapred odredili i odabir instance i tura. Ispitivani su samo broj dopustivih početnih tura i mogućnost da P1 i P2 predlože različit smer iz stanja pre poteza. Prva instanca koja je zadovoljila uslove bila je pod indeksom 13 (četrnaesta matrica). Nijedan ishod zamene nije korišćen za taj izbor. Za odabranu matricu 72 od 120 redosleda zadovoljavaju rokove. U 49 od njih grad sa najmanjom rezervom ima oba suseda, a u četiri od tih 49 pravila biraju različit smer. Unapred je predviđen najmanje jedan takav start po skupu. Od 49 podobnih početaka upotrebljeno je 46. Budžet i podela bili su 6/10/30 bez preklapanja. Preostala tri početka ostala su izvan budžeta.
+
+Proverava se prenos istih pravila P1 i P2 koja su bila dostupna u prethodnom ogledu. Novi predlozi i pozivi modelu nisu deo ovog poređenja. Na jedinoj kvalifikovanoj instanci na kojoj su ocenjeni potezi zapis obe odluke dobijen je pre otvaranja testa (decision.json, SHA-256 91d9f7b3f9d393c10952d271f98f721afad9c93b25cc268d19d7cceb6acf3433). Nezavisni obračun iz matrice, rokova i početnih tura može se pokrenuti datotekom audit.py.
+
+Ponovljivost. Posle raspakivanja, u direktorijumu five-city-prospective pokrenuti redom:
+  python -B study.py freeze
+  python -B study.py plan
+  python -B study.py select
+  python -B study.py test
+  python -B audit.py
+Plan koristi sačuvani seed. Zamrznute datoteke imaju kontrolne zbirove, a sačuvani izlazi proveravaju se bajt po bajt prilikom ponavljanja. instance.json sadrži celu matricu i rokove. split.json sadrži početne ture po skupu, selection-rows.json razvojne i validacione poteze, a test.json svih 30 testnih parova pokušaja.

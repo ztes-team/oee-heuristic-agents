@@ -1,0 +1,255 @@
+{
+  "status": "Locally calculated deterministic reference; no external LLM has been run.",
+  "without_hint": {
+    "body": {
+      "op": "if_gt",
+      "lhs": "incoming",
+      "rhs": "outgoing",
+      "then": "RIGHT",
+      "else": "LEFT"
+    },
+    "cited_events": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "candidate_scores": [
+      {
+        "body": {
+          "op": "constant",
+          "move": "LEFT"
+        },
+        "total_gain": 25
+      },
+      {
+        "body": {
+          "op": "constant",
+          "move": "RIGHT"
+        },
+        "total_gain": 11
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "slack",
+          "rhs": "incoming",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 15
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "slack",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 15
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "slack",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 21
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 36
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "outgoing",
+          "rhs": "slack",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 15
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "outgoing",
+          "rhs": "incoming",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 0
+      }
+    ],
+    "total_gain": 36,
+    "first_winner_position": 6
+  },
+  "with_hint": {
+    "body": {
+      "op": "if_gt",
+      "lhs": "incoming",
+      "rhs": "outgoing",
+      "then": "RIGHT",
+      "else": "LEFT"
+    },
+    "cited_events": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+    ],
+    "candidate_scores": [
+      {
+        "body": {
+          "op": "constant",
+          "move": "LEFT"
+        },
+        "total_gain": 25
+      },
+      {
+        "body": {
+          "op": "constant",
+          "move": "RIGHT"
+        },
+        "total_gain": 11
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 36
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "outgoing",
+          "rhs": "incoming",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 0
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "slack",
+          "rhs": "incoming",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 15
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "slack",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 15
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "slack",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 21
+      },
+      {
+        "body": {
+          "op": "if_gt",
+          "lhs": "outgoing",
+          "rhs": "slack",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "total_gain": 15
+      }
+    ],
+    "total_gain": 36,
+    "first_winner_position": 3
+  },
+  "paired_validation_gain": {
+    "P0": 5,
+    "child": 10
+  },
+  "reference_activation": {
+    "child": "P1",
+    "parent": "P0",
+    "scope": "feasible saved tour, internal least-slack anchor and five-city/window-1 charter",
+    "warrant": "empirical",
+    "evidence": [
+      "W1",
+      "W2"
+    ]
+  },
+  "post_activation": [
+    {
+      "id": "U1",
+      "parent": "LEFT",
+      "child": "RIGHT",
+      "parent_result": {
+        "candidate": "EBACD",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "EBCAD",
+        "after_length": 32,
+        "gain": 0
+      },
+      "child_result": {
+        "candidate": "EBCDA",
+        "candidate_length": 22,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "EBCDA",
+        "after_length": 22,
+        "gain": 10
+      }
+    },
+    {
+      "id": "U2",
+      "parent": "LEFT",
+      "child": "RIGHT",
+      "parent_result": {
+        "candidate": "CABDE",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "CABDE",
+        "after_length": 27,
+        "gain": 5
+      },
+      "child_result": {
+        "candidate": "CADEB",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "CADBE",
+        "after_length": 32,
+        "gain": 0
+      }
+    }
+  ]
+}

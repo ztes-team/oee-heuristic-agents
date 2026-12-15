@@ -1,0 +1,7 @@
+matrix,policy,decision_reads,repair_attempts,total_reads,expected_length
+base,narrow,0,120,600,62/5
+base,wide,0,120,600,29041/2660
+base,certificate,101,99,596,221698379/19228000
+db8,narrow,0,120,600,62/5
+db8,wide,0,120,600,11300361/1040060
+db8,certificate,101,99,596,27595107/2403500

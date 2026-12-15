@@ -1,0 +1,374 @@
+{
+  "worked_example_status": "Hand-selected input snapshots to illustrate induction, successful transfer and an adverse transfer. No inferential evaluation or sampled language-model output.",
+  "vertices_in_cyclic_order": "0ABCDE",
+  "cost_for_forward_offset_0_through_5": [
+    0,
+    2,
+    8,
+    4,
+    9,
+    5
+  ],
+  "deadline": {
+    "A": 25,
+    "B": 26,
+    "C": 29,
+    "D": 44,
+    "E": 46
+  },
+  "departure": 0,
+  "service_time": 0,
+  "earliest": 0,
+  "validation": [
+    {
+      "id": "W1",
+      "before": {
+        "tour": "ADBCE",
+        "length": 27,
+        "anchor": "B",
+        "features": {
+          "slack": 11,
+          "incoming": 9,
+          "outgoing": 2
+        },
+        "city_rows": [
+          {
+            "id": "A",
+            "pred": "0",
+            "succ": "D",
+            "arrival": 2,
+            "deadline": 25,
+            "slack": 23,
+            "incoming": 2,
+            "outgoing": 4
+          },
+          {
+            "id": "D",
+            "pred": "A",
+            "succ": "B",
+            "arrival": 6,
+            "deadline": 44,
+            "slack": 38,
+            "incoming": 4,
+            "outgoing": 9
+          },
+          {
+            "id": "B",
+            "pred": "D",
+            "succ": "C",
+            "arrival": 15,
+            "deadline": 26,
+            "slack": 11,
+            "incoming": 9,
+            "outgoing": 2
+          },
+          {
+            "id": "C",
+            "pred": "B",
+            "succ": "E",
+            "arrival": 17,
+            "deadline": 29,
+            "slack": 12,
+            "incoming": 2,
+            "outgoing": 8
+          },
+          {
+            "id": "E",
+            "pred": "C",
+            "succ": "0",
+            "arrival": 25,
+            "deadline": 46,
+            "slack": 21,
+            "incoming": 8,
+            "outgoing": 2
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "ABDCE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADBCE",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ADCBE",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ADCBE",
+          "after_length": 22,
+          "gain": 5
+        }
+      }
+    },
+    {
+      "id": "W2",
+      "before": {
+        "tour": "BADCE",
+        "length": 32,
+        "anchor": "C",
+        "features": {
+          "slack": 7,
+          "incoming": 5,
+          "outgoing": 8
+        },
+        "city_rows": [
+          {
+            "id": "B",
+            "pred": "0",
+            "succ": "A",
+            "arrival": 8,
+            "deadline": 26,
+            "slack": 18,
+            "incoming": 8,
+            "outgoing": 5
+          },
+          {
+            "id": "A",
+            "pred": "B",
+            "succ": "D",
+            "arrival": 13,
+            "deadline": 25,
+            "slack": 12,
+            "incoming": 5,
+            "outgoing": 4
+          },
+          {
+            "id": "D",
+            "pred": "A",
+            "succ": "C",
+            "arrival": 17,
+            "deadline": 44,
+            "slack": 27,
+            "incoming": 4,
+            "outgoing": 5
+          },
+          {
+            "id": "C",
+            "pred": "D",
+            "succ": "E",
+            "arrival": 22,
+            "deadline": 29,
+            "slack": 7,
+            "incoming": 5,
+            "outgoing": 8
+          },
+          {
+            "id": "E",
+            "pred": "C",
+            "succ": "0",
+            "arrival": 30,
+            "deadline": 46,
+            "slack": 16,
+            "incoming": 8,
+            "outgoing": 2
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "BACDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BACDE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "BADEC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BADCE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    }
+  ],
+  "post_activation": [
+    {
+      "id": "U1",
+      "before": {
+        "tour": "EBCAD",
+        "length": 32,
+        "anchor": "A",
+        "features": {
+          "slack": 5,
+          "incoming": 9,
+          "outgoing": 4
+        },
+        "city_rows": [
+          {
+            "id": "E",
+            "pred": "0",
+            "succ": "B",
+            "arrival": 5,
+            "deadline": 46,
+            "slack": 41,
+            "incoming": 5,
+            "outgoing": 4
+          },
+          {
+            "id": "B",
+            "pred": "E",
+            "succ": "C",
+            "arrival": 9,
+            "deadline": 26,
+            "slack": 17,
+            "incoming": 4,
+            "outgoing": 2
+          },
+          {
+            "id": "C",
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 29,
+            "slack": 18,
+            "incoming": 2,
+            "outgoing": 9
+          },
+          {
+            "id": "A",
+            "pred": "C",
+            "succ": "D",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5,
+            "incoming": 9,
+            "outgoing": 4
+          },
+          {
+            "id": "D",
+            "pred": "A",
+            "succ": "0",
+            "arrival": 24,
+            "deadline": 44,
+            "slack": 20,
+            "incoming": 4,
+            "outgoing": 8
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "EBACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EBCAD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "EBCDA",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBCDA",
+          "after_length": 22,
+          "gain": 10
+        }
+      }
+    },
+    {
+      "id": "U2",
+      "before": {
+        "tour": "CADBE",
+        "length": 32,
+        "anchor": "B",
+        "features": {
+          "slack": 0,
+          "incoming": 9,
+          "outgoing": 4
+        },
+        "city_rows": [
+          {
+            "id": "C",
+            "pred": "0",
+            "succ": "A",
+            "arrival": 4,
+            "deadline": 29,
+            "slack": 25,
+            "incoming": 4,
+            "outgoing": 9
+          },
+          {
+            "id": "A",
+            "pred": "C",
+            "succ": "D",
+            "arrival": 13,
+            "deadline": 25,
+            "slack": 12,
+            "incoming": 9,
+            "outgoing": 4
+          },
+          {
+            "id": "D",
+            "pred": "A",
+            "succ": "B",
+            "arrival": 17,
+            "deadline": 44,
+            "slack": 27,
+            "incoming": 4,
+            "outgoing": 9
+          },
+          {
+            "id": "B",
+            "pred": "D",
+            "succ": "E",
+            "arrival": 26,
+            "deadline": 26,
+            "slack": 0,
+            "incoming": 9,
+            "outgoing": 4
+          },
+          {
+            "id": "E",
+            "pred": "B",
+            "succ": "0",
+            "arrival": 30,
+            "deadline": 46,
+            "slack": 16,
+            "incoming": 4,
+            "outgoing": 2
+          }
+        ]
+      },
+      "trials": {
+        "LEFT": {
+          "candidate": "CABDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "CADEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CADBE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    }
+  ]
+}

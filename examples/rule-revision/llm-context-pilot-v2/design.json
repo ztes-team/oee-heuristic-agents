@@ -1,0 +1,49 @@
+{
+  "amendment": "Consecutive five-call no-feedback extension on the same four-city fixture. This arm was added after all 15 original proposals and their outcomes were known. The first experiment had 5/5 strict improvements in each of the original three arms.",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "fixture_sha256": "98526e3a2f1719a21ceb7624042076a15ac113df92933e1a325e9d19e4cfdde4",
+  "view": "Exact original aggregate prompt after deleting only its top-level parent_score member. Retains the criterion definition, parent body, city rows and generic cards. No realized score or past trial outcomes are supplied.",
+  "prompt_delta": {
+    "compared_to_sha256": "003a1d28cfa522531503b61399e73cdd574b6101188485215249127dc6d2c6ad",
+    "new_sha256": "81690e5589e987cf4d98fcf39bf950bef4958f759f64146d1fa94098220253ed",
+    "only_removed_utf8_bytes": ",\"parent_score\":{\"development_starts\":3,\"mean_gain\":\"22/3\"}",
+    "removed_byte_count": 59
+  },
+  "jobs": [
+    {
+      "id": "e01-no_feedback",
+      "block": 1,
+      "arm": "no_feedback",
+      "prompt": "prompts/no_feedback.txt"
+    },
+    {
+      "id": "e02-no_feedback",
+      "block": 2,
+      "arm": "no_feedback",
+      "prompt": "prompts/no_feedback.txt"
+    },
+    {
+      "id": "e03-no_feedback",
+      "block": 3,
+      "arm": "no_feedback",
+      "prompt": "prompts/no_feedback.txt"
+    },
+    {
+      "id": "e04-no_feedback",
+      "block": 4,
+      "arm": "no_feedback",
+      "prompt": "prompts/no_feedback.txt"
+    },
+    {
+      "id": "e05-no_feedback",
+      "block": 5,
+      "arm": "no_feedback",
+      "prompt": "prompts/no_feedback.txt"
+    }
+  ],
+  "sampling": "Use the original CLI transport with ChatGPT authentication and the same defaults. Five separate ephemeral sessions; run sequentially. One response per slot, no re-query, reply repair, invalid-output replacement, model switching or additional calls. Authentication is checked with API-key overrides removed.",
+  "primary": "Count a success only for valid outputs with development gain summed over three starts strictly greater than 22. Invalid model answers count as failures.",
+  "secondary": "On the untouched DBAC probe with DB=8, separately count final length strictly below the parent length 30, and successes on both criteria.",
+  "interpretation": "Report the first nested arm with any primary improvement, and the first with at least four primary improvements out of five. Also give individual gains, median of valid outputs, number of selected cities and reinsertion work. These thresholds describe the observed calls on this fixture; no general requirement, noninferiority or cost-effectiveness claims."
+}

@@ -1,0 +1,47 @@
+Final four-city test: reusing a lower bound for the same retained order.
+
+Retrospective follow-up on the same ten feasible tours of each B.4 matrix. The
+uncached 101-read bill, 60-read break-even limit and original tour outcomes are
+known. No new model requests, instance, learned policy or stopping rule. Finish
+this four-city sequence with this comparison. Keep the pooled 600-unit limit,
+balanced allocation, uniform-order expectations and tie handling of B.4.
+
+Process starts in alphabetical order. Use a cold, private memo table in each
+ten-tour batch. Its namespace is the fixed immutable matrix version, city/depot
+system, precedence regime and bound algorithm version. Its dynamic key is the
+exact ordered subsequence retained by the narrow selector, with direction. The
+memo contains only a previously computed bound and its provenance. Restrict
+reuse to the same valid namespace. Do not cache a widening decision, compatible
+witness, repair, whole start, or transfer a value between the two matrices.
+
+Revalidate the three E01 input witnesses once per batch for 15 matrix reads.
+Skip the bound when selectors coincide. On each remaining request do one memo
+lookup. On a miss evaluate the identical degree bound, charge actual matrix
+reads, insert the resulting entry once, and record its source. On a hit return
+the entry for this retained sequence and record its source. Always reconsider
+the witness in the current wide neighbourhood before deciding. Compare every
+action and fixed-12 repair against the uncached version.
+
+Primary economic question: can the ten decisions leave at least 108 full
+repairs in the pooled allowance of 600 (the limit of 60 overhead units)?
+Report actual physical matrix-entry reads including negative checks and witness
+setup. These form a lower bound even if managing the memo costs nothing. Also
+count all associative probes (hits and misses) and all insertions. Show an
+explicit sensitivity pricing each probe and each insertion at one matrix-read
+equivalent. This is an accounting convention, not a physical matrix read or
+a measured CPU exchange rate. For other nonnegative prices report the linear
+overhead formula. Compare exact mean tour lengths for cold-memo, uncached gate
+and always wide on the pooled allocation, and distinguish fixed-12 quality from
+fixed total work. Record two 12-attempt hash-order replays for the same decisions
+(original / memo) or check archived same-order traces. Keep the separate-matrix
+results, cache events and per-start comparison.
+
+Measure actual reuse costs separately on the same host and fixed-12 workload,
+cold memo and fresh witnesses for each batch. Benchmark wide, uncached gate and
+memo gate with the same inputs/order and code for shared operations; include
+lookups, insertions and witness checks, no outcome memo. Use 15 seeded interleaved
+paired rounds of 256 ten-start batches per cell, CPU and elapsed clocks. Input
+preparation and analysis/log serialization are outside timing. Preserve raw
+timings and describe variability. The two matrices are closely related. Treat
+later comparison of sources of ontology proposals as a design, not an executed
+arm or evidence from the present series.

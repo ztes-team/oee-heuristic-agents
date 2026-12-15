@@ -1,0 +1,4240 @@
+{
+  "scope": "Ten calls on one prepared five-city instance; tour comparisons use a single attempted swap per state.",
+  "units": "Development and validation are summed decreases from each original tour. Use delta is final parent length minus deployed length. Positive favors the deployed rule.",
+  "sources": {
+    "native-summary.json": "bc039b43209adc23bacabadbf6fcebf7129a95999480f41111e4dbca939242d8",
+    "reference.py": "234501da03189ccf0b0c0cdbdbe4452aea314524c158aa74902e40cac66a86a8",
+    "judge_proposal.py": "163b7439bb0b596856e5dd1150a2e93baea7b5845abaf7e0705b0bc6212372a9",
+    "evaluator-only.json": "0777131dce85cae949c75140e974d70fb61e8abfdb24d71a0ab4e33efab9e496"
+  },
+  "conditions": {
+    "without-hint": {
+      "packet_sha256": "57242b62243945791698885dc7d55fcd84d155d0fc4cc71a16267e819f9756ea",
+      "ztes_trace_tip": "ace1dc14720329edd3e0e2377c948a6053204addb73c9fdc3d6e5461c095bdbd",
+      "ztes_bodies_scored": 8,
+      "ztes": {
+        "valid": true,
+        "invalid_reason": null,
+        "body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "cited_events": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "uses_suggested_pair": null,
+        "development": {
+          "candidate": 36,
+          "parent": 25
+        },
+        "validation": {
+          "candidate": 10,
+          "parent": 5
+        },
+        "activated": true,
+        "active_body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "uses": [
+          {
+            "id": "U1",
+            "parent_move": "LEFT",
+            "active_move": "RIGHT",
+            "changed": true,
+            "parent_after": "EBCAD",
+            "after": "EBCDA",
+            "parent_length": 32,
+            "active_length": 22,
+            "incremental_gain": 10
+          },
+          {
+            "id": "U2",
+            "parent_move": "LEFT",
+            "active_move": "RIGHT",
+            "changed": true,
+            "parent_after": "CABDE",
+            "after": "CADBE",
+            "parent_length": 27,
+            "active_length": 32,
+            "incremental_gain": -5
+          }
+        ],
+        "first_changed_example": "U1"
+      },
+      "summary": {
+        "n_calls": 5,
+        "counts": {
+          "valid": 5,
+          "activated": 5,
+          "same_body_as_ztes": 5,
+          "same_proposed_actions_as_ztes_on_eight_states": 5,
+          "same_deployed_actions_as_ztes_on_use_states": 5,
+          "all_visible_events_cited": 5
+        },
+        "proposed_bodies": {
+          "incoming > outgoing": 5
+        },
+        "net_use_gain_over_parent_by_slot": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "net_use_gain_over_ztes_by_slot": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "llm": [
+        {
+          "slot": 1,
+          "receipt": "runs/without-hint-01/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": null,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "receipt": "runs/without-hint-02/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": null,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "receipt": "runs/without-hint-03/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": null,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "receipt": "runs/without-hint-04/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": null,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "receipt": "runs/without-hint-05/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": null,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "with-hint": {
+      "packet_sha256": "f1f8bdef7ead64ad31cbaf3dc52e031cfdf8b7e3d3e5c8d0d2bf8c9bba5c643b",
+      "ztes_trace_tip": "901251814131c67867a907e64b858e8fa8f59ed03ead07683050692feb1f1908",
+      "ztes_bodies_scored": 8,
+      "ztes": {
+        "valid": true,
+        "invalid_reason": null,
+        "body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "cited_events": [
+          "T1",
+          "T2",
+          "T3",
+          "T4"
+        ],
+        "uses_suggested_pair": true,
+        "development": {
+          "candidate": 36,
+          "parent": 25
+        },
+        "validation": {
+          "candidate": 10,
+          "parent": 5
+        },
+        "activated": true,
+        "active_body": {
+          "op": "if_gt",
+          "lhs": "incoming",
+          "rhs": "outgoing",
+          "then": "RIGHT",
+          "else": "LEFT"
+        },
+        "uses": [
+          {
+            "id": "U1",
+            "parent_move": "LEFT",
+            "active_move": "RIGHT",
+            "changed": true,
+            "parent_after": "EBCAD",
+            "after": "EBCDA",
+            "parent_length": 32,
+            "active_length": 22,
+            "incremental_gain": 10
+          },
+          {
+            "id": "U2",
+            "parent_move": "LEFT",
+            "active_move": "RIGHT",
+            "changed": true,
+            "parent_after": "CABDE",
+            "after": "CADBE",
+            "parent_length": 27,
+            "active_length": 32,
+            "incremental_gain": -5
+          }
+        ],
+        "first_changed_example": "U1"
+      },
+      "summary": {
+        "n_calls": 5,
+        "counts": {
+          "valid": 5,
+          "activated": 5,
+          "same_body_as_ztes": 5,
+          "same_proposed_actions_as_ztes_on_eight_states": 5,
+          "same_deployed_actions_as_ztes_on_use_states": 5,
+          "all_visible_events_cited": 5
+        },
+        "proposed_bodies": {
+          "incoming > outgoing": 5
+        },
+        "net_use_gain_over_parent_by_slot": [
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        "net_use_gain_over_ztes_by_slot": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "llm": [
+        {
+          "slot": 1,
+          "receipt": "runs/with-hint-01/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": true,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 2,
+          "receipt": "runs/with-hint-02/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": true,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 3,
+          "receipt": "runs/with-hint-03/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": true,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 4,
+          "receipt": "runs/with-hint-04/answer.txt",
+          "receipt_sha256": "6ef71536497e479ac81125b250cbfae89499d094307f303f88335b9f5670a0f0",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": true,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        },
+        {
+          "slot": 5,
+          "receipt": "runs/with-hint-05/answer.txt",
+          "receipt_sha256": "552396a5ee8d659c53dd9f4a66874b3df88be288661619126d126a18b6e360f8",
+          "valid": true,
+          "invalid_reason": null,
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "cited_events": [
+            "T1",
+            "T2",
+            "T3",
+            "T4"
+          ],
+          "uses_suggested_pair": true,
+          "development": {
+            "candidate": 36,
+            "parent": 25
+          },
+          "validation": {
+            "candidate": 10,
+            "parent": 5
+          },
+          "activated": true,
+          "active_body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "uses": [
+            {
+              "id": "U1",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "EBCAD",
+              "after": "EBCDA",
+              "parent_length": 32,
+              "active_length": 22,
+              "incremental_gain": 10
+            },
+            {
+              "id": "U2",
+              "parent_move": "LEFT",
+              "active_move": "RIGHT",
+              "changed": true,
+              "parent_after": "CABDE",
+              "after": "CADBE",
+              "parent_length": 27,
+              "active_length": 32,
+              "incremental_gain": -5
+            }
+          ],
+          "first_changed_example": "U1",
+          "same_body_as_ztes": true,
+          "all_visible_events_cited": true,
+          "same_proposed_actions_as_ztes_on_eight_states": true,
+          "same_deployed_actions_as_ztes_on_use_states": true,
+          "net_use_gain_over_parent": 5,
+          "net_use_gain_over_ztes": 0,
+          "routes": [
+            {
+              "phase": "development",
+              "id": "T1",
+              "start": "ABECD",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCED",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ABECD",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ABEDC",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABEDC",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T2",
+              "start": "CBEAD",
+              "initial_length": 33,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CBAED",
+                "candidate_length": 36,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CBEAD",
+                "after_length": 33,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CBEDA",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CBEDA",
+                "after_length": 27,
+                "gain": 6
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T3",
+              "start": "ABDCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "ABCDE",
+                "candidate_length": 12,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ABCDE",
+                "after_length": 12,
+                "gain": 15
+              }
+            },
+            {
+              "phase": "development",
+              "id": "T4",
+              "start": "CAEBD",
+              "initial_length": 42,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "CABED",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABED",
+                "after_length": 32,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W1",
+              "start": "ADBCE",
+              "initial_length": 27,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "ABDCE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "ADBCE",
+                "after_length": 27,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "ADCBE",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "ADCBE",
+                "after_length": 22,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "validation",
+              "id": "W2",
+              "start": "BADCE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "proposed": {
+                "move": "LEFT",
+                "candidate": "BACDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "BACDE",
+                "after_length": 27,
+                "gain": 5
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U1",
+              "start": "EBCAD",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "EBACD",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "EBCAD",
+                "after_length": 32,
+                "gain": 0
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "EBCDA",
+                "candidate_length": 22,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "EBCDA",
+                "after_length": 22,
+                "gain": 10
+              }
+            },
+            {
+              "phase": "post_activation",
+              "id": "U2",
+              "start": "CADBE",
+              "initial_length": 32,
+              "parent": {
+                "move": "LEFT",
+                "candidate": "CABDE",
+                "candidate_length": 27,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": true,
+                "after": "CABDE",
+                "after_length": 27,
+                "gain": 5
+              },
+              "ztes": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "proposed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              },
+              "deployed": {
+                "move": "RIGHT",
+                "candidate": "CADEB",
+                "candidate_length": 32,
+                "feasible": true,
+                "violated_windows": [],
+                "accepted": false,
+                "after": "CADBE",
+                "after_length": 32,
+                "gain": 0
+              }
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

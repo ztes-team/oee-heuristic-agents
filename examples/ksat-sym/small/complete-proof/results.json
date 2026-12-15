@@ -1,0 +1,493 @@
+{
+  "unit": "executed CPython instructions",
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "endpoint": "complete native refutation accepted by the independent check_run checker",
+  "comparison": "learn or supply the same source grammar and filter; both arms derive vocabulary and schema",
+  "cost_scope": "archived source, application, admission and full solver work plus fresh checker work; excludes file I/O, offline replay and diagnostic interventions",
+  "groups": [
+    {
+      "source": "h3",
+      "target": "h3",
+      "n": 2,
+      "median_given_prepared": 473868.5,
+      "median_learned_prepared": 652750.0,
+      "median_paired_extra": 178881.5,
+      "median_paired_percent_extra": 37.88603183230947,
+      "median_paired_extra_cold": 1832286.5
+    },
+    {
+      "source": "h3",
+      "target": "h4",
+      "n": 4,
+      "median_given_prepared": 1145356.5,
+      "median_learned_prepared": 1324238.0,
+      "median_paired_extra": 178881.5,
+      "median_paired_percent_extra": 15.621738758358223,
+      "median_paired_extra_cold": 1832286.5
+    },
+    {
+      "source": "h4",
+      "target": "h3",
+      "n": 4,
+      "median_given_prepared": 716403.5,
+      "median_learned_prepared": 1044623.0,
+      "median_paired_extra": 328219.5,
+      "median_paired_percent_extra": 45.88612397832513,
+      "median_paired_extra_cold": 1981624.5
+    },
+    {
+      "source": "h4",
+      "target": "h4",
+      "n": 2,
+      "median_given_prepared": 1387891.5,
+      "median_learned_prepared": 1716111.0,
+      "median_paired_extra": 328219.5,
+      "median_paired_percent_extra": 23.653545071180993,
+      "median_paired_extra_cold": 1981624.5
+    }
+  ],
+  "target_proofs": {
+    "h3-s2": {
+      "proof_sha256": "fe149f7de8485e78d5ffea47b2d66b1881302ea9054e37814f6a21c2a89d4e6e",
+      "empty_clause": 38,
+      "events": 43,
+      "final_dag_nodes": 18,
+      "solver_to_verdict": 84695,
+      "independent_check": 36928
+    },
+    "h4-s1": {
+      "proof_sha256": "82739aac65e827f8ebc480b3c9800df57f62cf034ee7e12b60ceacd0aa873106",
+      "empty_clause": 117,
+      "events": 177,
+      "final_dag_nodes": 48,
+      "solver_to_verdict": 618536,
+      "independent_check": 112112
+    },
+    "h4-s2": {
+      "proof_sha256": "5f589e47536c49f47cab5f3e916676b3581658b71afecaee487e63554c886f92",
+      "empty_clause": 129,
+      "events": 188,
+      "final_dag_nodes": 47,
+      "solver_to_verdict": 647933,
+      "independent_check": 119139
+    },
+    "h3-s1": {
+      "proof_sha256": "f423eaefc3acbee809b9b20a416d8abd2c6327ab5e28053b794823c3bdf34b21",
+      "empty_clause": 56,
+      "events": 76,
+      "final_dag_nodes": 24,
+      "solver_to_verdict": 130615,
+      "independent_check": 47868
+    }
+  },
+  "pairs": [
+    {
+      "source": "h3-s1",
+      "target": "h3-s2",
+      "given_both": {
+        "proof_sha256": "fe149f7de8485e78d5ffea47b2d66b1881302ea9054e37814f6a21c2a89d4e6e",
+        "empty_clause": 38,
+        "events": 43,
+        "final_dag_nodes": 18,
+        "source_prepared": 243055,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 80952,
+        "solver_to_verdict": 84695,
+        "independent_check": 36928,
+        "pair_prepared": 445630,
+        "pair_cold": 13683381
+      },
+      "learn_both": {
+        "proof_sha256": "fe149f7de8485e78d5ffea47b2d66b1881302ea9054e37814f6a21c2a89d4e6e",
+        "empty_clause": 38,
+        "events": 43,
+        "final_dag_nodes": 18,
+        "source_prepared": 422120,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 80952,
+        "solver_to_verdict": 84695,
+        "independent_check": 36928,
+        "pair_prepared": 624695,
+        "pair_cold": 15515851
+      },
+      "paired_extra": 179065,
+      "paired_extra_cold": 1832470
+    },
+    {
+      "source": "h3-s1",
+      "target": "h4-s1",
+      "given_both": {
+        "proof_sha256": "82739aac65e827f8ebc480b3c9800df57f62cf034ee7e12b60ceacd0aa873106",
+        "empty_clause": 117,
+        "events": 177,
+        "final_dag_nodes": 48,
+        "source_prepared": 243055,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 153651,
+        "solver_to_verdict": 618536,
+        "independent_check": 112112,
+        "pair_prepared": 1127354,
+        "pair_cold": 14365105
+      },
+      "learn_both": {
+        "proof_sha256": "82739aac65e827f8ebc480b3c9800df57f62cf034ee7e12b60ceacd0aa873106",
+        "empty_clause": 117,
+        "events": 177,
+        "final_dag_nodes": 48,
+        "source_prepared": 422120,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 153651,
+        "solver_to_verdict": 618536,
+        "independent_check": 112112,
+        "pair_prepared": 1306419,
+        "pair_cold": 16197575
+      },
+      "paired_extra": 179065,
+      "paired_extra_cold": 1832470
+    },
+    {
+      "source": "h3-s1",
+      "target": "h4-s2",
+      "given_both": {
+        "proof_sha256": "5f589e47536c49f47cab5f3e916676b3581658b71afecaee487e63554c886f92",
+        "empty_clause": 129,
+        "events": 188,
+        "final_dag_nodes": 47,
+        "source_prepared": 243055,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 153603,
+        "solver_to_verdict": 647933,
+        "independent_check": 119139,
+        "pair_prepared": 1163730,
+        "pair_cold": 14401481
+      },
+      "learn_both": {
+        "proof_sha256": "5f589e47536c49f47cab5f3e916676b3581658b71afecaee487e63554c886f92",
+        "empty_clause": 129,
+        "events": 188,
+        "final_dag_nodes": 47,
+        "source_prepared": 422120,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 153603,
+        "solver_to_verdict": 647933,
+        "independent_check": 119139,
+        "pair_prepared": 1342795,
+        "pair_cold": 16233951
+      },
+      "paired_extra": 179065,
+      "paired_extra_cold": 1832470
+    },
+    {
+      "source": "h3-s2",
+      "target": "h3-s1",
+      "given_both": {
+        "proof_sha256": "f423eaefc3acbee809b9b20a416d8abd2c6327ab5e28053b794823c3bdf34b21",
+        "empty_clause": 56,
+        "events": 76,
+        "final_dag_nodes": 24,
+        "source_prepared": 242684,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 80940,
+        "solver_to_verdict": 130615,
+        "independent_check": 47868,
+        "pair_prepared": 502107,
+        "pair_cold": 13739858
+      },
+      "learn_both": {
+        "proof_sha256": "f423eaefc3acbee809b9b20a416d8abd2c6327ab5e28053b794823c3bdf34b21",
+        "empty_clause": 56,
+        "events": 76,
+        "final_dag_nodes": 24,
+        "source_prepared": 421382,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 80940,
+        "solver_to_verdict": 130615,
+        "independent_check": 47868,
+        "pair_prepared": 680805,
+        "pair_cold": 15571961
+      },
+      "paired_extra": 178698,
+      "paired_extra_cold": 1832103
+    },
+    {
+      "source": "h3-s2",
+      "target": "h4-s1",
+      "given_both": {
+        "proof_sha256": "82739aac65e827f8ebc480b3c9800df57f62cf034ee7e12b60ceacd0aa873106",
+        "empty_clause": 117,
+        "events": 177,
+        "final_dag_nodes": 48,
+        "source_prepared": 242684,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 153651,
+        "solver_to_verdict": 618536,
+        "independent_check": 112112,
+        "pair_prepared": 1126983,
+        "pair_cold": 14364734
+      },
+      "learn_both": {
+        "proof_sha256": "82739aac65e827f8ebc480b3c9800df57f62cf034ee7e12b60ceacd0aa873106",
+        "empty_clause": 117,
+        "events": 177,
+        "final_dag_nodes": 48,
+        "source_prepared": 421382,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 153651,
+        "solver_to_verdict": 618536,
+        "independent_check": 112112,
+        "pair_prepared": 1305681,
+        "pair_cold": 16196837
+      },
+      "paired_extra": 178698,
+      "paired_extra_cold": 1832103
+    },
+    {
+      "source": "h3-s2",
+      "target": "h4-s2",
+      "given_both": {
+        "proof_sha256": "5f589e47536c49f47cab5f3e916676b3581658b71afecaee487e63554c886f92",
+        "empty_clause": 129,
+        "events": 188,
+        "final_dag_nodes": 47,
+        "source_prepared": 242684,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 153603,
+        "solver_to_verdict": 647933,
+        "independent_check": 119139,
+        "pair_prepared": 1163359,
+        "pair_cold": 14401110
+      },
+      "learn_both": {
+        "proof_sha256": "5f589e47536c49f47cab5f3e916676b3581658b71afecaee487e63554c886f92",
+        "empty_clause": 129,
+        "events": 188,
+        "final_dag_nodes": 47,
+        "source_prepared": 421382,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 153603,
+        "solver_to_verdict": 647933,
+        "independent_check": 119139,
+        "pair_prepared": 1342057,
+        "pair_cold": 16233213
+      },
+      "paired_extra": 178698,
+      "paired_extra_cold": 1832103
+    },
+    {
+      "source": "h4-s1",
+      "target": "h3-s1",
+      "given_both": {
+        "proof_sha256": "f423eaefc3acbee809b9b20a416d8abd2c6327ab5e28053b794823c3bdf34b21",
+        "empty_clause": 56,
+        "events": 76,
+        "final_dag_nodes": 24,
+        "source_prepared": 483800,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 80940,
+        "solver_to_verdict": 130615,
+        "independent_check": 47868,
+        "pair_prepared": 743223,
+        "pair_cold": 13980974
+      },
+      "learn_both": {
+        "proof_sha256": "f423eaefc3acbee809b9b20a416d8abd2c6327ab5e28053b794823c3bdf34b21",
+        "empty_clause": 56,
+        "events": 76,
+        "final_dag_nodes": 24,
+        "source_prepared": 810415,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 80940,
+        "solver_to_verdict": 130615,
+        "independent_check": 47868,
+        "pair_prepared": 1069838,
+        "pair_cold": 15960994
+      },
+      "paired_extra": 326615,
+      "paired_extra_cold": 1980020
+    },
+    {
+      "source": "h4-s1",
+      "target": "h3-s2",
+      "given_both": {
+        "proof_sha256": "fe149f7de8485e78d5ffea47b2d66b1881302ea9054e37814f6a21c2a89d4e6e",
+        "empty_clause": 38,
+        "events": 43,
+        "final_dag_nodes": 18,
+        "source_prepared": 483800,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 80952,
+        "solver_to_verdict": 84695,
+        "independent_check": 36928,
+        "pair_prepared": 686375,
+        "pair_cold": 13924126
+      },
+      "learn_both": {
+        "proof_sha256": "fe149f7de8485e78d5ffea47b2d66b1881302ea9054e37814f6a21c2a89d4e6e",
+        "empty_clause": 38,
+        "events": 43,
+        "final_dag_nodes": 18,
+        "source_prepared": 810415,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 80952,
+        "solver_to_verdict": 84695,
+        "independent_check": 36928,
+        "pair_prepared": 1012990,
+        "pair_cold": 15904146
+      },
+      "paired_extra": 326615,
+      "paired_extra_cold": 1980020
+    },
+    {
+      "source": "h4-s1",
+      "target": "h4-s2",
+      "given_both": {
+        "proof_sha256": "5f589e47536c49f47cab5f3e916676b3581658b71afecaee487e63554c886f92",
+        "empty_clause": 129,
+        "events": 188,
+        "final_dag_nodes": 47,
+        "source_prepared": 483800,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 153603,
+        "solver_to_verdict": 647933,
+        "independent_check": 119139,
+        "pair_prepared": 1404475,
+        "pair_cold": 14642226
+      },
+      "learn_both": {
+        "proof_sha256": "5f589e47536c49f47cab5f3e916676b3581658b71afecaee487e63554c886f92",
+        "empty_clause": 129,
+        "events": 188,
+        "final_dag_nodes": 47,
+        "source_prepared": 810415,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 153603,
+        "solver_to_verdict": 647933,
+        "independent_check": 119139,
+        "pair_prepared": 1731090,
+        "pair_cold": 16622246
+      },
+      "paired_extra": 326615,
+      "paired_extra_cold": 1980020
+    },
+    {
+      "source": "h4-s2",
+      "target": "h3-s1",
+      "given_both": {
+        "proof_sha256": "f423eaefc3acbee809b9b20a416d8abd2c6327ab5e28053b794823c3bdf34b21",
+        "empty_clause": 56,
+        "events": 76,
+        "final_dag_nodes": 24,
+        "source_prepared": 487009,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 80940,
+        "solver_to_verdict": 130615,
+        "independent_check": 47868,
+        "pair_prepared": 746432,
+        "pair_cold": 13984183
+      },
+      "learn_both": {
+        "proof_sha256": "f423eaefc3acbee809b9b20a416d8abd2c6327ab5e28053b794823c3bdf34b21",
+        "empty_clause": 56,
+        "events": 76,
+        "final_dag_nodes": 24,
+        "source_prepared": 816833,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 80940,
+        "solver_to_verdict": 130615,
+        "independent_check": 47868,
+        "pair_prepared": 1076256,
+        "pair_cold": 15967412
+      },
+      "paired_extra": 329824,
+      "paired_extra_cold": 1983229
+    },
+    {
+      "source": "h4-s2",
+      "target": "h3-s2",
+      "given_both": {
+        "proof_sha256": "fe149f7de8485e78d5ffea47b2d66b1881302ea9054e37814f6a21c2a89d4e6e",
+        "empty_clause": 38,
+        "events": 43,
+        "final_dag_nodes": 18,
+        "source_prepared": 487009,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 80952,
+        "solver_to_verdict": 84695,
+        "independent_check": 36928,
+        "pair_prepared": 689584,
+        "pair_cold": 13927335
+      },
+      "learn_both": {
+        "proof_sha256": "fe149f7de8485e78d5ffea47b2d66b1881302ea9054e37814f6a21c2a89d4e6e",
+        "empty_clause": 38,
+        "events": 43,
+        "final_dag_nodes": 18,
+        "source_prepared": 816833,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 80952,
+        "solver_to_verdict": 84695,
+        "independent_check": 36928,
+        "pair_prepared": 1019408,
+        "pair_cold": 15910564
+      },
+      "paired_extra": 329824,
+      "paired_extra_cold": 1983229
+    },
+    {
+      "source": "h4-s2",
+      "target": "h4-s1",
+      "given_both": {
+        "proof_sha256": "82739aac65e827f8ebc480b3c9800df57f62cf034ee7e12b60ceacd0aa873106",
+        "empty_clause": 117,
+        "events": 177,
+        "final_dag_nodes": 48,
+        "source_prepared": 487009,
+        "source_setup": 9843785,
+        "target_setup": 3393966,
+        "apply_and_admit": 153651,
+        "solver_to_verdict": 618536,
+        "independent_check": 112112,
+        "pair_prepared": 1371308,
+        "pair_cold": 14609059
+      },
+      "learn_both": {
+        "proof_sha256": "82739aac65e827f8ebc480b3c9800df57f62cf034ee7e12b60ceacd0aa873106",
+        "empty_clause": 117,
+        "events": 177,
+        "final_dag_nodes": 48,
+        "source_prepared": 816833,
+        "source_setup": 11497190,
+        "target_setup": 3393966,
+        "apply_and_admit": 153651,
+        "solver_to_verdict": 618536,
+        "independent_check": 112112,
+        "pair_prepared": 1701132,
+        "pair_cold": 16592288
+      },
+      "paired_extra": 329824,
+      "paired_extra_cold": 1983229
+    }
+  ]
+}

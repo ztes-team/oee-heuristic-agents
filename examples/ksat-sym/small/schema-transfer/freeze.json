@@ -1,0 +1,25 @@
+{
+  "interpreter": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "ztes_package_sha256": "b0d94e4fc74023219e6bbbbd15e24dd0c98809b57360c90a40257ea1d30441bc",
+  "design": "one training input, three held-out targets, rotating all four; previous R/S results known",
+  "sha256": {
+    "ksat-sym/small/schema-transfer/analyze.py": "8cfdfe6dd355c579e9ab7b9fd9dd0251e505f34a027b8269757da27c44b1e9b7",
+    "ksat-sym/small/schema-transfer/audit_controls.py": "5ddb4d301237130fe6ca8fc656e5868e32492b144c90f97855051150e042213f",
+    "ksat-sym/small/schema-transfer/experiment.py": "05551d85a5fe6d7dd98b2c4da097a5eea6a1429ba72d04eea758b58da22396aa",
+    "ksat-sym/small/schema-transfer/induction.py": "1f368bd5c9ad3750bcc27f597e47d5cdb2fbeb257276334d4a5ec4cecc4c1d3b",
+    "ksat-sym/small/schema-transfer/meter.py": "861ef3d27d80b10bb9dbbe685dbbb5f3a87dad8081c3115bfde54e7c61885584",
+    "ksat-sym/small/schema-transfer/record_rules.py": "a1e90a8eadd9cd748101610aff3413064e1bfa7ae60f342f07c4b7588b1c0ca6",
+    "ksat-sym/small/schema-transfer/runtime_ztes.py": "6aafe55cf034992dce1abfba852a0962cf7d4e19695434e4392be89437371e56",
+    "ksat-sym/small/schema-transfer/witness_rules.py": "411aed1ef098280dab1a11bde195bf427e81d3c767fa26f4de7c342c24b6758d",
+    "ksat-sym/small/schema-transfer/PROTOCOL.md": "1f19e04aad1e6a14f4a5241c522f6788fe6c7b7ec82740f933e9cb57d451a5b0",
+    "ksat-sym/small/recognizer-comparison/freeze.json": "33765a4b48b007ef34333efa9585f8471fc403aa4dec5a721a81f406f0662199",
+    "ksat-sym/small/FREEZE.json": "678952b8b57e839e85550d597b3e509ae29a6c3dd9adeeb70d035ae7aa7cdb9b",
+    "ksat-sym/small/inputs/p4-h3-s1.json": "c946b684beeb53182fd2fc2fde90eafbfefa8e52b9a58b6025490b8bde86ba9e",
+    "ksat-sym/small/inputs/p4-h3-s2.json": "dc901d8c85537add9aff3206e3f98626908c54016f6a4b419579d650aba05197",
+    "ksat-sym/small/inputs/p5-h4-s1.json": "f1997e86a007e52ddcbeed3bb46eb2b487096e9f052c5c2ad08e04ca62da2f06",
+    "ksat-sym/small/inputs/p5-h4-s2.json": "7976d6b7a72999ab95b0ab9e3254ccee4d26c4145a90a3743c17a3664eb466d6",
+    "ksat-sym/small/ztes_witness.py": "8cc9a8627f8f23f0fe5108fbb2ee9b98d8023ac5ced4d172557647982a90fcdc",
+    "ksat-sym/small/ztes/rules.py": "5189eea741e14464673e78bba7ec5a8fed0ca3cab42fbd2ee4f13aea48fe9b8a",
+    "ksat/lib.py": "1a1196f8083fa5a57555032951321b1ffbab0fc68cf3943f5c1d8504b569c6e6"
+  }
+}

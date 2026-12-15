@@ -30,6 +30,10 @@ The executions confirm, on these instances, that the construction is realizable,
 judgment replays, and that results determined by their inputs do not depend on the schedule. They
 make no claim of speed.
 
+## Repair-rule revision
+
+For the companion paper's four- and five-city repair-rule studies, run `python -B examples/rule-revision/verify.py` from the repository root. The [study guide](examples/rule-revision/README.md) links the original evidence, the retrospective activation analysis and the separate prospective result.
+
 ## The base paper: §8.9 and Table 8
 
 | Table 8 | Command | What it shows | Events | Tests |

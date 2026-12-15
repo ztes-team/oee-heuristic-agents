@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "inputs/evaluator-only.json": "0777131dce85cae949c75140e974d70fb61e8abfdb24d71a0ab4e33efab9e496",
+    "inputs/judge_proposal.py": "163b7439bb0b596856e5dd1150a2e93baea7b5845abaf7e0705b0bc6212372a9",
+    "inputs/native-summary.json": "bc039b43209adc23bacabadbf6fcebf7129a95999480f41111e4dbca939242d8",
+    "inputs/packet-with-hint.json": "f1f8bdef7ead64ad31cbaf3dc52e031cfdf8b7e3d3e5c8d0d2bf8c9bba5c643b",
+    "inputs/packet-without-hint.json": "57242b62243945791698885dc7d55fcd84d155d0fc4cc71a16267e819f9756ea",
+    "inputs/reference-trace.json": "c9743260279bc38131ab43d20b492a5d4f884fc5b3127a94aa98b857f7c2691c",
+    "inputs/reference.py": "234501da03189ccf0b0c0cdbdbe4452aea314524c158aa74902e40cac66a86a8",
+    "prompts/with-hint.txt": "8647cc9475ffa4c36ca3b1fd2b1c28c22d7c7a527d8d4b985b3daf93c46b66f2",
+    "prompts/without-hint.txt": "877b9b84f214ba553bf9ef0c97b3f7821ab5ac2c753bae7b3ccfe7adb5daac1c",
+    "design.json": "8f57d772749314df59a8eddb64a08029aa03dc99830cc40e934bdaf2baa70668",
+    "campaign.py": "c51586a0b7be2889d4ef0fbf8d38fd1410770f77dd26e15de388b8f8966775a5",
+    "transport_runner.py": "5fb94c26d85692ab5463adac9a56217cb14abf136a3ba8bec69346d1da76749c"
+  }
+}

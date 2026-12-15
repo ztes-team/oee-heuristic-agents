@@ -1,0 +1,2 @@
+# Frozen inputs and recorded outputs are addressed by their exact byte content.
+* -text

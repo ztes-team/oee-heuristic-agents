@@ -1,0 +1,500 @@
+{
+  "source": "native",
+  "ztes_check": "open",
+  "budget_openings_per_run": 50000,
+  "pilot_seed_order": [
+    904,
+    905,
+    906
+  ],
+  "main_seed_range": [
+    1,
+    38
+  ],
+  "interval_method": "Upper endpoint of the frozen two-sided 95% Poisson interval for the pooled count.",
+  "historical_validation": {
+    "pilot": "Compared individual counts, opening identities in the published examples, and trajectory fields.",
+    "main": "Compared aggregate counts, paired outcomes and secondary tests to the published analysis."
+  },
+  "pilot": {
+    "runs": 6,
+    "openings": 300000,
+    "decisions_with_two_fresh": 18188,
+    "exclusion_checks": 7120120,
+    "invalid": 0,
+    "legacy": {
+      "count": 21,
+      "per_1000": 0.07,
+      "poisson_upper95_per_1000": 0.10700243578314461,
+      "descriptive_pairs_PR_vs_RR": {
+        "wins": 0,
+        "losses": 1,
+        "ties": 2
+      },
+      "counts_by_arm_seed": {
+        "RR": [
+          5,
+          3,
+          3
+        ],
+        "PR": [
+          4,
+          3,
+          3
+        ]
+      },
+      "median_per_run": 3.0,
+      "gate_met": false
+    },
+    "corrected": {
+      "count": 20,
+      "per_1000": 0.06666666666666667,
+      "poisson_upper95_per_1000": 0.10296125967558199,
+      "descriptive_pairs_PR_vs_RR": {
+        "wins": 1,
+        "losses": 1,
+        "ties": 1
+      },
+      "counts_by_arm_seed": {
+        "RR": [
+          5,
+          2,
+          3
+        ],
+        "PR": [
+          4,
+          3,
+          3
+        ]
+      },
+      "median_per_run": 3.0,
+      "gate_met": false
+    },
+    "retained": 20,
+    "lost": 1,
+    "gained": 0,
+    "union": 21,
+    "corrected_share_among_two_fresh": 0.0010996261271167802,
+    "by_arm": {
+      "RR": {
+        "runs": 3,
+        "openings": 150000,
+        "decisions_with_two_fresh": 8113,
+        "exclusion_checks": 3550348,
+        "invalid": 0,
+        "legacy": {
+          "count": 11,
+          "per_1000": 0.07333333333333333,
+          "poisson_upper95_per_1000": 0.1312135900886797
+        },
+        "corrected": {
+          "count": 10,
+          "per_1000": 0.06666666666666667,
+          "poisson_upper95_per_1000": 0.12260237361345186
+        },
+        "retained": 10,
+        "lost": 1,
+        "gained": 0,
+        "union": 11,
+        "corrected_share_among_two_fresh": 0.001232589670898558
+      },
+      "PR": {
+        "runs": 3,
+        "openings": 150000,
+        "decisions_with_two_fresh": 10075,
+        "exclusion_checks": 3569772,
+        "invalid": 0,
+        "legacy": {
+          "count": 10,
+          "per_1000": 0.06666666666666667,
+          "poisson_upper95_per_1000": 0.12260237361345186
+        },
+        "corrected": {
+          "count": 10,
+          "per_1000": 0.06666666666666667,
+          "poisson_upper95_per_1000": 0.12260237361345186
+        },
+        "retained": 10,
+        "lost": 0,
+        "gained": 0,
+        "union": 10,
+        "corrected_share_among_two_fresh": 0.0009925558312655087
+      }
+    },
+    "lost_events": [
+      {
+        "arm": "RR",
+        "seed": 905,
+        "opening": 13194,
+        "constructor": 2,
+        "decision": 4398
+      }
+    ],
+    "gained_events": [],
+    "gate_threshold": 5
+  },
+  "main": {
+    "runs": 76,
+    "openings": 3800000,
+    "decisions_with_two_fresh": 225808,
+    "exclusion_checks": 91341540,
+    "invalid": 0,
+    "legacy": {
+      "count": 234,
+      "per_1000": 0.06157894736842105,
+      "poisson_upper95_per_1000": 0.06999508780912411,
+      "descriptive_pairs_PR_vs_RR": {
+        "wins": 19,
+        "losses": 14,
+        "ties": 5
+      }
+    },
+    "corrected": {
+      "count": 202,
+      "per_1000": 0.053157894736842105,
+      "poisson_upper95_per_1000": 0.0610157757214632,
+      "descriptive_pairs_PR_vs_RR": {
+        "wins": 20,
+        "losses": 13,
+        "ties": 5
+      }
+    },
+    "retained": 201,
+    "lost": 33,
+    "gained": 1,
+    "union": 235,
+    "corrected_share_among_two_fresh": 0.0008945652944094098,
+    "by_arm": {
+      "RR": {
+        "runs": 38,
+        "openings": 1900000,
+        "decisions_with_two_fresh": 101289,
+        "exclusion_checks": 45882228,
+        "invalid": 0,
+        "legacy": {
+          "count": 108,
+          "per_1000": 0.056842105263157895,
+          "poisson_upper95_per_1000": 0.06862774225805203
+        },
+        "corrected": {
+          "count": 92,
+          "per_1000": 0.04842105263157895,
+          "poisson_upper95_per_1000": 0.0593841226324611
+        },
+        "retained": 91,
+        "lost": 17,
+        "gained": 1,
+        "union": 109,
+        "corrected_share_among_two_fresh": 0.0009082921146422613
+      },
+      "PR": {
+        "runs": 38,
+        "openings": 1900000,
+        "decisions_with_two_fresh": 124519,
+        "exclusion_checks": 45459312,
+        "invalid": 0,
+        "legacy": {
+          "count": 126,
+          "per_1000": 0.06631578947368422,
+          "poisson_upper95_per_1000": 0.07895739608823107
+        },
+        "corrected": {
+          "count": 110,
+          "per_1000": 0.05789473684210526,
+          "poisson_upper95_per_1000": 0.0697788142246444
+        },
+        "retained": 110,
+        "lost": 16,
+        "gained": 0,
+        "union": 126,
+        "corrected_share_among_two_fresh": 0.0008833993205856135
+      }
+    },
+    "lost_events": [
+      {
+        "arm": "PR",
+        "seed": 4,
+        "opening": 1774,
+        "constructor": 0,
+        "decision": 592
+      },
+      {
+        "arm": "PR",
+        "seed": 6,
+        "opening": 2787,
+        "constructor": 2,
+        "decision": 929
+      },
+      {
+        "arm": "PR",
+        "seed": 7,
+        "opening": 29907,
+        "constructor": 2,
+        "decision": 9969
+      },
+      {
+        "arm": "PR",
+        "seed": 10,
+        "opening": 3121,
+        "constructor": 0,
+        "decision": 1041
+      },
+      {
+        "arm": "PR",
+        "seed": 11,
+        "opening": 790,
+        "constructor": 0,
+        "decision": 264
+      },
+      {
+        "arm": "PR",
+        "seed": 11,
+        "opening": 7575,
+        "constructor": 2,
+        "decision": 2525
+      },
+      {
+        "arm": "PR",
+        "seed": 11,
+        "opening": 46690,
+        "constructor": 0,
+        "decision": 15564
+      },
+      {
+        "arm": "PR",
+        "seed": 15,
+        "opening": 13678,
+        "constructor": 0,
+        "decision": 4560
+      },
+      {
+        "arm": "PR",
+        "seed": 15,
+        "opening": 19418,
+        "constructor": 1,
+        "decision": 6473
+      },
+      {
+        "arm": "PR",
+        "seed": 17,
+        "opening": 3744,
+        "constructor": 2,
+        "decision": 1248
+      },
+      {
+        "arm": "PR",
+        "seed": 18,
+        "opening": 19857,
+        "constructor": 2,
+        "decision": 6619
+      },
+      {
+        "arm": "PR",
+        "seed": 18,
+        "opening": 25489,
+        "constructor": 0,
+        "decision": 8497
+      },
+      {
+        "arm": "PR",
+        "seed": 33,
+        "opening": 5875,
+        "constructor": 0,
+        "decision": 1959
+      },
+      {
+        "arm": "PR",
+        "seed": 34,
+        "opening": 5169,
+        "constructor": 2,
+        "decision": 1723
+      },
+      {
+        "arm": "PR",
+        "seed": 35,
+        "opening": 7369,
+        "constructor": 0,
+        "decision": 2457
+      },
+      {
+        "arm": "PR",
+        "seed": 36,
+        "opening": 508,
+        "constructor": 0,
+        "decision": 170
+      },
+      {
+        "arm": "RR",
+        "seed": 1,
+        "opening": 458,
+        "constructor": 1,
+        "decision": 153
+      },
+      {
+        "arm": "RR",
+        "seed": 3,
+        "opening": 163,
+        "constructor": 0,
+        "decision": 55
+      },
+      {
+        "arm": "RR",
+        "seed": 4,
+        "opening": 178,
+        "constructor": 0,
+        "decision": 60
+      },
+      {
+        "arm": "RR",
+        "seed": 5,
+        "opening": 28979,
+        "constructor": 1,
+        "decision": 9660
+      },
+      {
+        "arm": "RR",
+        "seed": 7,
+        "opening": 3659,
+        "constructor": 1,
+        "decision": 1220
+      },
+      {
+        "arm": "RR",
+        "seed": 10,
+        "opening": 899,
+        "constructor": 1,
+        "decision": 300
+      },
+      {
+        "arm": "RR",
+        "seed": 16,
+        "opening": 21249,
+        "constructor": 2,
+        "decision": 7083
+      },
+      {
+        "arm": "RR",
+        "seed": 25,
+        "opening": 1949,
+        "constructor": 1,
+        "decision": 650
+      },
+      {
+        "arm": "RR",
+        "seed": 27,
+        "opening": 32295,
+        "constructor": 2,
+        "decision": 10765
+      },
+      {
+        "arm": "RR",
+        "seed": 30,
+        "opening": 9237,
+        "constructor": 2,
+        "decision": 3079
+      },
+      {
+        "arm": "RR",
+        "seed": 34,
+        "opening": 6147,
+        "constructor": 2,
+        "decision": 2049
+      },
+      {
+        "arm": "RR",
+        "seed": 34,
+        "opening": 34210,
+        "constructor": 0,
+        "decision": 11404
+      },
+      {
+        "arm": "RR",
+        "seed": 35,
+        "opening": 186,
+        "constructor": 2,
+        "decision": 62
+      },
+      {
+        "arm": "RR",
+        "seed": 36,
+        "opening": 973,
+        "constructor": 0,
+        "decision": 325
+      },
+      {
+        "arm": "RR",
+        "seed": 36,
+        "opening": 4057,
+        "constructor": 0,
+        "decision": 1353
+      },
+      {
+        "arm": "RR",
+        "seed": 37,
+        "opening": 893,
+        "constructor": 1,
+        "decision": 298
+      },
+      {
+        "arm": "RR",
+        "seed": 37,
+        "opening": 1425,
+        "constructor": 2,
+        "decision": 475
+      }
+    ],
+    "gained_events": [
+      {
+        "arm": "RR",
+        "seed": 28,
+        "opening": 40954,
+        "constructor": 0,
+        "decision": 13652
+      }
+    ],
+    "secondary_PR_vs_RR": {
+      "first_improvement": {
+        "pairs": 38,
+        "wins": 24,
+        "losses": 13,
+        "ties": 1,
+        "wins_wilson": [
+          0.47283959557009003,
+          0.7661578075284404
+        ],
+        "losses_wilson": [
+          0.21212415179959412,
+          0.5010789644821693
+        ],
+        "ties_wilson": [
+          0.004660587685768783,
+          0.1349487611595213
+        ],
+        "p_sign": 0.09887174959294498,
+        "p_holm": 0.19774349918588996,
+        "verdict": "no reliable difference at this budget"
+      },
+      "final_tour": {
+        "pairs": 38,
+        "wins": 23,
+        "losses": 14,
+        "ties": 1,
+        "wins_wilson": [
+          0.4471786799604255,
+          0.744019242518399
+        ],
+        "losses_wilson": [
+          0.23384219247155955,
+          0.5271604044299099
+        ],
+        "ties_wilson": [
+          0.004660587685768783,
+          0.1349487611595213
+        ],
+        "p_sign": 0.18774155899882317,
+        "p_holm": 0.19774349918588996,
+        "verdict": "no reliable difference at this budget"
+      }
+    }
+  }
+}

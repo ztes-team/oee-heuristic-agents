@@ -1,0 +1,690 @@
+{
+  "status": "Constructed worked example for Appendix B of v10_31. Proposals, event addresses and activations are illustrative. Arithmetic and feasible reinsertions were locally enumerated; no independent LLM service or ZTES run is represented.",
+  "reading": "The two requests below are complete and independent. Only the object under the chosen request is shown to the proposer. The remainder is available to the reader and toy evaluator, not automatically to the proposer.",
+  "instances": {
+    "development": {
+      "depot": "0",
+      "cities": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "old_cycle": "0BACD0",
+      "arc_cost_two": [
+        "0B",
+        "BA",
+        "AC",
+        "CD",
+        "D0"
+      ],
+      "arc_cost_one": [
+        "0C",
+        "CB",
+        "AD"
+      ],
+      "other_distinct_arc_cost": 9,
+      "windows": {
+        "A": [
+          0,
+          25
+        ],
+        "B": [
+          0,
+          100
+        ],
+        "C": [
+          0,
+          100
+        ],
+        "D": [
+          0,
+          100
+        ]
+      },
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ],
+      "start_time": 0,
+      "service_time": 0,
+      "wait_until_window_opens": true,
+      "return_to_depot": true,
+      "repair_tiebreak": "shortest, retain input on ties, then lexicographic"
+    },
+    "probe": {
+      "inherits": "development",
+      "override": {
+        "DB": 8
+      },
+      "start": "DBAC"
+    }
+  },
+  "requests": {
+    "cold": {
+      "as_of": "E01",
+      "contract_version": "K1",
+      "contract": {
+        "task": "Propose one complete repair-selector ontology body for later stalls. Target lineage: repair.select. Give only base_version, target, body.",
+        "objective_and_authority": {
+          "score": "Mean verified tour-length reduction over three fixed development states. An unsuccessful repair earns zero. Only a strict improvement over the parent can activate a version.",
+          "protected": "Feasibility (including time windows and precedence), tour length, work limit, repair procedure and version authority are read-only.",
+          "output_at_execution": "One set of at most ten eligible nondepot cities. The executor and governor own checking and activation."
+        },
+        "grammar": {
+          "bind": "[u, argmin|argmax, eligible, arrival|deadline|slack, id]; id breaks ties in ascending order.",
+          "emit": "[eligible-set, term, ...] with 0..10 terms from u, pred(u), succ(u); deduplicate and drop ineligible cities including the depot. Empty eligible domain returns the empty set.",
+          "state_schema": "At an execution each city has id, eligibility, arrival, latest service time (deadline), slack = deadline - arrival, predecessor and successor on the current tour. Times and directed travel costs use the same integer unit."
+        },
+        "general_pattern_cards": [
+          {
+            "id": "window@1",
+            "meaning": "A service start after the latest time witnesses a window violation. Closeness to a limit may guide a preference.",
+            "warrant": "Exact window check for a violation; empirical only for ranking."
+          },
+          {
+            "id": "recurrence@1",
+            "meaning": "An attempted repair can return to a previously recorded tour. Compare the attempted set with the checked outcome.",
+            "warrant": "Checked occurrence; recurrence by itself cannot exclude any future move."
+          }
+        ],
+        "illustrative_executor": "Remove the nominated set, retain the relative order of other cities, and choose the shortest feasible reinsertion. On equal lengths prefer the original tour, then lexicographic order. The executor alone has the full matrix."
+      },
+      "base_version": "v0",
+      "base_body": {
+        "emit": [
+          "eligible-set"
+        ]
+      },
+      "visible_state": {
+        "source": "E01",
+        "development_view": {
+          "tour": [
+            "0",
+            "C",
+            "B",
+            "D",
+            "A",
+            "0"
+          ],
+          "length": 29,
+          "city_rows": [
+            {
+              "id": "C",
+              "eligible": true,
+              "pred": "0",
+              "succ": "B",
+              "arrival": 1,
+              "deadline": 100,
+              "slack": 99
+            },
+            {
+              "id": "B",
+              "eligible": true,
+              "pred": "C",
+              "succ": "D",
+              "arrival": 2,
+              "deadline": 100,
+              "slack": 98
+            },
+            {
+              "id": "D",
+              "eligible": true,
+              "pred": "B",
+              "succ": "A",
+              "arrival": 11,
+              "deadline": 100,
+              "slack": 89
+            },
+            {
+              "id": "A",
+              "eligible": true,
+              "pred": "D",
+              "succ": "0",
+              "arrival": 20,
+              "deadline": 25,
+              "slack": 5
+            }
+          ],
+          "precedence": [
+            [
+              "B",
+              "A"
+            ]
+          ]
+        },
+        "ready": "synthesize a selector",
+        "dependency": "E01 reads the fixed charter E00"
+      },
+      "outcome_history": []
+    },
+    "revision": {
+      "as_of": "E08",
+      "contract_version": "K1",
+      "contract": {
+        "task": "Propose one complete repair-selector ontology body for later stalls. Target lineage: repair.select. Give only base_version, target, body.",
+        "objective_and_authority": {
+          "score": "Mean verified tour-length reduction over three fixed development states. An unsuccessful repair earns zero. Only a strict improvement over the parent can activate a version.",
+          "protected": "Feasibility (including time windows and precedence), tour length, work limit, repair procedure and version authority are read-only.",
+          "output_at_execution": "One set of at most ten eligible nondepot cities. The executor and governor own checking and activation."
+        },
+        "grammar": {
+          "bind": "[u, argmin|argmax, eligible, arrival|deadline|slack, id]; id breaks ties in ascending order.",
+          "emit": "[eligible-set, term, ...] with 0..10 terms from u, pred(u), succ(u); deduplicate and drop ineligible cities including the depot. Empty eligible domain returns the empty set.",
+          "state_schema": "At an execution each city has id, eligibility, arrival, latest service time (deadline), slack = deadline - arrival, predecessor and successor on the current tour. Times and directed travel costs use the same integer unit."
+        },
+        "general_pattern_cards": [
+          {
+            "id": "window@1",
+            "meaning": "A service start after the latest time witnesses a window violation. Closeness to a limit may guide a preference.",
+            "warrant": "Exact window check for a violation; empirical only for ranking."
+          },
+          {
+            "id": "recurrence@1",
+            "meaning": "An attempted repair can return to a previously recorded tour. Compare the attempted set with the checked outcome.",
+            "warrant": "Checked occurrence; recurrence by itself cannot exclude any future move."
+          }
+        ],
+        "illustrative_executor": "Remove the nominated set, retain the relative order of other cities, and choose the shortest feasible reinsertion. On equal lengths prefer the original tour, then lexicographic order. The executor alone has the full matrix."
+      },
+      "base_version": "v1",
+      "base_body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u"
+        ]
+      },
+      "visible_state": {
+        "source": "E01",
+        "development_view": {
+          "tour": [
+            "0",
+            "C",
+            "B",
+            "D",
+            "A",
+            "0"
+          ],
+          "length": 29,
+          "city_rows": [
+            {
+              "id": "C",
+              "eligible": true,
+              "pred": "0",
+              "succ": "B",
+              "arrival": 1,
+              "deadline": 100,
+              "slack": 99
+            },
+            {
+              "id": "B",
+              "eligible": true,
+              "pred": "C",
+              "succ": "D",
+              "arrival": 2,
+              "deadline": 100,
+              "slack": 98
+            },
+            {
+              "id": "D",
+              "eligible": true,
+              "pred": "B",
+              "succ": "A",
+              "arrival": 11,
+              "deadline": 100,
+              "slack": 89
+            },
+            {
+              "id": "A",
+              "eligible": true,
+              "pred": "D",
+              "succ": "0",
+              "arrival": 20,
+              "deadline": 25,
+              "slack": 5
+            }
+          ],
+          "precedence": [
+            [
+              "B",
+              "A"
+            ]
+          ]
+        },
+        "ready": "propose a revision of repair.select@v1",
+        "dependencies": [
+          "E07 activated v1 over v0",
+          "E08 cites E04,E05,E06"
+        ]
+      },
+      "diagnosis": {
+        "source": "E08",
+        "total_starts": 3,
+        "mean_gain": {
+          "numerator": 22,
+          "denominator": 3
+        },
+        "checked_outcomes": [
+          {
+            "source": "E04",
+            "tour": "CBDA",
+            "selected": [
+              "A"
+            ],
+            "selected_slack": 5,
+            "tour_predecessor_of_selected": "D",
+            "before_length": 29,
+            "after_length": 7,
+            "returned_tour": "CBAD",
+            "checked_status": "accepted_improvement",
+            "strict_gain": 22
+          },
+          {
+            "source": "E05",
+            "tour": "BACD",
+            "selected": [
+              "A"
+            ],
+            "selected_slack": 21,
+            "tour_predecessor_of_selected": "B",
+            "before_length": 10,
+            "after_length": 10,
+            "returned_tour": "BACD",
+            "checked_status": "original_tour_restored",
+            "strict_gain": 0
+          },
+          {
+            "source": "E06",
+            "tour": "CDBA",
+            "selected": [
+              "A"
+            ],
+            "selected_slack": 11,
+            "tour_predecessor_of_selected": "B",
+            "before_length": 23,
+            "after_length": 23,
+            "returned_tour": "CDBA",
+            "checked_status": "original_tour_restored",
+            "strict_gain": 0
+          }
+        ],
+        "scope": "Three supplied starts on one development instance. The unexplored effect of selecting two cities has no score in this packet."
+      }
+    }
+  },
+  "sample_responses": {
+    "cold": {
+      "target": "repair.select",
+      "base_version": "v0",
+      "body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u"
+        ]
+      }
+    },
+    "revision": {
+      "target": "repair.select",
+      "base_version": "v1",
+      "body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u",
+          "pred(u)"
+        ]
+      }
+    }
+  },
+  "illustrative_events": [
+    {
+      "id": "E00",
+      "kind": "fixed_charter",
+      "version": "K1"
+    },
+    {
+      "id": "E01",
+      "kind": "development_inputs",
+      "starts": [
+        "CBDA",
+        "BACD",
+        "CDBA"
+      ],
+      "inputs": [
+        "E00"
+      ]
+    },
+    {
+      "id": "E02",
+      "kind": "illustrative_boundary_response",
+      "request": "requests.cold",
+      "response": {
+        "target": "repair.select",
+        "base_version": "v0",
+        "body": {
+          "bind": [
+            "u",
+            "argmin",
+            "eligible",
+            "slack",
+            "id"
+          ],
+          "emit": [
+            "eligible-set",
+            "u"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E03",
+      "kind": "static_rule_check",
+      "parent": "v0",
+      "source": "E02",
+      "result": "valid for evaluation"
+    },
+    {
+      "id": "E04",
+      "kind": "checked_trial",
+      "candidate": "first proposal",
+      "inputs": [
+        "E01",
+        "E03"
+      ],
+      "before": "CBDA",
+      "selected": [
+        "A"
+      ],
+      "feasible_reinsertions": 2,
+      "best_feasible_tour": "CBAD",
+      "before_length": 29,
+      "best_feasible_length": 7,
+      "gain": 22,
+      "check": "feasible",
+      "outcome": "accepted_improvement",
+      "prior_tour_retained": false
+    },
+    {
+      "id": "E05",
+      "kind": "checked_trial",
+      "candidate": "first proposal",
+      "inputs": [
+        "E01",
+        "E03"
+      ],
+      "before": "BACD",
+      "selected": [
+        "A"
+      ],
+      "feasible_reinsertions": 3,
+      "best_feasible_tour": "BACD",
+      "before_length": 10,
+      "best_feasible_length": 10,
+      "gain": 0,
+      "check": "feasible",
+      "outcome": "original_tour_restored",
+      "prior_tour_retained": true
+    },
+    {
+      "id": "E06",
+      "kind": "checked_trial",
+      "candidate": "first proposal",
+      "inputs": [
+        "E01",
+        "E03"
+      ],
+      "before": "CDBA",
+      "selected": [
+        "A"
+      ],
+      "feasible_reinsertions": 1,
+      "best_feasible_tour": "CDBA",
+      "before_length": 23,
+      "best_feasible_length": 23,
+      "gain": 0,
+      "check": "feasible",
+      "outcome": "original_tour_restored",
+      "prior_tour_retained": true
+    },
+    {
+      "id": "E07",
+      "kind": "illustrative_activation",
+      "source": "E02",
+      "active_version": "v1",
+      "parent": "v0",
+      "proof_of_selection": [
+        "E04",
+        "E05",
+        "E06"
+      ],
+      "mean_gain": "22/3 vs 0"
+    },
+    {
+      "id": "E08",
+      "kind": "checked_diagnosis",
+      "inputs": [
+        "E04",
+        "E05",
+        "E06",
+        "E07"
+      ],
+      "facts": [
+        {
+          "source": "E04",
+          "tour": "CBDA",
+          "selected": [
+            "A"
+          ],
+          "selected_slack": 5,
+          "tour_predecessor_of_selected": "D",
+          "before_length": 29,
+          "after_length": 7,
+          "returned_tour": "CBAD",
+          "checked_status": "accepted_improvement",
+          "strict_gain": 22
+        },
+        {
+          "source": "E05",
+          "tour": "BACD",
+          "selected": [
+            "A"
+          ],
+          "selected_slack": 21,
+          "tour_predecessor_of_selected": "B",
+          "before_length": 10,
+          "after_length": 10,
+          "returned_tour": "BACD",
+          "checked_status": "original_tour_restored",
+          "strict_gain": 0
+        },
+        {
+          "source": "E06",
+          "tour": "CDBA",
+          "selected": [
+            "A"
+          ],
+          "selected_slack": 11,
+          "tour_predecessor_of_selected": "B",
+          "before_length": 23,
+          "after_length": 23,
+          "returned_tour": "CDBA",
+          "checked_status": "original_tour_restored",
+          "strict_gain": 0
+        }
+      ]
+    },
+    {
+      "id": "E09",
+      "kind": "illustrative_boundary_response",
+      "request": "requests.revision",
+      "response": {
+        "target": "repair.select",
+        "base_version": "v1",
+        "body": {
+          "bind": [
+            "u",
+            "argmin",
+            "eligible",
+            "slack",
+            "id"
+          ],
+          "emit": [
+            "eligible-set",
+            "u",
+            "pred(u)"
+          ]
+        }
+      }
+    },
+    {
+      "id": "E10",
+      "kind": "static_rule_check",
+      "parent": "v1",
+      "source": "E09",
+      "result": "valid for evaluation"
+    },
+    {
+      "id": "E11",
+      "kind": "checked_trial",
+      "candidate": "second proposal",
+      "inputs": [
+        "E01",
+        "E10"
+      ],
+      "before": "CBDA",
+      "selected": [
+        "A",
+        "D"
+      ],
+      "feasible_reinsertions": 4,
+      "best_feasible_tour": "CBAD",
+      "before_length": 29,
+      "best_feasible_length": 7,
+      "gain": 22,
+      "check": "feasible",
+      "outcome": "accepted_improvement",
+      "prior_tour_retained": false
+    },
+    {
+      "id": "E12",
+      "kind": "checked_trial",
+      "candidate": "second proposal",
+      "inputs": [
+        "E01",
+        "E10"
+      ],
+      "before": "BACD",
+      "selected": [
+        "A",
+        "B"
+      ],
+      "feasible_reinsertions": 6,
+      "best_feasible_tour": "CBAD",
+      "before_length": 10,
+      "best_feasible_length": 7,
+      "gain": 3,
+      "check": "feasible",
+      "outcome": "accepted_improvement",
+      "prior_tour_retained": false
+    },
+    {
+      "id": "E13",
+      "kind": "checked_trial",
+      "candidate": "second proposal",
+      "inputs": [
+        "E01",
+        "E10"
+      ],
+      "before": "CDBA",
+      "selected": [
+        "A",
+        "B"
+      ],
+      "feasible_reinsertions": 6,
+      "best_feasible_tour": "CBAD",
+      "before_length": 23,
+      "best_feasible_length": 7,
+      "gain": 16,
+      "check": "feasible",
+      "outcome": "accepted_improvement",
+      "prior_tour_retained": false
+    },
+    {
+      "id": "E14",
+      "kind": "illustrative_activation",
+      "source": "E09",
+      "active_version": "v2",
+      "parent": "v1",
+      "proof_of_selection": [
+        "E04",
+        "E05",
+        "E06",
+        "E11",
+        "E12",
+        "E13"
+      ],
+      "mean_gain": "41/3 vs 22/3"
+    },
+    {
+      "id": "E15",
+      "kind": "paired_check_on_modified_input",
+      "inputs": [
+        "E07",
+        "E14"
+      ],
+      "modification": "D to B costs 8 instead of 9; all other data unchanged",
+      "before": "DBAC",
+      "v1": {
+        "before": "DBAC",
+        "selected": [
+          "A"
+        ],
+        "feasible_reinsertions": 1,
+        "best_feasible_tour": "DBAC",
+        "before_length": 30,
+        "best_feasible_length": 30,
+        "gain": 0,
+        "check": "feasible",
+        "outcome": "original_tour_restored",
+        "prior_tour_retained": true
+      },
+      "v2": {
+        "before": "DBAC",
+        "selected": [
+          "A",
+          "B"
+        ],
+        "feasible_reinsertions": 4,
+        "best_feasible_tour": "BADC",
+        "before_length": 30,
+        "best_feasible_length": 23,
+        "gain": 7,
+        "check": "feasible",
+        "outcome": "accepted_improvement",
+        "prior_tour_retained": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "development": {
+    "P1": {
+      "starts": 6,
+      "gain": 2,
+      "deadline_attempts": 1,
+      "accepted": 1,
+      "initial_length": 189,
+      "final_length": 187
+    },
+    "P2": {
+      "starts": 6,
+      "gain": 4,
+      "deadline_attempts": 0,
+      "accepted": 2,
+      "initial_length": 189,
+      "final_length": 185
+    }
+  },
+  "validation": {
+    "P1": {
+      "starts": 10,
+      "gain": 11,
+      "deadline_attempts": 3,
+      "accepted": 4,
+      "initial_length": 313,
+      "final_length": 302
+    },
+    "P2": {
+      "starts": 10,
+      "gain": 12,
+      "deadline_attempts": 2,
+      "accepted": 5,
+      "initial_length": 313,
+      "final_length": 301
+    }
+  },
+  "gates": {
+    "strict": "P2",
+    "tiebreak": "P2",
+    "development_passed": true,
+    "validation_gain_tie": false
+  },
+  "input_hashes": {
+    "freeze.json": "d9552155e4dbf15169bcffd3d3aa1df1e775607e2917ee15189bf18d3c6b5677",
+    "seed.json": "31aa9e5a35d65ef193f5a10b142c18a5acf3ec5c73d3984bf49dff862ca6cbb3",
+    "instance.json": "fbfdf6555ade20efb54f6fa1ea97a72e6d368e2b3d9942549d8bc427d6b73c59",
+    "split.json": "2d76c9252de5c589d6a3aab7f8803cbc711f68975583ec5ec0959e47898db51d",
+    "selection.json": "1c8e82ad7fdfe480b2140c0d1888adb6b03483034e913336f93364d7b1374bc9"
+  },
+  "selection_rows_sha256": "890922365b08f93aa2566b7a58e72ec11759d65500f52881d348c67e8362fef5"
+}

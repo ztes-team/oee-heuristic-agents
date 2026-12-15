@@ -1,0 +1,16 @@
+{
+  "sha256": {
+    "protocol.txt": "14e7670b8c10fc256281faaa9d2c3a06692cfee2f9e3a8243a1a42fefddda334",
+    "language.py": "710718ca2912d1e59c26d49e99d6d80bdff0a83f0736aae28c38aee23dfd2f72",
+    "reference.py": "234501da03189ccf0b0c0cdbdbe4452aea314524c158aa74902e40cac66a86a8",
+    "packet.json": "97fb23c2c4e52683dc6f71bb497a3e80b41f7e6caa9b6e161257a09a1a149579",
+    "prompts/no-hint.txt": "4d86cbc1d7dd015d00383b90d3657bb16803a17a8aec146565988b6cdcf45a30",
+    "design.json": "16b8477331b6f3889f9f3903557bfc4aaef94a2895850b5dd28549c95cd31ac2",
+    "campaign.py": "97cd475b6c317df55826f74acf51481672501c321bdd287966b825996baecfa4",
+    "transport_runner.py": "5fb94c26d85692ab5463adac9a56217cb14abf136a3ba8bec69346d1da76749c",
+    "verify_calls.py": "16c0a1984d655b5a2b057865df298c80ab1ef2d7c831bf8df0867d8f85e9eda3",
+    "native.py": "c0a50a49f9dd3ba2c2fc266633e91720f11c48751f22156ed2853baa7f8f02fd",
+    "evaluate.py": "1229aef30df3ff0829590843da616aa1a233990967cd8739afa7e31c6c467ec7",
+    "make_packet.py": "425cafd0fa9feb8b11988a59e2a63e0f0cf47a3225aadbaf105c4f1b804bc9dc"
+  }
+}

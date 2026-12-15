@@ -1,0 +1,163 @@
+{
+  "arm": "discover",
+  "source": "h4-s1",
+  "target": "h3-s2",
+  "input_sha256": "dc901d8c85537add9aff3206e3f98626908c54016f6a4b419579d650aba05197",
+  "source_origin": [
+    "79b5540cfcff0ed3f2a9874df97ced70aa0bfeaa636473db380dfd6442c0353e",
+    "0febfeb5532899854d52eae0db000ca763cf7a72ee480122dad2a9b13cb46bab"
+  ],
+  "status": "used",
+  "first_direct": {
+    "orbit_clause_id": 25,
+    "orbit_event_index": 16,
+    "image": [
+      -3,
+      5,
+      10
+    ],
+    "source_clause_id": 23,
+    "source": [
+      5,
+      -6,
+      10
+    ],
+    "perm_id": 2,
+    "permutation": [
+      2,
+      1,
+      6,
+      12,
+      5,
+      3,
+      8,
+      7,
+      9,
+      10,
+      11,
+      4
+    ],
+    "source_event_index": 14,
+    "source_proof": {
+      "type": "learn",
+      "id": 23,
+      "clause": [
+        -6,
+        5,
+        10
+      ],
+      "start": 22,
+      "chain": [
+        [
+          7,
+          21
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          12,
+          11
+        ],
+        [
+          4,
+          8
+        ]
+      ]
+    },
+    "event_index": 27,
+    "event_type": "conflict",
+    "use": "trail",
+    "event": {
+      "type": "conflict",
+      "clause": 25
+    },
+    "without_image": {
+      "type": "propagate",
+      "clause": 16,
+      "lit": -12
+    },
+    "action_type_or_literal_changed": true,
+    "in_final_proof": true
+  },
+  "maps": 12,
+  "replay": {
+    "record_events": 10,
+    "replay_errors": [],
+    "maps": 12,
+    "target_address": "53c230230cfc26666c247f764849f99031d258139b4c0d3dc8f483ec27065416",
+    "source_address": "0febfeb5532899854d52eae0db000ca763cf7a72ee480122dad2a9b13cb46bab",
+    "language_address": "79b5540cfcff0ed3f2a9874df97ced70aa0bfeaa636473db380dfd6442c0353e"
+  },
+  "work": {
+    "source_setup": 3543630,
+    "ingest": 3931,
+    "language": 86933,
+    "fit_schema": 49729,
+    "source_export": 622,
+    "source_after_setup": 141215,
+    "source_cold": 3684845,
+    "target_setup": 2497459,
+    "application": 52563,
+    "admission": 16018,
+    "solver_to_first_direct": 58526,
+    "solver_to_verdict": 84695,
+    "admission_and_solver_to_first_direct": 74544,
+    "target_after_setup": 127107,
+    "target_cold": 2624566,
+    "pair_after_setup": 268322,
+    "pair_cold": 6309411
+  },
+  "offline_controls": {
+    "no_language": {
+      "emitted_maps": 0,
+      "stop_reason": "schema_mismatch"
+    },
+    "no_schema": {
+      "emitted_maps": 0,
+      "stop_reason": "schema_mismatch"
+    },
+    "removed_macros": [
+      {
+        "index": 0,
+        "definition": [
+          "walk",
+          [
+            1,
+            1
+          ]
+        ],
+        "emitted_maps": 0,
+        "stop_reason": "schema_mismatch"
+      },
+      {
+        "index": 1,
+        "definition": [
+          "walk",
+          [
+            -1,
+            -1
+          ]
+        ],
+        "emitted_maps": 0,
+        "stop_reason": "schema_mismatch"
+      }
+    ],
+    "damaged_target": {
+      "removed_input_clause": 1,
+      "literals": [
+        -2,
+        -3
+      ],
+      "emitted_maps": 0,
+      "stop_reason": "schema_mismatch"
+    },
+    "no_orbit_solver": {
+      "status": "UNSAT",
+      "events_checked": 75,
+      "orbit_clauses": 0,
+      "first_direct_use": null
+    }
+  }
+}

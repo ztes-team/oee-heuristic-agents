@@ -1,0 +1,519 @@
+{
+  "pending": [],
+  "arms": {
+    "no_feedback": {
+      "planned": 5,
+      "observed": 5,
+      "valid": 5,
+      "primary": 5,
+      "secondary": 5,
+      "both": 5
+    }
+  },
+  "runs": [
+    {
+      "id": "e01-no_feedback",
+      "arm": "no_feedback",
+      "block": 1,
+      "answer_sha256": "03c80140c966408db88307843173aa16168120f4b7f35198bf7f79b15d7c7650",
+      "valid": true,
+      "body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u",
+          "pred(u)",
+          "succ(u)"
+        ]
+      },
+      "development": [
+        {
+          "start": "CBDA",
+          "selected": [
+            "A",
+            "D"
+          ],
+          "removed": 2,
+          "before_length": 29,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 22,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 4
+        },
+        {
+          "start": "BACD",
+          "selected": [
+            "A",
+            "B",
+            "C"
+          ],
+          "removed": 3,
+          "before_length": 10,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 3,
+          "candidate_reinsertions": 24,
+          "feasible_reinsertions": 10
+        },
+        {
+          "start": "CDBA",
+          "selected": [
+            "A",
+            "B"
+          ],
+          "removed": 2,
+          "before_length": 23,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 16,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 6
+        }
+      ],
+      "dev_total_gain": 41,
+      "dev_mean_gain": "41/3",
+      "primary": true,
+      "dev_candidate_reinsertions": 48,
+      "dev_feasible_reinsertions": 20,
+      "probe": {
+        "start": "DBAC",
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "removed": 3,
+        "before_length": 30,
+        "best_tour": "CBAD",
+        "after_length": 7,
+        "gain": 23,
+        "candidate_reinsertions": 24,
+        "feasible_reinsertions": 10
+      },
+      "probe_gain_vs_parent": 23,
+      "deployed_probe_length": 7,
+      "secondary": true,
+      "both": true,
+      "usage": {
+        "input_tokens": 5205,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "id": "e02-no_feedback",
+      "arm": "no_feedback",
+      "block": 2,
+      "answer_sha256": "03c80140c966408db88307843173aa16168120f4b7f35198bf7f79b15d7c7650",
+      "valid": true,
+      "body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u",
+          "pred(u)",
+          "succ(u)"
+        ]
+      },
+      "development": [
+        {
+          "start": "CBDA",
+          "selected": [
+            "A",
+            "D"
+          ],
+          "removed": 2,
+          "before_length": 29,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 22,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 4
+        },
+        {
+          "start": "BACD",
+          "selected": [
+            "A",
+            "B",
+            "C"
+          ],
+          "removed": 3,
+          "before_length": 10,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 3,
+          "candidate_reinsertions": 24,
+          "feasible_reinsertions": 10
+        },
+        {
+          "start": "CDBA",
+          "selected": [
+            "A",
+            "B"
+          ],
+          "removed": 2,
+          "before_length": 23,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 16,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 6
+        }
+      ],
+      "dev_total_gain": 41,
+      "dev_mean_gain": "41/3",
+      "primary": true,
+      "dev_candidate_reinsertions": 48,
+      "dev_feasible_reinsertions": 20,
+      "probe": {
+        "start": "DBAC",
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "removed": 3,
+        "before_length": 30,
+        "best_tour": "CBAD",
+        "after_length": 7,
+        "gain": 23,
+        "candidate_reinsertions": 24,
+        "feasible_reinsertions": 10
+      },
+      "probe_gain_vs_parent": 23,
+      "deployed_probe_length": 7,
+      "secondary": true,
+      "both": true,
+      "usage": {
+        "input_tokens": 5205,
+        "cached_input_tokens": 3712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "id": "e03-no_feedback",
+      "arm": "no_feedback",
+      "block": 3,
+      "answer_sha256": "6ad991dbf81d7a6243c4193a1760e4709b44b3857e8617c5d47b2d63338625eb",
+      "valid": true,
+      "body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u",
+          "pred(u)",
+          "succ(u)"
+        ]
+      },
+      "development": [
+        {
+          "start": "CBDA",
+          "selected": [
+            "A",
+            "D"
+          ],
+          "removed": 2,
+          "before_length": 29,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 22,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 4
+        },
+        {
+          "start": "BACD",
+          "selected": [
+            "A",
+            "B",
+            "C"
+          ],
+          "removed": 3,
+          "before_length": 10,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 3,
+          "candidate_reinsertions": 24,
+          "feasible_reinsertions": 10
+        },
+        {
+          "start": "CDBA",
+          "selected": [
+            "A",
+            "B"
+          ],
+          "removed": 2,
+          "before_length": 23,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 16,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 6
+        }
+      ],
+      "dev_total_gain": 41,
+      "dev_mean_gain": "41/3",
+      "primary": true,
+      "dev_candidate_reinsertions": 48,
+      "dev_feasible_reinsertions": 20,
+      "probe": {
+        "start": "DBAC",
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "removed": 3,
+        "before_length": 30,
+        "best_tour": "CBAD",
+        "after_length": 7,
+        "gain": 23,
+        "candidate_reinsertions": 24,
+        "feasible_reinsertions": 10
+      },
+      "probe_gain_vs_parent": 23,
+      "deployed_probe_length": 7,
+      "secondary": true,
+      "both": true,
+      "usage": {
+        "input_tokens": 5205,
+        "cached_input_tokens": 3712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 49,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "id": "e04-no_feedback",
+      "arm": "no_feedback",
+      "block": 4,
+      "answer_sha256": "03c80140c966408db88307843173aa16168120f4b7f35198bf7f79b15d7c7650",
+      "valid": true,
+      "body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u",
+          "pred(u)",
+          "succ(u)"
+        ]
+      },
+      "development": [
+        {
+          "start": "CBDA",
+          "selected": [
+            "A",
+            "D"
+          ],
+          "removed": 2,
+          "before_length": 29,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 22,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 4
+        },
+        {
+          "start": "BACD",
+          "selected": [
+            "A",
+            "B",
+            "C"
+          ],
+          "removed": 3,
+          "before_length": 10,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 3,
+          "candidate_reinsertions": 24,
+          "feasible_reinsertions": 10
+        },
+        {
+          "start": "CDBA",
+          "selected": [
+            "A",
+            "B"
+          ],
+          "removed": 2,
+          "before_length": 23,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 16,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 6
+        }
+      ],
+      "dev_total_gain": 41,
+      "dev_mean_gain": "41/3",
+      "primary": true,
+      "dev_candidate_reinsertions": 48,
+      "dev_feasible_reinsertions": 20,
+      "probe": {
+        "start": "DBAC",
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "removed": 3,
+        "before_length": 30,
+        "best_tour": "CBAD",
+        "after_length": 7,
+        "gain": 23,
+        "candidate_reinsertions": 24,
+        "feasible_reinsertions": 10
+      },
+      "probe_gain_vs_parent": 23,
+      "deployed_probe_length": 7,
+      "secondary": true,
+      "both": true,
+      "usage": {
+        "input_tokens": 5205,
+        "cached_input_tokens": 3712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0
+      }
+    },
+    {
+      "id": "e05-no_feedback",
+      "arm": "no_feedback",
+      "block": 5,
+      "answer_sha256": "03c80140c966408db88307843173aa16168120f4b7f35198bf7f79b15d7c7650",
+      "valid": true,
+      "body": {
+        "bind": [
+          "u",
+          "argmin",
+          "eligible",
+          "slack",
+          "id"
+        ],
+        "emit": [
+          "eligible-set",
+          "u",
+          "pred(u)",
+          "succ(u)"
+        ]
+      },
+      "development": [
+        {
+          "start": "CBDA",
+          "selected": [
+            "A",
+            "D"
+          ],
+          "removed": 2,
+          "before_length": 29,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 22,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 4
+        },
+        {
+          "start": "BACD",
+          "selected": [
+            "A",
+            "B",
+            "C"
+          ],
+          "removed": 3,
+          "before_length": 10,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 3,
+          "candidate_reinsertions": 24,
+          "feasible_reinsertions": 10
+        },
+        {
+          "start": "CDBA",
+          "selected": [
+            "A",
+            "B"
+          ],
+          "removed": 2,
+          "before_length": 23,
+          "best_tour": "CBAD",
+          "after_length": 7,
+          "gain": 16,
+          "candidate_reinsertions": 12,
+          "feasible_reinsertions": 6
+        }
+      ],
+      "dev_total_gain": 41,
+      "dev_mean_gain": "41/3",
+      "primary": true,
+      "dev_candidate_reinsertions": 48,
+      "dev_feasible_reinsertions": 20,
+      "probe": {
+        "start": "DBAC",
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "removed": 3,
+        "before_length": 30,
+        "best_tour": "CBAD",
+        "after_length": 7,
+        "gain": 23,
+        "candidate_reinsertions": 24,
+        "feasible_reinsertions": 10
+      },
+      "probe_gain_vs_parent": 23,
+      "deployed_probe_length": 7,
+      "secondary": true,
+      "both": true,
+      "usage": {
+        "input_tokens": 5205,
+        "cached_input_tokens": 3712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 71,
+        "reasoning_output_tokens": 0
+      }
+    }
+  ],
+  "arm_descriptives": {
+    "no_feedback": {
+      "successes": 5,
+      "median_development_mean_gain": "41/3",
+      "probe_length_counts": {
+        "7": 5
+      },
+      "mean_dev_candidate_reinsertions": 48,
+      "mean_probe_candidate_reinsertions": 24,
+      "input_tokens_per_call_including_client_wrapper": [
+        5205
+      ]
+    }
+  }
+}

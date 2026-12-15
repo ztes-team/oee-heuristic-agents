@@ -1,0 +1,19 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "ztes_package_sha256": "b0d94e4fc74023219e6bbbbd15e24dd0c98809b57360c90a40257ea1d30441bc",
+  "design": "four known inputs, two arms, four rotated single-source folds and three held-out targets per fold",
+  "sha256": {
+    "language-transfer/audit.py": "a974383786b4eecf6b4aa24ab67563f5f43aaa6732a89edf9883644d83f4f366",
+    "language-transfer/controls.py": "f7c0552db9b4c159250b13a8c13872f68462a1f63e612bebcb8d7603d312e2b9",
+    "language-transfer/machine.py": "f031151ce34d1d7c439ea4466b5dc19c0be9ff5aa824d7c983c6fd1f70e3170f",
+    "language-transfer/meta_rules.py": "7eff68041db6a8225a658f13ee6d53a0423bec3e05b1a0f28ef8845ca6abf708",
+    "language-transfer/run_study.py": "9eb2ce3857bf5ae80958b1e12264b5e68f85dd7efd7cf6e485847516837c16eb",
+    "language-transfer/schema_rules.py": "017bf01e61c6984fcb47232adc1ec7f60311661b9ea9d9fdc25d3b76f5cee4a7",
+    "language-transfer/PROTOCOL.md": "a8f0aab991c658d640ef27246aa91d9f9989c1ff82d7ebde7ac1c350c5e4db93",
+    "schema-transfer/freeze.json": "4a64e2e7b2c2c7a9cd8fed916e55871509282777a764facd63cf55948ef62784",
+    "inputs/p4-h3-s1.json": "c946b684beeb53182fd2fc2fde90eafbfefa8e52b9a58b6025490b8bde86ba9e",
+    "inputs/p4-h3-s2.json": "dc901d8c85537add9aff3206e3f98626908c54016f6a4b419579d650aba05197",
+    "inputs/p5-h4-s1.json": "f1997e86a007e52ddcbeed3bb46eb2b487096e9f052c5c2ad08e04ca62da2f06",
+    "inputs/p5-h4-s2.json": "7976d6b7a72999ab95b0ab9e3254ccee4d26c4145a90a3743c17a3664eb466d6"
+  }
+}

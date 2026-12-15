@@ -1,0 +1,2194 @@
+[
+  {
+    "matrix": "base",
+    "start": "BACD",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "A",
+        "C",
+        "D",
+        "0"
+      ],
+      "length": 10,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "A",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "C",
+          "arrival": 4,
+          "deadline": 25,
+          "slack": 21
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "A",
+          "succ": "D",
+          "arrival": 6,
+          "deadline": 100,
+          "slack": 94
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "C",
+          "succ": "0",
+          "arrival": 8,
+          "deadline": 100,
+          "slack": 92
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "narrow",
+      "retained": "CD",
+      "direct_cost": 2,
+      "median": 2
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "D",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "BADC",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "A",
+        "D",
+        "C",
+        "0"
+      ],
+      "length": 23,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "A",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "D",
+          "arrival": 4,
+          "deadline": 25,
+          "slack": 21
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "A",
+          "succ": "C",
+          "arrival": 5,
+          "deadline": 100,
+          "slack": 95
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "D",
+          "succ": "0",
+          "arrival": 14,
+          "deadline": 100,
+          "slack": 86
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "DC",
+      "direct_cost": 9,
+      "median": 2
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "D",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 9
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "0": 9
+      },
+      "bound": 15,
+      "retained_wide": "C",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": true
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "BCAD",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "C",
+        "A",
+        "D",
+        "0"
+      ],
+      "length": 23,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "C",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "B",
+          "succ": "A",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "C",
+          "succ": "D",
+          "arrival": 20,
+          "deadline": 25,
+          "slack": 5
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 21,
+          "deadline": 100,
+          "slack": 79
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "BD",
+      "direct_cost": null,
+      "median": 2
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "B",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "BCDA",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "C",
+        "D",
+        "A",
+        "0"
+      ],
+      "length": 31,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "C",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "B",
+          "succ": "D",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "C",
+          "succ": "A",
+          "arrival": 13,
+          "deadline": 100,
+          "slack": 87
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "D",
+          "succ": "0",
+          "arrival": 22,
+          "deadline": 25,
+          "slack": 3
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "BC"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 9,
+      "retained_wide": "BC",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "BDAC",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "D",
+        "A",
+        "C",
+        "0"
+      ],
+      "length": 31,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "D",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "B",
+          "succ": "A",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "D",
+          "succ": "C",
+          "arrival": 20,
+          "deadline": 25,
+          "slack": 5
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 22,
+          "deadline": 100,
+          "slack": 78
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "BC",
+      "direct_cost": null,
+      "median": 9
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 9,
+      "retained_wide": "B",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "CBAD",
+    "packet": {
+      "tour": [
+        "0",
+        "C",
+        "B",
+        "A",
+        "D",
+        "0"
+      ],
+      "length": 7,
+      "city_rows": [
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "0",
+          "succ": "B",
+          "arrival": 1,
+          "deadline": 100,
+          "slack": 99
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "C",
+          "succ": "A",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "D",
+          "arrival": 4,
+          "deadline": 25,
+          "slack": 21
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 5,
+          "deadline": 100,
+          "slack": 95
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "CD",
+      "direct_cost": null,
+      "median": 1
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "C",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "CBDA",
+    "packet": {
+      "tour": [
+        "0",
+        "C",
+        "B",
+        "D",
+        "A",
+        "0"
+      ],
+      "length": 29,
+      "city_rows": [
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "0",
+          "succ": "B",
+          "arrival": 1,
+          "deadline": 100,
+          "slack": 99
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "C",
+          "succ": "D",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "B",
+          "succ": "A",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "D",
+          "succ": "0",
+          "arrival": 20,
+          "deadline": 25,
+          "slack": 5
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "CB"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "A"
+        ],
+        [
+          "C",
+          "B"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "CB",
+      "witness_length": 23,
+      "witness_order": "CDBA",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "CDBA",
+    "packet": {
+      "tour": [
+        "0",
+        "C",
+        "D",
+        "B",
+        "A",
+        "0"
+      ],
+      "length": 23,
+      "city_rows": [
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "0",
+          "succ": "D",
+          "arrival": 1,
+          "deadline": 100,
+          "slack": 99
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "C",
+          "succ": "B",
+          "arrival": 3,
+          "deadline": 100,
+          "slack": 97
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "D",
+          "succ": "A",
+          "arrival": 12,
+          "deadline": 100,
+          "slack": 88
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "0",
+          "arrival": 14,
+          "deadline": 25,
+          "slack": 11
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "CD"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "CD",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "DBAC",
+    "packet": {
+      "tour": [
+        "0",
+        "D",
+        "B",
+        "A",
+        "C",
+        "0"
+      ],
+      "length": 31,
+      "city_rows": [
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "0",
+          "succ": "B",
+          "arrival": 9,
+          "deadline": 100,
+          "slack": 91
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "D",
+          "succ": "A",
+          "arrival": 18,
+          "deadline": 100,
+          "slack": 82
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "C",
+          "arrival": 20,
+          "deadline": 25,
+          "slack": 5
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 22,
+          "deadline": 100,
+          "slack": 78
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "DC",
+      "direct_cost": null,
+      "median": 9
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "D",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 9
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "0": 9
+      },
+      "bound": 15,
+      "retained_wide": "D",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": true
+    }
+  },
+  {
+    "matrix": "base",
+    "start": "DCBA",
+    "packet": {
+      "tour": [
+        "0",
+        "D",
+        "C",
+        "B",
+        "A",
+        "0"
+      ],
+      "length": 30,
+      "city_rows": [
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "0",
+          "succ": "C",
+          "arrival": 9,
+          "deadline": 100,
+          "slack": 91
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "D",
+          "succ": "B",
+          "arrival": 18,
+          "deadline": 100,
+          "slack": 82
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "C",
+          "succ": "A",
+          "arrival": 19,
+          "deadline": 100,
+          "slack": 81
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "0",
+          "arrival": 21,
+          "deadline": 25,
+          "slack": 4
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "DC"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 23
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "D",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 9
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "0": 9
+      },
+      "bound": 15,
+      "retained_wide": "DC",
+      "witness_length": null,
+      "witness_order": null,
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "BACD",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "A",
+        "C",
+        "D",
+        "0"
+      ],
+      "length": 10,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "A",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "C",
+          "arrival": 4,
+          "deadline": 25,
+          "slack": 21
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "A",
+          "succ": "D",
+          "arrival": 6,
+          "deadline": 100,
+          "slack": 94
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "C",
+          "succ": "0",
+          "arrival": 8,
+          "deadline": 100,
+          "slack": 92
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "narrow",
+      "retained": "CD",
+      "direct_cost": 2,
+      "median": 2
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "D",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "BADC",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "A",
+        "D",
+        "C",
+        "0"
+      ],
+      "length": 23,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "A",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "D",
+          "arrival": 4,
+          "deadline": 25,
+          "slack": 21
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "A",
+          "succ": "C",
+          "arrival": 5,
+          "deadline": 100,
+          "slack": 95
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "D",
+          "succ": "0",
+          "arrival": 14,
+          "deadline": 100,
+          "slack": 86
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "DC",
+      "direct_cost": 9,
+      "median": 2
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "D",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 8
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "0": 9
+      },
+      "bound": 15,
+      "retained_wide": "C",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": true
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "BCAD",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "C",
+        "A",
+        "D",
+        "0"
+      ],
+      "length": 23,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "C",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "B",
+          "succ": "A",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "C",
+          "succ": "D",
+          "arrival": 20,
+          "deadline": 25,
+          "slack": 5
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 21,
+          "deadline": 100,
+          "slack": 79
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "BD",
+      "direct_cost": null,
+      "median": 2
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "B",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "BCDA",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "C",
+        "D",
+        "A",
+        "0"
+      ],
+      "length": 31,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "C",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "B",
+          "succ": "D",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "C",
+          "succ": "A",
+          "arrival": 13,
+          "deadline": 100,
+          "slack": 87
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "D",
+          "succ": "0",
+          "arrival": 22,
+          "deadline": 25,
+          "slack": 3
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "BC"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 9,
+      "retained_wide": "BC",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "BDAC",
+    "packet": {
+      "tour": [
+        "0",
+        "B",
+        "D",
+        "A",
+        "C",
+        "0"
+      ],
+      "length": 31,
+      "city_rows": [
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "0",
+          "succ": "D",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "B",
+          "succ": "A",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "D",
+          "succ": "C",
+          "arrival": 20,
+          "deadline": 25,
+          "slack": 5
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 22,
+          "deadline": 100,
+          "slack": 78
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "BC",
+      "direct_cost": null,
+      "median": 9
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "B",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 2,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 2,
+        "C": 2,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 9,
+      "retained_wide": "B",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "CBAD",
+    "packet": {
+      "tour": [
+        "0",
+        "C",
+        "B",
+        "A",
+        "D",
+        "0"
+      ],
+      "length": 7,
+      "city_rows": [
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "0",
+          "succ": "B",
+          "arrival": 1,
+          "deadline": 100,
+          "slack": 99
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "C",
+          "succ": "A",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "D",
+          "arrival": 4,
+          "deadline": 25,
+          "slack": 21
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 5,
+          "deadline": 100,
+          "slack": 95
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "CD",
+      "direct_cost": null,
+      "median": 1
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "C",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "CBDA",
+    "packet": {
+      "tour": [
+        "0",
+        "C",
+        "B",
+        "D",
+        "A",
+        "0"
+      ],
+      "length": 29,
+      "city_rows": [
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "0",
+          "succ": "B",
+          "arrival": 1,
+          "deadline": 100,
+          "slack": 99
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "C",
+          "succ": "D",
+          "arrival": 2,
+          "deadline": 100,
+          "slack": 98
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "B",
+          "succ": "A",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "D",
+          "succ": "0",
+          "arrival": 20,
+          "deadline": 25,
+          "slack": 5
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "CB"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "A"
+        ],
+        [
+          "C",
+          "B"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "CB",
+      "witness_length": 22,
+      "witness_order": "CDBA",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "CDBA",
+    "packet": {
+      "tour": [
+        "0",
+        "C",
+        "D",
+        "B",
+        "A",
+        "0"
+      ],
+      "length": 22,
+      "city_rows": [
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "0",
+          "succ": "D",
+          "arrival": 1,
+          "deadline": 100,
+          "slack": 99
+        },
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "C",
+          "succ": "B",
+          "arrival": 3,
+          "deadline": 100,
+          "slack": 97
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "D",
+          "succ": "A",
+          "arrival": 11,
+          "deadline": 100,
+          "slack": 89
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "0",
+          "arrival": 13,
+          "deadline": 25,
+          "slack": 12
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "CD"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "C",
+          "D"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 1,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 2
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 1,
+        "D": 1,
+        "0": 2
+      },
+      "bound": 7,
+      "retained_wide": "CD",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": false
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "DBAC",
+    "packet": {
+      "tour": [
+        "0",
+        "D",
+        "B",
+        "A",
+        "C",
+        "0"
+      ],
+      "length": 30,
+      "city_rows": [
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "0",
+          "succ": "B",
+          "arrival": 9,
+          "deadline": 100,
+          "slack": 91
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "D",
+          "succ": "A",
+          "arrival": 17,
+          "deadline": 100,
+          "slack": 83
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "C",
+          "arrival": 19,
+          "deadline": 25,
+          "slack": 6
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "A",
+          "succ": "0",
+          "arrival": 21,
+          "deadline": 100,
+          "slack": 79
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "wide",
+      "retained": "DC",
+      "direct_cost": null,
+      "median": 8
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "D",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 8
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "0": 9
+      },
+      "bound": 15,
+      "retained_wide": "D",
+      "witness_length": 10,
+      "witness_order": "BACD",
+      "certified_narrow_lock": true
+    }
+  },
+  {
+    "matrix": "db8",
+    "start": "DCBA",
+    "packet": {
+      "tour": [
+        "0",
+        "D",
+        "C",
+        "B",
+        "A",
+        "0"
+      ],
+      "length": 30,
+      "city_rows": [
+        {
+          "id": "D",
+          "eligible": true,
+          "pred": "0",
+          "succ": "C",
+          "arrival": 9,
+          "deadline": 100,
+          "slack": 91
+        },
+        {
+          "id": "C",
+          "eligible": true,
+          "pred": "D",
+          "succ": "B",
+          "arrival": 18,
+          "deadline": 100,
+          "slack": 82
+        },
+        {
+          "id": "B",
+          "eligible": true,
+          "pred": "C",
+          "succ": "A",
+          "arrival": 19,
+          "deadline": 100,
+          "slack": 81
+        },
+        {
+          "id": "A",
+          "eligible": true,
+          "pred": "B",
+          "succ": "0",
+          "arrival": 21,
+          "deadline": 25,
+          "slack": 4
+        }
+      ],
+      "precedence": [
+        [
+          "B",
+          "A"
+        ]
+      ]
+    },
+    "route_signal": {
+      "action": "identical",
+      "retained": "DC"
+    },
+    "input_witnesses": [
+      {
+        "order": "CBDA",
+        "length": 29
+      },
+      {
+        "order": "BACD",
+        "length": 10
+      },
+      {
+        "order": "CDBA",
+        "length": 22
+      }
+    ],
+    "certificate": {
+      "precedence_closure": [
+        [
+          "B",
+          "A"
+        ],
+        [
+          "D",
+          "C"
+        ]
+      ],
+      "outgoing_minima": {
+        "0": 2,
+        "A": 1,
+        "B": 2,
+        "C": 1,
+        "D": 8
+      },
+      "incoming_minima": {
+        "A": 2,
+        "B": 1,
+        "C": 2,
+        "D": 1,
+        "0": 9
+      },
+      "bound": 15,
+      "retained_wide": "DC",
+      "witness_length": null,
+      "witness_order": null,
+      "certified_narrow_lock": false
+    }
+  }
+]

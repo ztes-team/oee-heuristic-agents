@@ -1,0 +1,1141 @@
+{
+  "status": "Post-hoc comparison on a known instance. Same recorded proposals, starts and one swap per start.",
+  "input_sha256": "3ac2401740e216b39c6cd5f799c8ccc9cf18b4c15bb2d0956404339542aed7e9",
+  "policy_names": {
+    "R0": "P1 (parent)",
+    "R1": "P2 (candidate)"
+  },
+  "rules": {
+    "R0": {
+      "op": "test",
+      "tests": [
+        "incoming>outgoing"
+      ]
+    },
+    "R1": {
+      "op": "all",
+      "tests": [
+        "slack>0",
+        "incoming>outgoing"
+      ]
+    }
+  },
+  "sources_of_same_candidate": [
+    "ZTES",
+    "n01",
+    "n02",
+    "n03",
+    "n04",
+    "n05"
+  ],
+  "criterion": "Require strict development gain. Maximize validation gain; break ties by fewer attempted swaps that miss one or more deadlines. On equality of both measures keep the parent.",
+  "development": {
+    "R0": {
+      "starts": 6,
+      "summed_gain": 46,
+      "attempts_with_missed_deadlines": 0,
+      "summed_final_length": 147,
+      "accepted_swaps": 5,
+      "tour_outcomes": {
+        "ABECD": {
+          "move": "RIGHT",
+          "candidate": "ABEDC",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABEDC",
+          "after_length": 22,
+          "gain": 5
+        },
+        "CBEAD": {
+          "move": "RIGHT",
+          "candidate": "CBEDA",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CBEDA",
+          "after_length": 27,
+          "gain": 6
+        },
+        "ABDCE": {
+          "move": "LEFT",
+          "candidate": "ABCDE",
+          "candidate_length": 12,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 15
+        },
+        "CAEBD": {
+          "move": "LEFT",
+          "candidate": "CABED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 10
+        },
+        "EBCAD": {
+          "move": "RIGHT",
+          "candidate": "EBCDA",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBCDA",
+          "after_length": 22,
+          "gain": 10
+        },
+        "CADBE": {
+          "move": "RIGHT",
+          "candidate": "CADEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CADBE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "R1": {
+      "starts": 6,
+      "summed_gain": 51,
+      "attempts_with_missed_deadlines": 0,
+      "summed_final_length": 142,
+      "accepted_swaps": 6,
+      "tour_outcomes": {
+        "ABECD": {
+          "move": "RIGHT",
+          "candidate": "ABEDC",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABEDC",
+          "after_length": 22,
+          "gain": 5
+        },
+        "CBEAD": {
+          "move": "RIGHT",
+          "candidate": "CBEDA",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CBEDA",
+          "after_length": 27,
+          "gain": 6
+        },
+        "ABDCE": {
+          "move": "LEFT",
+          "candidate": "ABCDE",
+          "candidate_length": 12,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 15
+        },
+        "CAEBD": {
+          "move": "LEFT",
+          "candidate": "CABED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 10
+        },
+        "EBCAD": {
+          "move": "RIGHT",
+          "candidate": "EBCDA",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBCDA",
+          "after_length": 22,
+          "gain": 10
+        },
+        "CADBE": {
+          "move": "LEFT",
+          "candidate": "CABDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 27,
+          "gain": 5
+        }
+      }
+    }
+  },
+  "validation": {
+    "R0": {
+      "starts": 10,
+      "summed_gain": 51,
+      "attempts_with_missed_deadlines": 1,
+      "summed_final_length": 250,
+      "accepted_swaps": 5,
+      "tour_outcomes": {
+        "ACBDE": {
+          "move": "LEFT",
+          "candidate": "ABCDE",
+          "candidate_length": 12,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 15
+        },
+        "DEABC": {
+          "move": "LEFT",
+          "candidate": "DEBAC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "DEABC",
+          "after_length": 27,
+          "gain": 0
+        },
+        "ABCDE": {
+          "move": "LEFT",
+          "candidate": "BACDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 0
+        },
+        "CDBAE": {
+          "move": "LEFT",
+          "candidate": "CDABE",
+          "candidate_length": 18,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CDABE",
+          "after_length": 18,
+          "gain": 13
+        },
+        "CBADE": {
+          "move": "RIGHT",
+          "candidate": "CBDAE",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBADE",
+          "after_length": 22,
+          "gain": 0
+        },
+        "AECBD": {
+          "move": "LEFT",
+          "candidate": "AEBCD",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "AEBCD",
+          "after_length": 27,
+          "gain": 14
+        },
+        "ECABD": {
+          "move": "LEFT",
+          "candidate": "ECBAD",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ECBAD",
+          "after_length": 36,
+          "gain": 5
+        },
+        "EADBC": {
+          "move": "RIGHT",
+          "candidate": "EADCB",
+          "candidate_length": 36,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "EADBC",
+          "after_length": 32,
+          "gain": 0
+        },
+        "CABED": {
+          "move": "LEFT",
+          "candidate": "CBAED",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 0
+        },
+        "CBAED": {
+          "move": "LEFT",
+          "candidate": "CABED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 4
+        }
+      }
+    },
+    "R1": {
+      "starts": 10,
+      "summed_gain": 51,
+      "attempts_with_missed_deadlines": 0,
+      "summed_final_length": 250,
+      "accepted_swaps": 5,
+      "tour_outcomes": {
+        "ACBDE": {
+          "move": "LEFT",
+          "candidate": "ABCDE",
+          "candidate_length": 12,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 15
+        },
+        "DEABC": {
+          "move": "LEFT",
+          "candidate": "DEBAC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "DEABC",
+          "after_length": 27,
+          "gain": 0
+        },
+        "ABCDE": {
+          "move": "LEFT",
+          "candidate": "BACDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 0
+        },
+        "CDBAE": {
+          "move": "LEFT",
+          "candidate": "CDABE",
+          "candidate_length": 18,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CDABE",
+          "after_length": 18,
+          "gain": 13
+        },
+        "CBADE": {
+          "move": "RIGHT",
+          "candidate": "CBDAE",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBADE",
+          "after_length": 22,
+          "gain": 0
+        },
+        "AECBD": {
+          "move": "LEFT",
+          "candidate": "AEBCD",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "AEBCD",
+          "after_length": 27,
+          "gain": 14
+        },
+        "ECABD": {
+          "move": "LEFT",
+          "candidate": "ECBAD",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ECBAD",
+          "after_length": 36,
+          "gain": 5
+        },
+        "EADBC": {
+          "move": "LEFT",
+          "candidate": "EABDC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EADBC",
+          "after_length": 32,
+          "gain": 0
+        },
+        "CABED": {
+          "move": "LEFT",
+          "candidate": "CBAED",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 0
+        },
+        "CBAED": {
+          "move": "LEFT",
+          "candidate": "CABED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 4
+        }
+      }
+    }
+  },
+  "strict_gate_active": "R0",
+  "tiebreak_gate_active": "R1",
+  "test_under_strict_gate": {
+    "starts": 30,
+    "summed_gain": 56,
+    "attempts_with_missed_deadlines": 7,
+    "summed_final_length": 870,
+    "accepted_swaps": 9,
+    "tour_outcomes": {
+      "EACBD": {
+        "move": "LEFT",
+        "candidate": "EABCD",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "EABCD",
+        "after_length": 27,
+        "gain": 15
+      },
+      "EBACD": {
+        "move": "RIGHT",
+        "candidate": "EBADC",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "EBADC",
+        "after_length": 27,
+        "gain": 5
+      },
+      "ACEBD": {
+        "move": "LEFT",
+        "candidate": "ACBED",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "ACBED",
+        "after_length": 32,
+        "gain": 6
+      },
+      "ACBED": {
+        "move": "RIGHT",
+        "candidate": "ACEBD",
+        "candidate_length": 38,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ACBED",
+        "after_length": 32,
+        "gain": 0
+      },
+      "BACDE": {
+        "move": "RIGHT",
+        "candidate": "BADCE",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BACDE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "CABDE": {
+        "move": "LEFT",
+        "candidate": "CBADE",
+        "candidate_length": 22,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "CBADE",
+        "after_length": 22,
+        "gain": 5
+      },
+      "CDABE": {
+        "move": "LEFT",
+        "candidate": "CDBAE",
+        "candidate_length": 31,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "CDABE",
+        "after_length": 18,
+        "gain": 0
+      },
+      "CEBAD": {
+        "move": "RIGHT",
+        "candidate": "CEBDA",
+        "candidate_length": 33,
+        "feasible": false,
+        "violated_windows": [
+          "A"
+        ],
+        "accepted": false,
+        "after": "CEBAD",
+        "after_length": 33,
+        "gain": 0
+      },
+      "DACBE": {
+        "move": "RIGHT",
+        "candidate": "DACEB",
+        "candidate_length": 42,
+        "feasible": false,
+        "violated_windows": [
+          "B"
+        ],
+        "accepted": false,
+        "after": "DACBE",
+        "after_length": 32,
+        "gain": 0
+      },
+      "DCABE": {
+        "move": "LEFT",
+        "candidate": "DCBAE",
+        "candidate_length": 35,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "DCABE",
+        "after_length": 31,
+        "gain": 0
+      },
+      "ACDBE": {
+        "move": "RIGHT",
+        "candidate": "ACDEB",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ACDBE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "DCBAE": {
+        "move": "LEFT",
+        "candidate": "DCABE",
+        "candidate_length": 31,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "DCABE",
+        "after_length": 31,
+        "gain": 4
+      },
+      "ADCBE": {
+        "move": "RIGHT",
+        "candidate": "ADCEB",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ADCBE",
+        "after_length": 22,
+        "gain": 0
+      },
+      "BCADE": {
+        "move": "RIGHT",
+        "candidate": "BCDAE",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BCADE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "BDACE": {
+        "move": "LEFT",
+        "candidate": "BDCAE",
+        "candidate_length": 41,
+        "feasible": false,
+        "violated_windows": [
+          "A"
+        ],
+        "accepted": false,
+        "after": "BDACE",
+        "after_length": 38,
+        "gain": 0
+      },
+      "BCAED": {
+        "move": "LEFT",
+        "candidate": "BACED",
+        "candidate_length": 42,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BCAED",
+        "after_length": 41,
+        "gain": 0
+      },
+      "ADEBC": {
+        "move": "RIGHT",
+        "candidate": "ADECB",
+        "candidate_length": 31,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ADEBC",
+        "after_length": 18,
+        "gain": 0
+      },
+      "ECBAD": {
+        "move": "RIGHT",
+        "candidate": "ECBDA",
+        "candidate_length": 36,
+        "feasible": false,
+        "violated_windows": [
+          "A"
+        ],
+        "accepted": false,
+        "after": "ECBAD",
+        "after_length": 36,
+        "gain": 0
+      },
+      "EABCD": {
+        "move": "LEFT",
+        "candidate": "EBACD",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "EABCD",
+        "after_length": 27,
+        "gain": 0
+      },
+      "BCDAE": {
+        "move": "LEFT",
+        "candidate": "BCADE",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BCDAE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "AEDBC": {
+        "move": "RIGHT",
+        "candidate": "AEDCB",
+        "candidate_length": 35,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "AEDBC",
+        "after_length": 31,
+        "gain": 0
+      },
+      "ABCED": {
+        "move": "LEFT",
+        "candidate": "BACED",
+        "candidate_length": 42,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ABCED",
+        "after_length": 27,
+        "gain": 0
+      },
+      "DAEBC": {
+        "move": "RIGHT",
+        "candidate": "DAECB",
+        "candidate_length": 45,
+        "feasible": false,
+        "violated_windows": [
+          "C",
+          "B"
+        ],
+        "accepted": false,
+        "after": "DAEBC",
+        "after_length": 32,
+        "gain": 0
+      },
+      "DABCE": {
+        "move": "LEFT",
+        "candidate": "DBACE",
+        "candidate_length": 41,
+        "feasible": false,
+        "violated_windows": [
+          "C"
+        ],
+        "accepted": false,
+        "after": "DABCE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "BACED": {
+        "move": "LEFT",
+        "candidate": "BCAED",
+        "candidate_length": 41,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "BCAED",
+        "after_length": 41,
+        "gain": 1
+      },
+      "CEABD": {
+        "move": "LEFT",
+        "candidate": "CEBAD",
+        "candidate_length": 33,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "CEBAD",
+        "after_length": 33,
+        "gain": 5
+      },
+      "EDABC": {
+        "move": "LEFT",
+        "candidate": "EDBAC",
+        "candidate_length": 36,
+        "feasible": false,
+        "violated_windows": [
+          "C"
+        ],
+        "accepted": false,
+        "after": "EDABC",
+        "after_length": 22,
+        "gain": 0
+      },
+      "BEACD": {
+        "move": "RIGHT",
+        "candidate": "BEADC",
+        "candidate_length": 33,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "BEADC",
+        "after_length": 33,
+        "gain": 5
+      },
+      "AEBCD": {
+        "move": "RIGHT",
+        "candidate": "AECBD",
+        "candidate_length": 41,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "AEBCD",
+        "after_length": 27,
+        "gain": 0
+      },
+      "CBDAE": {
+        "move": "LEFT",
+        "candidate": "CBADE",
+        "candidate_length": 22,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "CBADE",
+        "after_length": 22,
+        "gain": 10
+      }
+    }
+  },
+  "test_under_tiebreak_gate": {
+    "starts": 30,
+    "summed_gain": 61,
+    "attempts_with_missed_deadlines": 5,
+    "summed_final_length": 865,
+    "accepted_swaps": 10,
+    "tour_outcomes": {
+      "EACBD": {
+        "move": "LEFT",
+        "candidate": "EABCD",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "EABCD",
+        "after_length": 27,
+        "gain": 15
+      },
+      "EBACD": {
+        "move": "RIGHT",
+        "candidate": "EBADC",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "EBADC",
+        "after_length": 27,
+        "gain": 5
+      },
+      "ACEBD": {
+        "move": "LEFT",
+        "candidate": "ACBED",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "ACBED",
+        "after_length": 32,
+        "gain": 6
+      },
+      "ACBED": {
+        "move": "RIGHT",
+        "candidate": "ACEBD",
+        "candidate_length": 38,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ACBED",
+        "after_length": 32,
+        "gain": 0
+      },
+      "BACDE": {
+        "move": "RIGHT",
+        "candidate": "BADCE",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BACDE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "CABDE": {
+        "move": "LEFT",
+        "candidate": "CBADE",
+        "candidate_length": 22,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "CBADE",
+        "after_length": 22,
+        "gain": 5
+      },
+      "CDABE": {
+        "move": "LEFT",
+        "candidate": "CDBAE",
+        "candidate_length": 31,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "CDABE",
+        "after_length": 18,
+        "gain": 0
+      },
+      "CEBAD": {
+        "move": "RIGHT",
+        "candidate": "CEBDA",
+        "candidate_length": 33,
+        "feasible": false,
+        "violated_windows": [
+          "A"
+        ],
+        "accepted": false,
+        "after": "CEBAD",
+        "after_length": 33,
+        "gain": 0
+      },
+      "DACBE": {
+        "move": "LEFT",
+        "candidate": "DABCE",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "DABCE",
+        "after_length": 27,
+        "gain": 5
+      },
+      "DCABE": {
+        "move": "LEFT",
+        "candidate": "DCBAE",
+        "candidate_length": 35,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "DCABE",
+        "after_length": 31,
+        "gain": 0
+      },
+      "ACDBE": {
+        "move": "RIGHT",
+        "candidate": "ACDEB",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ACDBE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "DCBAE": {
+        "move": "LEFT",
+        "candidate": "DCABE",
+        "candidate_length": 31,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "DCABE",
+        "after_length": 31,
+        "gain": 4
+      },
+      "ADCBE": {
+        "move": "RIGHT",
+        "candidate": "ADCEB",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ADCBE",
+        "after_length": 22,
+        "gain": 0
+      },
+      "BCADE": {
+        "move": "RIGHT",
+        "candidate": "BCDAE",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BCADE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "BDACE": {
+        "move": "LEFT",
+        "candidate": "BDCAE",
+        "candidate_length": 41,
+        "feasible": false,
+        "violated_windows": [
+          "A"
+        ],
+        "accepted": false,
+        "after": "BDACE",
+        "after_length": 38,
+        "gain": 0
+      },
+      "BCAED": {
+        "move": "LEFT",
+        "candidate": "BACED",
+        "candidate_length": 42,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BCAED",
+        "after_length": 41,
+        "gain": 0
+      },
+      "ADEBC": {
+        "move": "RIGHT",
+        "candidate": "ADECB",
+        "candidate_length": 31,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ADEBC",
+        "after_length": 18,
+        "gain": 0
+      },
+      "ECBAD": {
+        "move": "RIGHT",
+        "candidate": "ECBDA",
+        "candidate_length": 36,
+        "feasible": false,
+        "violated_windows": [
+          "A"
+        ],
+        "accepted": false,
+        "after": "ECBAD",
+        "after_length": 36,
+        "gain": 0
+      },
+      "EABCD": {
+        "move": "LEFT",
+        "candidate": "EBACD",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "EABCD",
+        "after_length": 27,
+        "gain": 0
+      },
+      "BCDAE": {
+        "move": "LEFT",
+        "candidate": "BCADE",
+        "candidate_length": 27,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "BCDAE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "AEDBC": {
+        "move": "RIGHT",
+        "candidate": "AEDCB",
+        "candidate_length": 35,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "AEDBC",
+        "after_length": 31,
+        "gain": 0
+      },
+      "ABCED": {
+        "move": "LEFT",
+        "candidate": "BACED",
+        "candidate_length": 42,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "ABCED",
+        "after_length": 27,
+        "gain": 0
+      },
+      "DAEBC": {
+        "move": "LEFT",
+        "candidate": "DABEC",
+        "candidate_length": 32,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "DAEBC",
+        "after_length": 32,
+        "gain": 0
+      },
+      "DABCE": {
+        "move": "LEFT",
+        "candidate": "DBACE",
+        "candidate_length": 41,
+        "feasible": false,
+        "violated_windows": [
+          "C"
+        ],
+        "accepted": false,
+        "after": "DABCE",
+        "after_length": 27,
+        "gain": 0
+      },
+      "BACED": {
+        "move": "LEFT",
+        "candidate": "BCAED",
+        "candidate_length": 41,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "BCAED",
+        "after_length": 41,
+        "gain": 1
+      },
+      "CEABD": {
+        "move": "LEFT",
+        "candidate": "CEBAD",
+        "candidate_length": 33,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "CEBAD",
+        "after_length": 33,
+        "gain": 5
+      },
+      "EDABC": {
+        "move": "LEFT",
+        "candidate": "EDBAC",
+        "candidate_length": 36,
+        "feasible": false,
+        "violated_windows": [
+          "C"
+        ],
+        "accepted": false,
+        "after": "EDABC",
+        "after_length": 22,
+        "gain": 0
+      },
+      "BEACD": {
+        "move": "RIGHT",
+        "candidate": "BEADC",
+        "candidate_length": 33,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "BEADC",
+        "after_length": 33,
+        "gain": 5
+      },
+      "AEBCD": {
+        "move": "RIGHT",
+        "candidate": "AECBD",
+        "candidate_length": 41,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": false,
+        "after": "AEBCD",
+        "after_length": 27,
+        "gain": 0
+      },
+      "CBDAE": {
+        "move": "LEFT",
+        "candidate": "CBADE",
+        "candidate_length": 22,
+        "feasible": true,
+        "violated_windows": [],
+        "accepted": true,
+        "after": "CBADE",
+        "after_length": 22,
+        "gain": 10
+      }
+    }
+  },
+  "paired_test": {
+    "additional_gain": 5,
+    "wins": 1,
+    "ties": 29,
+    "losses": 0,
+    "tours_with_changed_moves": [
+      "DACBE",
+      "DAEBC"
+    ]
+  }
+}

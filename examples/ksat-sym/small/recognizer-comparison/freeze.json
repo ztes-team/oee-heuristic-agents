@@ -1,0 +1,22 @@
+{
+  "design": "retrospective four-input comparison, sealed before first target S run",
+  "interpreter": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "sha256": {
+    "FREEZE.json": "678952b8b57e839e85550d597b3e509ae29a6c3dd9adeeb70d035ae7aa7cdb9b",
+    "solver.py": "bd09a8ee85dfe4bb5dd4f301c968cd7e8a9a34d86aeaa708790079a564d6e335",
+    "recognizer.py": "1a23bb77646ce31a1f7614f8017d50ef7e11e461b5f7e916159e7210a0da7cb8",
+    "study.py": "0a892a0465ffa7feebad8a467f2712385d8dd42d5f9bd2cd7ba940fa8a2ae2ba",
+    "checker.py": "0bfb8f732b2e876e1f9f7aec3be2ee4e4e45b41799e077a62ba39edec71645c5",
+    "analyze.py": "aa3efbf81e22dbddea2a449e96a0e579040563c31a1d9f361fb5efd63fd0b290",
+    "recognizer-comparison/PROTOCOL.md": "35cab7604443cd793c7b54d28612c390732b2e41a593716c8bab21a65dbfee7b",
+    "recognizer-comparison/compare.py": "24234cc05056d93fd416a674cafd626eb010c5c7f3b6ab17b804973572b7eb97",
+    "recognizer-comparison/php_schema.py": "78484ea49d8d895037e6bfa261b50412ed706f6fec501e69d93b4110dd8e9338",
+    "recognizer-comparison/verify_results.py": "de143e1d627020da80fd3e4467b4e43c05505ef45078c97f5ad519e8760f8076",
+    "recognizer-comparison/thread_work.py": "320a67b9c4365737cf1e07bc53ef285092c6f5b8172771c680358ecaf3dfe83d",
+    "inputs/p3-h3-s1.json": "ae69725e82e0136d6d2c929efd21a55288f78e45de6c2ab8fe2c724d5796916c",
+    "inputs/p4-h3-s1.json": "c946b684beeb53182fd2fc2fde90eafbfefa8e52b9a58b6025490b8bde86ba9e",
+    "inputs/p4-h3-s2.json": "dc901d8c85537add9aff3206e3f98626908c54016f6a4b419579d650aba05197",
+    "inputs/p5-h4-s1.json": "f1997e86a007e52ddcbeed3bb46eb2b487096e9f052c5c2ad08e04ca62da2f06",
+    "inputs/p5-h4-s2.json": "7976d6b7a72999ab95b0ab9e3254ccee4d26c4145a90a3743c17a3664eb466d6"
+  }
+}

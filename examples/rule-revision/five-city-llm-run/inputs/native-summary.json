@@ -1,0 +1,635 @@
+{
+  "without-hint": {
+    "full_replay_errors": [],
+    "events": 35,
+    "final_event_sha256": "ace1dc14720329edd3e0e2377c948a6053204addb73c9fdc3d6e5461c095bdbd",
+    "proposal": {
+      "body": {
+        "op": "if_gt",
+        "lhs": "incoming",
+        "rhs": "outgoing",
+        "then": "RIGHT",
+        "else": "LEFT"
+      },
+      "total_gain": 36,
+      "candidate_scores": [
+        {
+          "body": {
+            "op": "constant",
+            "move": "LEFT"
+          },
+          "total_gain": 25
+        },
+        {
+          "body": {
+            "op": "constant",
+            "move": "RIGHT"
+          },
+          "total_gain": 11
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "slack",
+            "rhs": "incoming",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 15
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "slack",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 15
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "slack",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 21
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 36
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "outgoing",
+            "rhs": "slack",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 15
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "outgoing",
+            "rhs": "incoming",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 0
+        }
+      ],
+      "cited_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "first_winner_position": 6
+    },
+    "validation": {
+      "parent": 5,
+      "child": 10,
+      "evidence": [
+        "W1",
+        "W2"
+      ]
+    },
+    "repair_ontology_v1": "bb61ff5196c45010e699246612fb8e1dc82210043e457cb9e66cb8ce1a7f532b",
+    "repair_ontology_v2": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20",
+    "unchanged_repair_criterion": "2abf426e6ca5e7477e628080f82f8ef44ef1e29751df763ea52c0fe62a713cbc",
+    "uses": [
+      {
+        "id": "U1",
+        "parent": {
+          "candidate": "EBACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EBCAD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "active": {
+          "candidate": "EBCDA",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBCDA",
+          "after_length": 22,
+          "gain": 10
+        },
+        "move": "RIGHT"
+      },
+      {
+        "id": "U2",
+        "parent": {
+          "candidate": "CABDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "active": {
+          "candidate": "CADEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CADBE",
+          "after_length": 32,
+          "gain": 0
+        },
+        "move": "RIGHT"
+      }
+    ],
+    "execution_coordinates": [
+      {
+        "n": 19,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "b467d77ead7da7bd86b9c9b06951f06b9c5a497e0bb4ba9b43da687514e6608e",
+        "address": "0e4fb0977427886c7de690436a38a768514950f58588e9ace52eb20fb93ae24b"
+      },
+      {
+        "n": 20,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "0e4fb0977427886c7de690436a38a768514950f58588e9ace52eb20fb93ae24b",
+        "address": "0b612883cb167891ca1f043e2a0fe115f5d10e2f057609254f1cab30634803bd"
+      },
+      {
+        "n": 21,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "0b612883cb167891ca1f043e2a0fe115f5d10e2f057609254f1cab30634803bd",
+        "address": "758104d1abec969f3d3f67aa62286eed4eacc43648cab56625c536d715ca951d"
+      },
+      {
+        "n": 22,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "758104d1abec969f3d3f67aa62286eed4eacc43648cab56625c536d715ca951d",
+        "address": "707a5ed9c156abac0b71a7458ff02d6c1f69ee00a4323ca9776410bf9be38e50"
+      },
+      {
+        "n": 23,
+        "kind": "exec",
+        "abstraction": "packet",
+        "ontology": "61a64bd396bbf2eaf8e1b514e3fd6651da6530ef977261cd8dc89e2badf83c2f",
+        "criterion": "fe09b1321cb2e05e7ae8fdc5d6323c2f1ec0401260ccd8bd096eadfe4dd0e9cd",
+        "prev": "707a5ed9c156abac0b71a7458ff02d6c1f69ee00a4323ca9776410bf9be38e50",
+        "address": "7ef7557ec028479d8ac051e7a2a67c75f6ed53b20f4670f45ec0478c7cf7e09b"
+      },
+      {
+        "n": 24,
+        "kind": "exec",
+        "abstraction": "synth",
+        "ontology": "9c6883d0363dabe1c9943aea3fb6ce3be190d5c0d6458aad90988cf590126ded",
+        "criterion": "6d1a602a40d08389d3f6c958e81afa5d17eaef1a54497078f2d3a9ed4ae81fcc",
+        "prev": "7ef7557ec028479d8ac051e7a2a67c75f6ed53b20f4670f45ec0478c7cf7e09b",
+        "address": "bc7a0ffc71c1319b8092cea380c36b35fb7f4f1a6d7e7723813b9a532342f0ca"
+      },
+      {
+        "n": 25,
+        "kind": "exec",
+        "abstraction": "validation",
+        "ontology": "03137b1854744739b240fdf78176a66770dcb2e5ca09427d1360bfcd31e6334d",
+        "criterion": "51b422e65f01fd39b2bd31dbc309cf0bbf53dd1084c4de77585786c306a2a00f",
+        "prev": "bc7a0ffc71c1319b8092cea380c36b35fb7f4f1a6d7e7723813b9a532342f0ca",
+        "address": "7cae5817477680027298d4abbda5bc0478b26344bfbd3d0339814f7c5a023673"
+      },
+      {
+        "n": 26,
+        "kind": "exec",
+        "abstraction": "validation",
+        "ontology": "03137b1854744739b240fdf78176a66770dcb2e5ca09427d1360bfcd31e6334d",
+        "criterion": "51b422e65f01fd39b2bd31dbc309cf0bbf53dd1084c4de77585786c306a2a00f",
+        "prev": "7cae5817477680027298d4abbda5bc0478b26344bfbd3d0339814f7c5a023673",
+        "address": "d5cbfd87a1b8faf40f2fc9029c2f71721b99d97776fdd2fab2e0d715dab1fb77"
+      },
+      {
+        "n": 27,
+        "kind": "exec",
+        "abstraction": "judge",
+        "ontology": "97d8f221db361f7f7f510cfa0e3501c9caea048c7769f9079cd3f469eac00bd6",
+        "criterion": "db2f95b3c7789aa912412f406fb650e73ac154ced8752a328f5125ee68469d09",
+        "prev": "d5cbfd87a1b8faf40f2fc9029c2f71721b99d97776fdd2fab2e0d715dab1fb77",
+        "address": "f056bd1fffe975f9128eea3b10489007453069c42c0f168e7cb1d2b2c056ea60"
+      },
+      {
+        "n": 28,
+        "kind": "exec",
+        "abstraction": "activate",
+        "ontology": "2e6dd73e76f08dab11c170c3351ac1af0024e8bd12f9ca20282eaf7dc269f0c5",
+        "criterion": "bd538bcdda413417ee4032a672438048e79d539000e8722cde39b21cab5c87ea",
+        "carries": {
+          "field": "specs",
+          "specs": [
+            {
+              "abstraction": "repair",
+              "role": "ontology",
+              "version": 2,
+              "addr": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20"
+            }
+          ]
+        },
+        "prev": "f056bd1fffe975f9128eea3b10489007453069c42c0f168e7cb1d2b2c056ea60",
+        "address": "578bb54339ac6fbeb26ed74e1e9392c87bef70763dbffacb46e9b05178186db9"
+      },
+      {
+        "n": 29,
+        "kind": "exec",
+        "abstraction": "state",
+        "ontology": "d788523f1994b65bef031729317536bac86075e4266d0e75e3126a4f2eb9424d",
+        "criterion": "c65baa22ddde429f26558fccb87978a31bbb62dc7f2b1017ea48d02a66adca53",
+        "prev": "578bb54339ac6fbeb26ed74e1e9392c87bef70763dbffacb46e9b05178186db9",
+        "address": "ae42d9248219d4d6c726c94e84ab4d7203893884480c85bd6f7ea76134d29f44"
+      },
+      {
+        "n": 30,
+        "kind": "exec",
+        "abstraction": "repair",
+        "ontology": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20",
+        "criterion": "2abf426e6ca5e7477e628080f82f8ef44ef1e29751df763ea52c0fe62a713cbc",
+        "prev": "ae42d9248219d4d6c726c94e84ab4d7203893884480c85bd6f7ea76134d29f44",
+        "address": "0c4a07964eca571dccf1905b998d0ace543a2941e68e8b2ffc2382da07a786e1"
+      },
+      {
+        "n": 31,
+        "kind": "exec",
+        "abstraction": "outcome",
+        "ontology": "ce08402784eaaf87fcad55e0cf4371f442ebdce57991e709cad1b52c74a9abb5",
+        "criterion": "2edf22a72b9ae1b2ea7cde7ee6316861a5dc30f5275477ad033ead679c28d7b5",
+        "prev": "0c4a07964eca571dccf1905b998d0ace543a2941e68e8b2ffc2382da07a786e1",
+        "address": "72de283e6bd59b66d034902b85473f97324196dcdca5705bbf92faf8ccc9a218"
+      },
+      {
+        "n": 32,
+        "kind": "exec",
+        "abstraction": "state",
+        "ontology": "d788523f1994b65bef031729317536bac86075e4266d0e75e3126a4f2eb9424d",
+        "criterion": "c65baa22ddde429f26558fccb87978a31bbb62dc7f2b1017ea48d02a66adca53",
+        "prev": "72de283e6bd59b66d034902b85473f97324196dcdca5705bbf92faf8ccc9a218",
+        "address": "8f60aa5bbd4c6f03d55d1b74ebed0fd8a65363c022270b25df020713b38b6c94"
+      },
+      {
+        "n": 33,
+        "kind": "exec",
+        "abstraction": "repair",
+        "ontology": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20",
+        "criterion": "2abf426e6ca5e7477e628080f82f8ef44ef1e29751df763ea52c0fe62a713cbc",
+        "prev": "8f60aa5bbd4c6f03d55d1b74ebed0fd8a65363c022270b25df020713b38b6c94",
+        "address": "167326dab9cde8a5b7b3ca41d081b5833f18360d85f61d223df775120d25382b"
+      },
+      {
+        "n": 34,
+        "kind": "exec",
+        "abstraction": "outcome",
+        "ontology": "ce08402784eaaf87fcad55e0cf4371f442ebdce57991e709cad1b52c74a9abb5",
+        "criterion": "2edf22a72b9ae1b2ea7cde7ee6316861a5dc30f5275477ad033ead679c28d7b5",
+        "prev": "167326dab9cde8a5b7b3ca41d081b5833f18360d85f61d223df775120d25382b",
+        "address": "ace1dc14720329edd3e0e2377c948a6053204addb73c9fdc3d6e5461c095bdbd"
+      }
+    ]
+  },
+  "with-hint": {
+    "full_replay_errors": [],
+    "events": 35,
+    "final_event_sha256": "901251814131c67867a907e64b858e8fa8f59ed03ead07683050692feb1f1908",
+    "proposal": {
+      "body": {
+        "op": "if_gt",
+        "lhs": "incoming",
+        "rhs": "outgoing",
+        "then": "RIGHT",
+        "else": "LEFT"
+      },
+      "total_gain": 36,
+      "candidate_scores": [
+        {
+          "body": {
+            "op": "constant",
+            "move": "LEFT"
+          },
+          "total_gain": 25
+        },
+        {
+          "body": {
+            "op": "constant",
+            "move": "RIGHT"
+          },
+          "total_gain": 11
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 36
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "outgoing",
+            "rhs": "incoming",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 0
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "slack",
+            "rhs": "incoming",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 15
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "slack",
+            "rhs": "outgoing",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 15
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "incoming",
+            "rhs": "slack",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 21
+        },
+        {
+          "body": {
+            "op": "if_gt",
+            "lhs": "outgoing",
+            "rhs": "slack",
+            "then": "RIGHT",
+            "else": "LEFT"
+          },
+          "total_gain": 15
+        }
+      ],
+      "cited_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4"
+      ],
+      "first_winner_position": 3
+    },
+    "validation": {
+      "parent": 5,
+      "child": 10,
+      "evidence": [
+        "W1",
+        "W2"
+      ]
+    },
+    "repair_ontology_v1": "bb61ff5196c45010e699246612fb8e1dc82210043e457cb9e66cb8ce1a7f532b",
+    "repair_ontology_v2": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20",
+    "unchanged_repair_criterion": "2abf426e6ca5e7477e628080f82f8ef44ef1e29751df763ea52c0fe62a713cbc",
+    "uses": [
+      {
+        "id": "U1",
+        "parent": {
+          "candidate": "EBACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EBCAD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "active": {
+          "candidate": "EBCDA",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBCDA",
+          "after_length": 22,
+          "gain": 10
+        },
+        "move": "RIGHT"
+      },
+      {
+        "id": "U2",
+        "parent": {
+          "candidate": "CABDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "active": {
+          "candidate": "CADEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CADBE",
+          "after_length": 32,
+          "gain": 0
+        },
+        "move": "RIGHT"
+      }
+    ],
+    "execution_coordinates": [
+      {
+        "n": 19,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "b2ba9a5227c06c9bdc8f59e373ab36de591dd47cf54f08030868f5efcd4bb0f3",
+        "address": "ab2ed304a26ab75480ecfc2eff16a62b4ea9358d00493eaee7b9bf6dfbd0a955"
+      },
+      {
+        "n": 20,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "ab2ed304a26ab75480ecfc2eff16a62b4ea9358d00493eaee7b9bf6dfbd0a955",
+        "address": "1ba76f5631aada76c4b818059f6dbffcac8e6d107aa3b7315b628e4ad53aee20"
+      },
+      {
+        "n": 21,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "1ba76f5631aada76c4b818059f6dbffcac8e6d107aa3b7315b628e4ad53aee20",
+        "address": "3d3d86b6ff50e356449268c1d7724032b33f6b23728288e5b63ae9b294c36c7e"
+      },
+      {
+        "n": 22,
+        "kind": "exec",
+        "abstraction": "development",
+        "ontology": "cf249b9cbf7610d6b9d78e0578a0d96dc50168a2cfda18dae3d6475e44077839",
+        "criterion": "1b333473553a2de61a55297ba752412398e5342642c23e29e78508977b518e47",
+        "prev": "3d3d86b6ff50e356449268c1d7724032b33f6b23728288e5b63ae9b294c36c7e",
+        "address": "10ffe1b31ab0aa2d7ff4eda59e63ff99e64e5c0be0b66cf2af964a1de8a29583"
+      },
+      {
+        "n": 23,
+        "kind": "exec",
+        "abstraction": "packet",
+        "ontology": "761702142e127f3fe63b5b53886109dc5d7dd132f0d0b937dd04f8a808ff8eef",
+        "criterion": "563d0fd58423602db4afaa6c859bae484524b08697b710d6604bedfccfdbd5df",
+        "prev": "10ffe1b31ab0aa2d7ff4eda59e63ff99e64e5c0be0b66cf2af964a1de8a29583",
+        "address": "054a7eabee8888ca15e4ebf235be9e48f26c0ea7c703d805b785582fced1f818"
+      },
+      {
+        "n": 24,
+        "kind": "exec",
+        "abstraction": "synth",
+        "ontology": "9c6883d0363dabe1c9943aea3fb6ce3be190d5c0d6458aad90988cf590126ded",
+        "criterion": "6d1a602a40d08389d3f6c958e81afa5d17eaef1a54497078f2d3a9ed4ae81fcc",
+        "prev": "054a7eabee8888ca15e4ebf235be9e48f26c0ea7c703d805b785582fced1f818",
+        "address": "f35bd5b6d16e034df8e07ca59b837531026db91938d8fdd4eb2e45f763b43224"
+      },
+      {
+        "n": 25,
+        "kind": "exec",
+        "abstraction": "validation",
+        "ontology": "03137b1854744739b240fdf78176a66770dcb2e5ca09427d1360bfcd31e6334d",
+        "criterion": "51b422e65f01fd39b2bd31dbc309cf0bbf53dd1084c4de77585786c306a2a00f",
+        "prev": "f35bd5b6d16e034df8e07ca59b837531026db91938d8fdd4eb2e45f763b43224",
+        "address": "e35ce2889629337a7ace053396e6f6f7e98c75815029bbb6461ab859127538c5"
+      },
+      {
+        "n": 26,
+        "kind": "exec",
+        "abstraction": "validation",
+        "ontology": "03137b1854744739b240fdf78176a66770dcb2e5ca09427d1360bfcd31e6334d",
+        "criterion": "51b422e65f01fd39b2bd31dbc309cf0bbf53dd1084c4de77585786c306a2a00f",
+        "prev": "e35ce2889629337a7ace053396e6f6f7e98c75815029bbb6461ab859127538c5",
+        "address": "18d83be12004db837d44e55fa302678ad7ca8f7397657b3359f39df50e218c37"
+      },
+      {
+        "n": 27,
+        "kind": "exec",
+        "abstraction": "judge",
+        "ontology": "97d8f221db361f7f7f510cfa0e3501c9caea048c7769f9079cd3f469eac00bd6",
+        "criterion": "db2f95b3c7789aa912412f406fb650e73ac154ced8752a328f5125ee68469d09",
+        "prev": "18d83be12004db837d44e55fa302678ad7ca8f7397657b3359f39df50e218c37",
+        "address": "90d0ef65c1f362a916323337421745ec2058f6cf35602aa1e24df234ca0942bb"
+      },
+      {
+        "n": 28,
+        "kind": "exec",
+        "abstraction": "activate",
+        "ontology": "2e6dd73e76f08dab11c170c3351ac1af0024e8bd12f9ca20282eaf7dc269f0c5",
+        "criterion": "bd538bcdda413417ee4032a672438048e79d539000e8722cde39b21cab5c87ea",
+        "carries": {
+          "field": "specs",
+          "specs": [
+            {
+              "abstraction": "repair",
+              "role": "ontology",
+              "version": 2,
+              "addr": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20"
+            }
+          ]
+        },
+        "prev": "90d0ef65c1f362a916323337421745ec2058f6cf35602aa1e24df234ca0942bb",
+        "address": "0ab2e6e685f52ccc9a7045142f11cfd00d9a6e05fdd254426fffc19d0671276c"
+      },
+      {
+        "n": 29,
+        "kind": "exec",
+        "abstraction": "state",
+        "ontology": "d788523f1994b65bef031729317536bac86075e4266d0e75e3126a4f2eb9424d",
+        "criterion": "c65baa22ddde429f26558fccb87978a31bbb62dc7f2b1017ea48d02a66adca53",
+        "prev": "0ab2e6e685f52ccc9a7045142f11cfd00d9a6e05fdd254426fffc19d0671276c",
+        "address": "86a1001daaedbd29b5911eda0a67c3b58c7f489192840f1b88a5526e7b6f4bf9"
+      },
+      {
+        "n": 30,
+        "kind": "exec",
+        "abstraction": "repair",
+        "ontology": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20",
+        "criterion": "2abf426e6ca5e7477e628080f82f8ef44ef1e29751df763ea52c0fe62a713cbc",
+        "prev": "86a1001daaedbd29b5911eda0a67c3b58c7f489192840f1b88a5526e7b6f4bf9",
+        "address": "86b97809a80a1b5b3639d32cc7db7758989cd53f886893622e40855579a7b3b7"
+      },
+      {
+        "n": 31,
+        "kind": "exec",
+        "abstraction": "outcome",
+        "ontology": "ce08402784eaaf87fcad55e0cf4371f442ebdce57991e709cad1b52c74a9abb5",
+        "criterion": "2edf22a72b9ae1b2ea7cde7ee6316861a5dc30f5275477ad033ead679c28d7b5",
+        "prev": "86b97809a80a1b5b3639d32cc7db7758989cd53f886893622e40855579a7b3b7",
+        "address": "716cd5c299274dcc485da24395d24e11a882d54a172477f16aabf9ddde9c286c"
+      },
+      {
+        "n": 32,
+        "kind": "exec",
+        "abstraction": "state",
+        "ontology": "d788523f1994b65bef031729317536bac86075e4266d0e75e3126a4f2eb9424d",
+        "criterion": "c65baa22ddde429f26558fccb87978a31bbb62dc7f2b1017ea48d02a66adca53",
+        "prev": "716cd5c299274dcc485da24395d24e11a882d54a172477f16aabf9ddde9c286c",
+        "address": "76bd9eb597dcca70d598665a20d1b6c7a7c0bb5fea24abcbc948c0a079b3a62a"
+      },
+      {
+        "n": 33,
+        "kind": "exec",
+        "abstraction": "repair",
+        "ontology": "7e260830b00bef97ba1b1deb4cc89c40c6816bcf379c85234c23e02320521c20",
+        "criterion": "2abf426e6ca5e7477e628080f82f8ef44ef1e29751df763ea52c0fe62a713cbc",
+        "prev": "76bd9eb597dcca70d598665a20d1b6c7a7c0bb5fea24abcbc948c0a079b3a62a",
+        "address": "72495877d949f6f8a75ffa146640f1207da1bb9ded1dd513e4320d3fa4626d0f"
+      },
+      {
+        "n": 34,
+        "kind": "exec",
+        "abstraction": "outcome",
+        "ontology": "ce08402784eaaf87fcad55e0cf4371f442ebdce57991e709cad1b52c74a9abb5",
+        "criterion": "2edf22a72b9ae1b2ea7cde7ee6316861a5dc30f5275477ad033ead679c28d7b5",
+        "prev": "72495877d949f6f8a75ffa146640f1207da1bb9ded1dd513e4320d3fa4626d0f",
+        "address": "901251814131c67867a907e64b858e8fa8f59ed03ead07683050692feb1f1908"
+      }
+    ]
+  },
+  "kernel_python_sources_sha256": "a901b7a204eeef2be28e2202705d57b407b6e86572a775e2522837307ff34204"
+}

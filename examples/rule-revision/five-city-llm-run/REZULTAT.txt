@@ -1,0 +1,27 @@
+Ko je izgradio isti patern na primeru sa pet gradova?
+Ogled od 8. decembra 2026. — rezultati uz Dodatak C, rukopis v10.39
+
+Deset zasebnih odgovora modela GPT-6.2-sol, po pet za svaki uslov, dalo je isto izvršivo pravilo kao ZTES. Ako je cena grane koja ulazi u grad sa najmanjom vremenskom rezervom veća od cene grane koja iz njega izlazi, pravilo zamenjuje taj grad sa sledbenikom. Inače ga zamenjuje sa prethodnikom. U svih deset odgovora model je naveo T1–T4. Navođenje događaja predstavlja prijavljeno poreklo. Zapis ne otkriva unutrašnji postupak kojim je model došao do pravila.
+
+                         Isto telo kao ZTES    Aktivirano    Razvoj    Validacija    U1 / U2 prema roditelju
+Roditelj (uvek ulevo)          —                    —           25           5                0 / 0
+ZTES, oba uslova            isto u oba          u oba           36          10              +10 / −5
+LLM bez sugestije             5/5                  5/5          36          10              +10 / −5
+LLM sa sugestijom             5/5                  5/5          36          10              +10 / −5
+
+Razvoj i validacija su zbirovi skraćenja od polaznih tura za jedan predlog. U1 i U2 prikazuju razliku u konačnoj dužini u odnosu na roditelja. Dobitak je pozitivan kada aktivirano pravilo ostavi kraću turu. Obe grane LLM-a poklopile su se sa ZTES-om u svih osam odluka svakog poziva. U zamrznutoj gramatici postoji osam tela, od kojih samo jedno nadmašuje roditeljski razvojni zbir 25. Izbor istog tela bez sugestije pokazuje da je ova projekcija sa četiri razvojna događaja već bila dovoljna u svih pet poziva na ovom primeru.
+
+Razvoj i validacija. Predlozi iz oba izvora u oba uslova daju skraćenja 5, 6, 15 i 10 na razvojnim turama. Svih deset predloga prošlo je nezavisnu proveru na ADBCE i BADCE, sa zbirnim skraćenjem 10 prema roditeljskih 5.
+
+Upotreba. Na EBCAD dužine 32 roditelj zadržava EBCAD, a novo pravilo daje EBCDA dužine 22. Na CADBE dužine 32 roditelj daje CABDE dužine 27, a novo pravilo zadržava CADBE. Zbir krajnjih dužina iznosi 59 za roditelja i 54 za svako aktivirano pravilo. Na oba stanja cena ulazne grane je 9, a izlazne 4. Pravilo koje odlučuje isključivo prema tom paru u oba stanja mora izabrati isti potez. Vremenska rezerva, dostupna pre odluke, iznosi 5 na prvom i 0 na drugom stanju. Njena uloga u dodatnom uslovu za sada je hipoteza.
+
+Uslovi i budžet. U svakom od pet blokova pokrenuta je po jedna nova prolazna sesija za svaki uslov preko postojeće ChatGPT prijave. Model gpt-6.2-sol, nivo rezonovanja low, isti klijent kao u četvorogradskom ogledu. Svaki uslov dobio je prethodno zamrznuti paket, istu kratku instrukciju i jedan izlaz za predlog. Razlika domena je samo u polju hint (prazno ili neuređeni par incoming i outgoing). Pozivi su bili bez istorije razgovora, pristupa alatima, validacionih i demonstracionih tura ili rezultata ZTES-a. Sačuvan je prvi i jedini odgovor svakog poziva. Po jednom stanju svaki predlog dopušta jedan pokušaj susedne zamene. Neuspešan potez zadržava početnu turu.
+
+Trošak sinteze. ZTES je ocenio svih osam tela po uslovu. Uslov pobednika pojavio se kao šesti bez sugestije i treći sa njom. LLM bez sugestije utrošio je ukupno 37 685 ulaznih i 370 izlaznih tokena za pet poziva, sa medijanom proteklog vremena po procesu od 5,734 s. Sa sugestijom utrošio je 37 830 ulaznih i 335 izlaznih tokena, sa medijanom 5,875 s. To su klijentska vremena sa mrežnim i procesnim troškom i brojači celog poziva. Od ukupno 75 515 ulaznih tokena, servis je 33 408 prijavio kao keširane. Izjednačen je broj predloga, provera i pokušaja poteza. Računska cena unutrašnje sinteze i broj operacija modela nisu izjednačeni.
+
+Tumačenje. Na ovoj unapred pripremljenoj instanci izostavljanje sugestije nije promenilo nijedan od pet odgovora na nivou izvršivog pravila. Deset poziva meri ponovljivost predloga za jedno iskustvo. Dve demonstracione ture su namenski odabrane da pokažu dobitak i propuštenu popravku. Ovaj ogled samostalno ne procenjuje uspešnost na novim instancama ili relativnu efikasnost obučenog ZTES-a i LLM-a.
+
+Provera bez poziva modelu. U raspakovanom direktorijumu pokrenuti:
+  python verify_calls.py
+  python score_runs.py --output scores-recomputed.json
+Prva komanda proverava deset različitih identiteta sesija, po jedan završen odgovor bez alata, tačan sadržaj poslatih podataka i sačuvanih odgovora. Druga iznova rekonstruiše osam stanja, proverava poteze i prihvatanje svih deset kandidata i poredi ih sa zabeleženim ZTES rezultatom. scores.json sadrži pojedinačne odluke na svih osam tura po pozivu. runs/ sadrži izvornu poruku, odgovor, tok događaja i vreme za svaki poziv. inputs/ sadrži fiksni ocenjivač i oba paketa za predlagača. Njegov fajl evaluator-only.json bio je dostupan samo pri ocenjivanju. Nativni tragovi u ztes-traces/ potiču iz prethodnog petogradskog ogleda.

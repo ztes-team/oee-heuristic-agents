@@ -1,0 +1,13 @@
+{
+  "utc": "2026-12-08T15:52:57.447747+00:00",
+  "sha256": {
+    "design.json": "025e4974f9a555fe015b69d465b4ea742f693e746f1c4fdbdc4e277fd7d7150b",
+    "prompts/no_feedback.txt": "81690e5589e987cf4d98fcf39bf950bef4958f759f64146d1fa94098220253ed",
+    "score.py": "af9345a044ac5573c81a7296f746ead0e67742d22cca4cdce236745eb800e13c",
+    "runner.py": "5fb94c26d85692ab5463adac9a56217cb14abf136a3ba8bec69346d1da76749c",
+    "run_extension.py": "fc2aa9a80409bed3d0be7a303942046d3d6a8ce539115b4234fd980586a4b67c",
+    "build_design.py": "ef99ac32a18d89474630408c0da7c564dae8a2bd870a217ab877bd06c35c27c3"
+  },
+  "source_design_sha256": "a30445ec242d0c8d4a5624f8bd42e544a0c0b4c8311581a024cbe2d3cccd4cab",
+  "source_freeze_sha256": "ee2db7f4618386e827d930e93d6698bf34fc72977dcbd2c54ad4d09383a82656"
+}

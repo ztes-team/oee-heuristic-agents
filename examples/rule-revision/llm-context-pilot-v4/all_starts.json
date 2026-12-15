@@ -1,0 +1,6415 @@
+{
+  "rules": {
+    "narrow": {
+      "bind": [
+        "u",
+        "argmin",
+        "eligible",
+        "slack",
+        "id"
+      ],
+      "emit": [
+        "eligible-set",
+        "u",
+        "pred(u)"
+      ]
+    },
+    "wide": {
+      "bind": [
+        "u",
+        "argmin",
+        "eligible",
+        "slack",
+        "id"
+      ],
+      "emit": [
+        "eligible-set",
+        "u",
+        "pred(u)",
+        "succ(u)"
+      ]
+    }
+  },
+  "budget_per_rule_and_start": 12,
+  "matrices": {
+    "base": {
+      "total_permutations": 24,
+      "feasible_starts": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "infeasible_starts": [
+        "ABCD",
+        "ABDC",
+        "ACBD",
+        "ACDB",
+        "ADBC",
+        "ADCB",
+        "BDCA",
+        "CABD",
+        "CADB",
+        "CDAB",
+        "DABC",
+        "DACB",
+        "DBCA",
+        "DCAB"
+      ],
+      "optimum": 7,
+      "optimal_tours": [
+        "CBAD"
+      ],
+      "wins": {
+        "narrow": 3,
+        "wide": 2,
+        "tie": 5
+      },
+      "lock_counts": {
+        "both_retain_optimum": 5,
+        "wide_rescues": 3,
+        "both_locked": 2
+      },
+      "equal_sets": 4,
+      "mean_length": {
+        "narrow": "62/5",
+        "wide": "29041/2660"
+      }
+    },
+    "db8": {
+      "total_permutations": 24,
+      "feasible_starts": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "infeasible_starts": [
+        "ABCD",
+        "ABDC",
+        "ACBD",
+        "ACDB",
+        "ADBC",
+        "ADCB",
+        "BDCA",
+        "CABD",
+        "CADB",
+        "CDAB",
+        "DABC",
+        "DACB",
+        "DBCA",
+        "DCAB"
+      ],
+      "optimum": 7,
+      "optimal_tours": [
+        "CBAD"
+      ],
+      "wins": {
+        "narrow": 3,
+        "wide": 2,
+        "tie": 5
+      },
+      "lock_counts": {
+        "both_retain_optimum": 5,
+        "wide_rescues": 3,
+        "both_locked": 2
+      },
+      "equal_sets": 4,
+      "mean_length": {
+        "narrow": "62/5",
+        "wide": "11300361/1040060"
+      }
+    }
+  },
+  "starts": [
+    {
+      "matrix": "base",
+      "start": "BACD",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "A",
+          "C",
+          "D",
+          "0"
+        ],
+        "length": 10,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "A",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "C",
+            "arrival": 4,
+            "deadline": 25,
+            "slack": 21
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "A",
+            "succ": "D",
+            "arrival": 6,
+            "deadline": 100,
+            "slack": 94
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "C",
+            "succ": "0",
+            "arrival": 8,
+            "deadline": 100,
+            "slack": 92
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "cost": 2
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "cost": 2
+        },
+        {
+          "from": "D",
+          "to": "0",
+          "cost": 2
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "retained": "D",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "17/2",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 1352078
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "3/2",
+      "winner": "narrow",
+      "equal_sets": false,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "base",
+      "start": "BADC",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "A",
+          "D",
+          "C",
+          "0"
+        ],
+        "length": 23,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "A",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "D",
+            "arrival": 4,
+            "deadline": 25,
+            "slack": 21
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "A",
+            "succ": "C",
+            "arrival": 5,
+            "deadline": 100,
+            "slack": 95
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "D",
+            "succ": "0",
+            "arrival": 14,
+            "deadline": 100,
+            "slack": 86
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "cost": 1
+        },
+        {
+          "from": "D",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "D"
+        ],
+        "retained": "C",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "267/23",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "23": 646646
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "-262/23",
+      "winner": "wide",
+      "equal_sets": false,
+      "lock": "wide_rescues"
+    },
+    {
+      "matrix": "base",
+      "start": "BCAD",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "C",
+          "A",
+          "D",
+          "0"
+        ],
+        "length": 23,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "C",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "C",
+            "succ": "D",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 21,
+            "deadline": 100,
+            "slack": 79
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "cost": 1
+        },
+        {
+          "from": "D",
+          "to": "0",
+          "cost": 2
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "C"
+        ],
+        "retained": "BD",
+        "pool_size": 12,
+        "feasible_candidates": 7,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "C",
+          "D"
+        ],
+        "retained": "B",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "267/23",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "23": 646646
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "106/23",
+      "winner": "narrow",
+      "equal_sets": false,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "base",
+      "start": "BCDA",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "C",
+          "D",
+          "A",
+          "0"
+        ],
+        "length": 31,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "C",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "B",
+            "succ": "D",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "C",
+            "succ": "A",
+            "arrival": 13,
+            "deadline": 100,
+            "slack": 87
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "D",
+            "succ": "0",
+            "arrival": 22,
+            "deadline": 25,
+            "slack": 3
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "cost": 2
+        },
+        {
+          "from": "D",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "BC",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "BACD",
+        "complete_length": 10,
+        "compatible_optima": [],
+        "expected_length": "10",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "10": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "BC",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "BACD",
+        "complete_length": 10,
+        "compatible_optima": [],
+        "expected_length": "10",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "10": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_locked"
+    },
+    {
+      "matrix": "base",
+      "start": "BDAC",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "D",
+          "A",
+          "C",
+          "0"
+        ],
+        "length": 31,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "D",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "D",
+            "succ": "C",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 22,
+            "deadline": 100,
+            "slack": 78
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "cost": 2
+        },
+        {
+          "from": "C",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "BC",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "BACD",
+        "complete_length": 10,
+        "compatible_optima": [],
+        "expected_length": "10",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "10": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BDAC",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "C",
+          "D"
+        ],
+        "retained": "B",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "35881/3059",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "23": 596258,
+          "29": 31824,
+          "30": 12376,
+          "31": 6188
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BDAC",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "5291/3059",
+      "winner": "narrow",
+      "equal_sets": false,
+      "lock": "wide_rescues"
+    },
+    {
+      "matrix": "base",
+      "start": "CBAD",
+      "packet": {
+        "tour": [
+          "0",
+          "C",
+          "B",
+          "A",
+          "D",
+          "0"
+        ],
+        "length": 7,
+        "city_rows": [
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "0",
+            "succ": "B",
+            "arrival": 1,
+            "deadline": 100,
+            "slack": 99
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "C",
+            "succ": "A",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "D",
+            "arrival": 4,
+            "deadline": 25,
+            "slack": 21
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 5,
+            "deadline": 100,
+            "slack": 95
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "C",
+          "cost": 1
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "cost": 1
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "cost": 1
+        },
+        {
+          "from": "D",
+          "to": "0",
+          "cost": 2
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "D"
+        ],
+        "retained": "C",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 2704156
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": false,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "base",
+      "start": "CBDA",
+      "packet": {
+        "tour": [
+          "0",
+          "C",
+          "B",
+          "D",
+          "A",
+          "0"
+        ],
+        "length": 29,
+        "city_rows": [
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "0",
+            "succ": "B",
+            "arrival": 1,
+            "deadline": 100,
+            "slack": 99
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "C",
+            "succ": "D",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "D",
+            "succ": "0",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "C",
+          "cost": 1
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "cost": 1
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "CB",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "CB",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "base",
+      "start": "CDBA",
+      "packet": {
+        "tour": [
+          "0",
+          "C",
+          "D",
+          "B",
+          "A",
+          "0"
+        ],
+        "length": 23,
+        "city_rows": [
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "0",
+            "succ": "D",
+            "arrival": 1,
+            "deadline": 100,
+            "slack": 99
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "C",
+            "succ": "B",
+            "arrival": 3,
+            "deadline": 100,
+            "slack": 97
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "D",
+            "succ": "A",
+            "arrival": 12,
+            "deadline": 100,
+            "slack": 88
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "0",
+            "arrival": 14,
+            "deadline": 25,
+            "slack": 11
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "C",
+          "cost": 1
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "cost": 2
+        },
+        {
+          "from": "D",
+          "to": "B",
+          "cost": 9
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "base",
+      "start": "DBAC",
+      "packet": {
+        "tour": [
+          "0",
+          "D",
+          "B",
+          "A",
+          "C",
+          "0"
+        ],
+        "length": 31,
+        "city_rows": [
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "0",
+            "succ": "B",
+            "arrival": 9,
+            "deadline": 100,
+            "slack": 91
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "D",
+            "succ": "A",
+            "arrival": 18,
+            "deadline": 100,
+            "slack": 82
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "C",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 22,
+            "deadline": 100,
+            "slack": 78
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "B",
+          "cost": 9
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "cost": 2
+        },
+        {
+          "from": "C",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "DBAC",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "DBAC",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "retained": "D",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "35881/3059",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "23": 596258,
+          "29": 31824,
+          "30": 12376,
+          "31": 6188
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "-34476/3059",
+      "winner": "wide",
+      "equal_sets": false,
+      "lock": "wide_rescues"
+    },
+    {
+      "matrix": "base",
+      "start": "DCBA",
+      "packet": {
+        "tour": [
+          "0",
+          "D",
+          "C",
+          "B",
+          "A",
+          "0"
+        ],
+        "length": 30,
+        "city_rows": [
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "0",
+            "succ": "C",
+            "arrival": 9,
+            "deadline": 100,
+            "slack": 91
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "D",
+            "succ": "B",
+            "arrival": 18,
+            "deadline": 100,
+            "slack": 82
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "C",
+            "succ": "A",
+            "arrival": 19,
+            "deadline": 100,
+            "slack": 81
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "0",
+            "arrival": 21,
+            "deadline": 25,
+            "slack": 4
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "cost": 1
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 37,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_locked"
+    },
+    {
+      "matrix": "db8",
+      "start": "BACD",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "A",
+          "C",
+          "D",
+          "0"
+        ],
+        "length": 10,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "A",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "C",
+            "arrival": 4,
+            "deadline": 25,
+            "slack": 21
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "A",
+            "succ": "D",
+            "arrival": 6,
+            "deadline": 100,
+            "slack": 94
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "C",
+            "succ": "0",
+            "arrival": 8,
+            "deadline": 100,
+            "slack": 92
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "cost": 2
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "cost": 2
+        },
+        {
+          "from": "D",
+          "to": "0",
+          "cost": 2
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "retained": "D",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "17/2",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 1352078
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "3/2",
+      "winner": "narrow",
+      "equal_sets": false,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "db8",
+      "start": "BADC",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "A",
+          "D",
+          "C",
+          "0"
+        ],
+        "length": 23,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "A",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "D",
+            "arrival": 4,
+            "deadline": 25,
+            "slack": 21
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "A",
+            "succ": "C",
+            "arrival": 5,
+            "deadline": 100,
+            "slack": 95
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "D",
+            "succ": "0",
+            "arrival": 14,
+            "deadline": 100,
+            "slack": 86
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "cost": 1
+        },
+        {
+          "from": "D",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "D"
+        ],
+        "retained": "C",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "264/23",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "22": 352716,
+          "23": 293930
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "-265/23",
+      "winner": "wide",
+      "equal_sets": false,
+      "lock": "wide_rescues"
+    },
+    {
+      "matrix": "db8",
+      "start": "BCAD",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "C",
+          "A",
+          "D",
+          "0"
+        ],
+        "length": 23,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "C",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "C",
+            "succ": "D",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 21,
+            "deadline": 100,
+            "slack": 79
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "cost": 1
+        },
+        {
+          "from": "D",
+          "to": "0",
+          "cost": 2
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "C"
+        ],
+        "retained": "BD",
+        "pool_size": 12,
+        "feasible_candidates": 7,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "C",
+          "D"
+        ],
+        "retained": "B",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "264/23",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "22": 352716,
+          "23": 293930
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "103/23",
+      "winner": "narrow",
+      "equal_sets": false,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "db8",
+      "start": "BCDA",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "C",
+          "D",
+          "A",
+          "0"
+        ],
+        "length": 31,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "C",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "B",
+            "succ": "D",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "C",
+            "succ": "A",
+            "arrival": 13,
+            "deadline": 100,
+            "slack": 87
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "D",
+            "succ": "0",
+            "arrival": 22,
+            "deadline": 25,
+            "slack": 3
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "cost": 2
+        },
+        {
+          "from": "D",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "BC",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "BACD",
+        "complete_length": 10,
+        "compatible_optima": [],
+        "expected_length": "10",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "10": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "BC",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "BACD",
+        "complete_length": 10,
+        "compatible_optima": [],
+        "expected_length": "10",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "10": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BCDA",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BCAD",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_locked"
+    },
+    {
+      "matrix": "db8",
+      "start": "BDAC",
+      "packet": {
+        "tour": [
+          "0",
+          "B",
+          "D",
+          "A",
+          "C",
+          "0"
+        ],
+        "length": 31,
+        "city_rows": [
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "0",
+            "succ": "D",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "D",
+            "succ": "C",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 22,
+            "deadline": 100,
+            "slack": 78
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "B",
+          "cost": 2
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "cost": 2
+        },
+        {
+          "from": "C",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "BC",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "BACD",
+        "complete_length": 10,
+        "compatible_optima": [],
+        "expected_length": "10",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "10": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BACD",
+          "length": 10,
+          "trace": [
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BDAC",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "C",
+          "D"
+        ],
+        "retained": "B",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "603110/52003",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "22": 352716,
+          "23": 243542,
+          "29": 31824,
+          "30": 16744,
+          "31": 1820
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BDAC",
+              "incumbent_length": 31
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "BACD",
+              "incumbent_length": 10
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "83080/52003",
+      "winner": "narrow",
+      "equal_sets": false,
+      "lock": "wide_rescues"
+    },
+    {
+      "matrix": "db8",
+      "start": "CBAD",
+      "packet": {
+        "tour": [
+          "0",
+          "C",
+          "B",
+          "A",
+          "D",
+          "0"
+        ],
+        "length": 7,
+        "city_rows": [
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "0",
+            "succ": "B",
+            "arrival": 1,
+            "deadline": 100,
+            "slack": 99
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "C",
+            "succ": "A",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "D",
+            "arrival": 4,
+            "deadline": 25,
+            "slack": 21
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 5,
+            "deadline": 100,
+            "slack": 95
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "C",
+          "cost": 1
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "cost": 1
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "D",
+          "cost": 1
+        },
+        {
+          "from": "D",
+          "to": "0",
+          "cost": 2
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "D"
+        ],
+        "retained": "C",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 2704156
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": false,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "db8",
+      "start": "CBDA",
+      "packet": {
+        "tour": [
+          "0",
+          "C",
+          "B",
+          "D",
+          "A",
+          "0"
+        ],
+        "length": 29,
+        "city_rows": [
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "0",
+            "succ": "B",
+            "arrival": 1,
+            "deadline": 100,
+            "slack": 99
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "C",
+            "succ": "D",
+            "arrival": 2,
+            "deadline": 100,
+            "slack": 98
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "B",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "D",
+            "succ": "0",
+            "arrival": 20,
+            "deadline": 25,
+            "slack": 5
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "C",
+          "cost": 1
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "cost": 1
+        },
+        {
+          "from": "B",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "A",
+          "cost": 9
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "CB",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "D"
+        ],
+        "retained": "CB",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBDA",
+              "incumbent_length": 29
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "db8",
+      "start": "CDBA",
+      "packet": {
+        "tour": [
+          "0",
+          "C",
+          "D",
+          "B",
+          "A",
+          "0"
+        ],
+        "length": 22,
+        "city_rows": [
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "0",
+            "succ": "D",
+            "arrival": 1,
+            "deadline": 100,
+            "slack": 99
+          },
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "C",
+            "succ": "B",
+            "arrival": 3,
+            "deadline": 100,
+            "slack": 97
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "D",
+            "succ": "A",
+            "arrival": 11,
+            "deadline": 100,
+            "slack": 89
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "0",
+            "arrival": 13,
+            "deadline": 25,
+            "slack": 12
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "C",
+          "cost": 1
+        },
+        {
+          "from": "C",
+          "to": "D",
+          "cost": 2
+        },
+        {
+          "from": "D",
+          "to": "B",
+          "cost": 8
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "CD",
+        "pool_size": 12,
+        "feasible_candidates": 6,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "7",
+        "probability_optimal": "1",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "7": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CDBA",
+              "incumbent_length": 22
+            },
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCAD",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACDB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ABCD",
+              "travel_length": 31,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BACD",
+              "travel_length": 10,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CADB",
+              "travel_length": 28,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_retain_optimum"
+    },
+    {
+      "matrix": "db8",
+      "start": "DBAC",
+      "packet": {
+        "tour": [
+          "0",
+          "D",
+          "B",
+          "A",
+          "C",
+          "0"
+        ],
+        "length": 30,
+        "city_rows": [
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "0",
+            "succ": "B",
+            "arrival": 9,
+            "deadline": 100,
+            "slack": 91
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "D",
+            "succ": "A",
+            "arrival": 17,
+            "deadline": 100,
+            "slack": 83
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "C",
+            "arrival": 19,
+            "deadline": 25,
+            "slack": 6
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "A",
+            "succ": "0",
+            "arrival": 21,
+            "deadline": 100,
+            "slack": 79
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "B",
+          "cost": 8
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "C",
+          "cost": 2
+        },
+        {
+          "from": "C",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DBAC",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B",
+          "C"
+        ],
+        "retained": "D",
+        "pool_size": 24,
+        "feasible_candidates": 10,
+        "complete_best_tour": "CBAD",
+        "complete_length": 7,
+        "compatible_optima": [
+          "CBAD"
+        ],
+        "expected_length": "35475/3059",
+        "probability_optimal": "1/2",
+        "subsets": 2704156,
+        "minimum_length_counts": {
+          "7": 1352078,
+          "10": 705432,
+          "22": 352716,
+          "23": 243542,
+          "29": 31824,
+          "30": 18564
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "CBAD",
+          "length": 7,
+          "trace": [
+            {
+              "candidate": "CBAD",
+              "travel_length": 7,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CBDA",
+              "travel_length": 29,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDAB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CDBA",
+              "travel_length": 22,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ACBD",
+              "travel_length": 23,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "CABD",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            },
+            {
+              "candidate": "BCDA",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "CBAD",
+              "incumbent_length": 7
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "-34882/3059",
+      "winner": "wide",
+      "equal_sets": false,
+      "lock": "wide_rescues"
+    },
+    {
+      "matrix": "db8",
+      "start": "DCBA",
+      "packet": {
+        "tour": [
+          "0",
+          "D",
+          "C",
+          "B",
+          "A",
+          "0"
+        ],
+        "length": 30,
+        "city_rows": [
+          {
+            "id": "D",
+            "eligible": true,
+            "pred": "0",
+            "succ": "C",
+            "arrival": 9,
+            "deadline": 100,
+            "slack": 91
+          },
+          {
+            "id": "C",
+            "eligible": true,
+            "pred": "D",
+            "succ": "B",
+            "arrival": 18,
+            "deadline": 100,
+            "slack": 82
+          },
+          {
+            "id": "B",
+            "eligible": true,
+            "pred": "C",
+            "succ": "A",
+            "arrival": 19,
+            "deadline": 100,
+            "slack": 81
+          },
+          {
+            "id": "A",
+            "eligible": true,
+            "pred": "B",
+            "succ": "0",
+            "arrival": 21,
+            "deadline": 25,
+            "slack": 4
+          }
+        ],
+        "precedence": [
+          [
+            "B",
+            "A"
+          ]
+        ]
+      },
+      "current_arcs": [
+        {
+          "from": "0",
+          "to": "D",
+          "cost": 9
+        },
+        {
+          "from": "D",
+          "to": "C",
+          "cost": 9
+        },
+        {
+          "from": "C",
+          "to": "B",
+          "cost": 1
+        },
+        {
+          "from": "B",
+          "to": "A",
+          "cost": 2
+        },
+        {
+          "from": "A",
+          "to": "0",
+          "cost": 9
+        }
+      ],
+      "anchor": "A",
+      "narrow": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "wide": {
+        "selected": [
+          "A",
+          "B"
+        ],
+        "retained": "DC",
+        "pool_size": 12,
+        "feasible_candidates": 4,
+        "complete_best_tour": "BADC",
+        "complete_length": 23,
+        "compatible_optima": [],
+        "expected_length": "23",
+        "probability_optimal": "0",
+        "subsets": 1,
+        "minimum_length_counts": {
+          "23": 1
+        },
+        "replay": {
+          "examined": 12,
+          "returned": "BADC",
+          "length": 23,
+          "trace": [
+            {
+              "candidate": "DABC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DACB",
+              "travel_length": 30,
+              "feasible": false,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "DBAC",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "DCBA",
+              "incumbent_length": 30
+            },
+            {
+              "candidate": "BADC",
+              "travel_length": 23,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DBCA",
+              "travel_length": 44,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADCB",
+              "travel_length": 29,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCAB",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ADBC",
+              "travel_length": 36,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "ABDC",
+              "travel_length": 45,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDCA",
+              "travel_length": 38,
+              "feasible": false,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "DCBA",
+              "travel_length": 30,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            },
+            {
+              "candidate": "BDAC",
+              "travel_length": 31,
+              "feasible": true,
+              "incumbent": "BADC",
+              "incumbent_length": 23
+            }
+          ]
+        }
+      },
+      "expected_advantage_narrow": "0",
+      "winner": "tie",
+      "equal_sets": true,
+      "lock": "both_locked"
+    }
+  ]
+}

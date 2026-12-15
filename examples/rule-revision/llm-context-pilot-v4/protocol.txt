@@ -1,0 +1,53 @@
+All feasible starts, four cities, 12 reinsertions per rule per start
+
+Exploratory extension. Prior Appendix B.2 results and examples, including BACD
+and DBAC, were already known. Fix this protocol before calculating the complete
+tour-by-tour table. No new LLM calls, training, parameter fitting or new instance.
+Repeat on the base matrix and its original DB=8 modification. Enumerate the 24
+permutations as starts, retaining every one satisfying the original precedence
+and time windows at time zero. Keep already-optimal starts. These matrices are
+closely related, and a tour on each is not two independent statistical samples.
+
+Replay the two actual least-slack selector bodies (ID tie-break): narrow emits
+u and pred(u), wide also emits succ(u); filter the depot. Reuse B.2 counting,
+12 distinct candidates, including infeasible candidates/drawn incumbent,
+incumbent fallback, no early exit. Compute exact expected returned length over
+uniform candidate priorities and separately execute the fixed SHA order from B.2.
+Label expected winner by exact arithmetic, separately label structural lock if
+the neighbourhood excludes EVERY global optimum, using all feasible tours for
+retrospective scoring alone. Record locks shared by both and locks relieved by
+the wide rule. A cost difference, a structural lock and a one-order outcome
+are distinct endpoints. Record identical selection sets separately.
+
+Pre-decision signal A (proposer-visible, no matrix and no past tour or score).
+Select u from K1 city rows, then compute the two removal sets. If the sets
+coincide report identical actions. Otherwise the narrow rule leaves a pair
+x,y in current-tour order. Prefer narrow if x,y are successive cities in that
+tour and their connecting arc costs at most the median of the five traversed
+arcs (including the two depot arcs); otherwise prefer wide. Current-arc costs
+come from arrival differences and the supplied tour length in this zero-service,
+zero-wait fixture. No unseen arcs and no city identity fitted to an outcome.
+The proximity test is motivated by the earlier examples, not an independent
+validation. Compare recommendations to strict expected winners, accepting ties
+for policy regret but reporting them separately. Evaluate the wide warning also
+against structural rescue (TP,FP,FN,TN on unequal sets). Repeat descriptive
+accuracy on orders other than the four previously discussed CBDA,BACD,CDBA,DBAC.
+
+Pre-decision signal B (optional deterministic checker certificate). Checker
+may read the full cost matrix and input constraints, and only the three supplied
+E01 feasible input tours as witnesses, revalidated on the current matrix. Do
+not use optimal lengths, reference solutions, later outcomes, new reinsertion
+trials, or any search over new tours. For the narrow retained order, take the
+transitive closure of the precedence constraints, including the retained order.
+Relax the allowed immediate arcs of a depot-to-depot path: no backward arc,
+no arc that skips a forced intervening vertex, depot start only at a vertex
+with no required predecessor and return only from one with no required successor.
+Use the maximum of the independent incoming-minima sum and outgoing-minima sum
+(split the depot into start/end). Dropping time windows from this bound is safe.
+If a checked E01 witness compatible with the wide neighbourhood is strictly
+shorter than this lower bound, report a certified narrow lock with a reachable
+better witness. Otherwise abstain. This is a sufficient certificate, not an
+optimality proof or a forecast of which tour the 12 wide trials actually draw.
+Charge/describe the fixed witness and bound work separately from the 12 checks.
+Score both predictors only after decisions are formed; report false alarms,
+misses and coverage. Archive the authorized inputs, decisions and exact outcomes.

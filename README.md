@@ -24,6 +24,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | Run a laboratory: cooperative VNS, a Held–Karp bound, an adaptive agent, clause learning as evolutive consensus | [Laboratories](#laboratories-release-103) · [in brief](docs/laboratories.md) |
 | See the preregistered experiments and their status | [Preregistered experiments](#preregistered-experiments) · [common protocol](protocol/PROTOCOL-COMMON.md) |
 | See the study with a language model as proposer | [`llm-repair`](examples/llm-repair/DESIGN.md) · [log of the rounds](examples/llm-repair/LOG.md) |
+| Follow a repair rule from a missed move to a checked revision | [Four- and five-city evidence, native traces and offline checks](examples/rule-revision/README.md) |
 | Look up a general unit that the agents start from | [Library G1–G15](library/README.md) |
 | Check a result of a paper | [Commands, expected results and tests](REPRODUCING.md) |
 | Run the examples | [Running](#running) |
@@ -58,7 +59,7 @@ paper and may still change.
 | [`tsp-zero`](examples/tsp-zero/DESIGN.md) | can agents that hold only general units find and certify knowledge on ftv38 with time windows? | run and analysed; the pilot of tsp-anomaly and tsp-coop | §5.3, §6.2 |
 | [`ksat-sym`](examples/ksat-sym/DESIGN.md) | do agents recognize and use the symmetry of PHP(n+1, n)? | Amendment 1; runs pending | §5.4, §6.4, Table 9 |
 | [`tsp-anomaly`](examples/tsp-anomaly/DESIGN.md) | what does a recognized anomaly yield, from zero? | main runs done; results native, ZTES check open | §5.3, §6.3, Table 10 |
-| [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when does shared knowledge change a constructor's decision? | main runs done; results native, ZTES check open | §5.3, §6.2, Table 10 |
+| [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when does shared knowledge change a constructor's decision? | [corrected fresh-report count](examples/tsp-coop/fresh_mask_summary.json), native, ZTES check open | §5.3, §6.2, Table 10 |
 | [`tsp-repr`](examples/tsp-repr/DESIGN.md) | does recognition give back what an encoding hides? (eil51) | not run | §7.2 |
 | [`llm-propose`](examples/llm-propose/DESIGN.md) | may a language model's exclusions prune under the warrant rule? | not run | §3.4, §7.2 |
 

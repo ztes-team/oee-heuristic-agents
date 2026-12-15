@@ -1,0 +1,17 @@
+matrix,regime,policy,decision_matrix_reads,memo_price_units,repair_attempts,total_matrix_reads,charged_units,expected_length
+base,fixed12,wide,0,0,120,600,600,29041/2660
+base,fixed12,uncached,101,0,120,701,701,6739/665
+base,fixed12,memo_matrix_reads,73,0,120,673,673,6739/665
+base,fixed12,memo_priced_access,73,10,120,673,683,6739/665
+base,pooled600,wide,0,0,120,600,600,29041/2660
+base,pooled600,uncached,101,0,99,596,596,221698379/19228000
+base,pooled600,memo_matrix_reads,73,0,105,598,598,29903107/2691920
+base,pooled600,memo_priced_access,73,10,103,588,598,454125559/40378800
+db8,fixed12,wide,0,0,120,600,600,11300361/1040060
+db8,fixed12,uncached,101,0,120,701,701,13443/1330
+db8,fixed12,memo_matrix_reads,73,0,120,673,673,13443/1330
+db8,fixed12,memo_priced_access,73,10,120,673,683,13443/1330
+db8,pooled600,wide,0,0,120,600,600,11300361/1040060
+db8,pooled600,uncached,101,0,99,596,596,27595107/2403500
+db8,pooled600,memo_matrix_reads,73,0,105,598,598,11170903/1009470
+db8,pooled600,memo_priced_access,73,10,103,588,598,22616497/2018940

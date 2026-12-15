@@ -1,0 +1,7 @@
+{
+  "body": {
+    "op": "all",
+    "tests": ["slack>0", "incoming>outgoing"]
+  },
+  "cited_events": ["T1", "T2", "T3", "T4", "U1", "U2"]
+}

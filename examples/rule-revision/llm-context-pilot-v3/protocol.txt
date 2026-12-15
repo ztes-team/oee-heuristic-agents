@@ -1,0 +1,42 @@
+Matched reinsertion budgets in the four-city example
+
+Status: retrospective deterministic re-evaluation. The exhaustive results for all twenty
+archived model responses were known when this protocol was written. No model is sampled.
+The original three arms and the later no-feedback control keep their original membership.
+
+Population: all twenty saved outputs in llm-context-pilot-v1 and llm-context-pilot-v2;
+five per view. Primary contrast: linked vs no_feedback. The linked packet also contained
+the realized parent score; aggregate vs linked is the corresponding score-matched check.
+Each output keeps its original selection rule, without adaptation or retraining.
+
+The development starts are CBDA, BACD and CDBA on their original matrix. The primary
+probe is DBAC with the original DB=8 override. On each start keep the feasible incumbent
+as the fallback, at no reinsertion cost. A candidate order is legal for the selected
+subset when all unselected cities retain their relative order. It may be infeasible.
+One budget unit is one distinct candidate order examined. Infeasible orders and a sampled
+copy of the incumbent each consume a unit. Never stop early, repeat a candidate, or move
+unused budget between starts. Keep the original feasibility, objective and tie breakers.
+
+Set B=12 per start, the largest budget payable in full by all twenty proposed rules on
+every start. Verify this from their rule-specific neighbourhood sizes before scoring.
+No-op and parent are not among the twenty sampled proposals. For the one-city parent,
+only budgets through four can be spent on distinct orders; report any such parent
+comparison separately. B=12 uses 36 trial orders on development and 12 on the probe
+for each candidate program. Work here measures reinsertion checks, not elapsed time.
+
+Primary estimand: expected returned length on DBAC under the uniform random order of
+all 24 permutations, restricted to those legal for each rule. All rules share an order
+when compared on the same start. Average exactly over orders (equivalently, over each
+rule's equally likely B-subsets); average rule-level expectations over the five original
+calls in each arm, including duplicates. Lower is better. Report linked minus no_feedback.
+Secondary: mean verified gain equally weighted over the three development starts and five
+calls; probability of attaining length 7 on DBAC; descriptive results in all four arms.
+Sensitivity: the identical calculations for every integer B=1 through 12. These are
+order averages on this example, not additional samples from the language model.
+
+For a concrete repeatable budgeted execution, assign each full tour T on start S the
+ascending SHA-256 priority of the UTF-8 string budget-v1|S|T (break any tie by T).
+For each archived rule consume exactly the first twelve compatible orders on each start,
+recording each attempt including failures and the returned route. Treat this one ordering
+as an illustration, not the primary estimate. Reconcile full-pool endpoints with the
+earlier exhaustive evaluator. Do not infer a general effect of historical feedback.

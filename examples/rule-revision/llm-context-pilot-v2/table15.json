@@ -1,0 +1,46 @@
+[
+  {
+    "arm": "no_feedback",
+    "phase": "follow-up",
+    "valid": 5,
+    "strict_development_improvement": 5,
+    "n": 5,
+    "probe_length_7": 5,
+    "probe_length_23": 0,
+    "mean_candidate_reinsertions_development": 48,
+    "mean_candidate_reinsertions_probe": 24
+  },
+  {
+    "arm": "aggregate",
+    "phase": "original",
+    "valid": 5,
+    "strict_development_improvement": 5,
+    "n": 5,
+    "probe_length_7": 5,
+    "probe_length_23": 0,
+    "mean_candidate_reinsertions_development": 50.4,
+    "mean_candidate_reinsertions_probe": 24
+  },
+  {
+    "arm": "linked",
+    "phase": "original",
+    "valid": 5,
+    "strict_development_improvement": 5,
+    "n": 5,
+    "probe_length_7": 3,
+    "probe_length_23": 2,
+    "mean_candidate_reinsertions_development": 43.2,
+    "mean_candidate_reinsertions_probe": 19.2
+  },
+  {
+    "arm": "history",
+    "phase": "original",
+    "valid": 5,
+    "strict_development_improvement": 5,
+    "n": 5,
+    "probe_length_7": 3,
+    "probe_length_23": 2,
+    "mean_candidate_reinsertions_development": 43.2,
+    "mean_candidate_reinsertions_probe": 19.2
+  }
+]

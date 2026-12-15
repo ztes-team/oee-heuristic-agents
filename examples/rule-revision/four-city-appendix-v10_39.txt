@@ -1,0 +1,121 @@
+Four-city feedback, repair and memoization studies
+
+Archival text of Appendix B, working manuscript v10.39. Headings, table numbers 14-19 and internal references follow that version. Table columns are separated by a vertical bar.
+
+Appendix B. What the external proposer sees when it revises a rule
+
+This constructed example specifies two requests in llm-ontology-context-example.json. The authors supplied the two illustrative response bodies and event labels E00–E15 and verified the tour calculations by exhaustive enumeration. Appendix B.1 uses the same parent and the prefix through E08 for fresh model calls. The illustrative child first appears at E09.
+
+The checker’s problem. Four cities A–D and depot 0 form a directed routing instance. Each arc of 0–B–A–C–D–0 costs 2. Arcs 0→C, C→B and A→D cost 1. Every other arc between distinct vertices costs 9. Service takes zero time, departure is at time 0, and B must precede A. A’s window is [0,25] and the other cities’ windows are [0,100]. The starts in Table 14 are supplied repair states. For a hand-checkable calculation the executor tries every feasible reinsertion of the selected cities that preserves the order of those left. Ties retain the original tour when possible, then use alphabetical order. Section 6.6 used a different repair procedure.
+
+First request through E01. The fixed charter (E00) asks for a complete body for repair.select, based on a no-op version v0. It permits a set of up to ten eligible cities. It specifies the selection score, the fixed authority and two general pattern cards. A missed deadline witnesses a window violation. A repair can return to a recorded tour. The rule language can choose a city by minimum or maximum arrival, deadline or slack, inspect a tour neighbor, and form an eligible set. E01 supplies the tour 0–C–B–D–A–0, its length 29, the precedence B before A, and the city rows. In tour order the arrivals are (1, 2, 11, 20), the deadlines (100, 100, 100, 25), and the slacks (99, 98, 89, 5). No earlier repair outcomes are available. The full cost matrix is available to the executor.
+
+First response and evidence. The response at E02 names repair.select and parent v0. Its two expressions are [u, argmin, eligible, slack, id] and [eligible-set, u]. They select the eligible city of least slack, breaking ties by ID. On the supplied tour it returns {A}. After its static check (E03), the executor applies it to three saved starts. At E04 the tour CBDA shortens from 29 to 7. At E05 and E06 the best feasible reinsertions restore BACD and CDBA respectively. These two diagnoses record completed trials with gain zero. The governor can activate v1 at E07 because its mean gain of 22/3 exceeds the no-op score of zero.
+
+Second request through E08. A new call receives the same charter and initial view, the full body of v1, its activation, and the checked diagnosis at E08. Each trial gives the chosen set, the predecessor of the selected city, the tour before and after, and the gain. The predecessor of A was D on the successful trial and B on both trials that restored their input. This suggests testing whether moving the predecessor with A would help. The reply at E09 keeps the binding for u and changes the second expression to [eligible-set, u, pred(u)]. This removes duplicates and ineligible cities. The depot is always dropped. The results for this child first become available after E09.
+
+Table 14. Exact results on the three development starts. City strings omit the depot. Each cell gives the removed cities, the returned tour and its length.
+
+Initial state and length | v1 singleton | v2 with predecessor | Gain v1 / v2
+CBDA, 29 | {A} → CBAD, 7 | {A,D} → CBAD, 7 | 22 / 22
+BACD, 10 | {A} → BACD, 10 | {A,B} → CBAD, 7 | 0 / 3
+CDBA, 23 | {A} → CDBA, 23 | {A,B} → CBAD, 7 | 0 / 16
+
+What changes at the next decision. E10 checks the proposed body. The paired trials E11–E13 give mean gain 41/3, so the governor can activate v2 at E14. For a separate numerical check (E15), change just the cost of D→B from 9 to 8 and start at DBAC, of length 30. At that same state v1 selects {A} and keeps DBAC at 30. Version v2 selects {A,B} and obtains BADC at 23. This comparison locates a decision changed by the new rule on a slightly different input. Its value as a general policy is the held-out question of Section 7.2.1.
+
+B.1 How much feedback does a model need to revise a repair rule?
+
+Every call received the same charter, rule language, parent rule, current tour and city rows. In the original experiment, the shortest view also gave the parent’s mean gain (22/3). The next view added three linked choices and outcomes (E04–E06). The longest added the full history visible to the proposer through E08. After seeing those 15 responses, we added a control that removed only the parent-score field from the shortest view. The model still knew the objective and how repairs would be judged. The cost matrix, illustrative child and probe stayed private in all four views.
+
+The original three views were sampled in five blocks. We froze the control prompt and retained the original checker and endpoints before making five further calls. Each of the 20 calls used a fresh gpt-6.2-sol session (low reasoning effort, default sampling) and proposed one revision of the supplied parent. No call used tools. A local deterministic checker evaluated each proposal outside the ZTES kernel. Success required a strict increase over the parent’s mean gain on the three development starts. We also tested each candidate on DBAC. The descriptive threshold in both phases was four successes in five attempts.
+
+Table 15. Five fresh calls per view. The first row is the follow-up control. Probe counts give final lengths of 7 and 23, respectively (parent 30). Mean work counts candidate reinsertions per proposal across the three development starts (parent 12).
+
+History supplied | Improved on development | Probe counts (7 / 23) | Mean work
+No score or history | 5/5 | 5 / 0 | 48.0
+Aggregate score | 5/5 | 5 / 0 | 50.4
+Three linked trials | 5/5 | 3 / 2 | 43.2
+Full history | 5/5 | 3 / 2 | 43.2
+
+All five calls without feedback returned the same rule. It kept the parent’s least-slack city and included both tour neighbors. Its gains were 22, 3 and 16 on the development starts, giving the maximum mean of 41/3. On DBAC it selected A, B and C, tried all 24 city orders and found CBAD at length 7. All five score-only proposals also reached 7. In each richer view, two proposals selected only the least-slack city and its predecessor. That rule tried 12 orders on DBAC and reached BADC at length 23. All 20 proposals reached the same development maximum.
+
+On this example a model could improve the supplied rule without seeing any previous outcome. The objective, rule grammar, parent and current tour already made a productive revision possible. Enlarging the removed set preserves every admissible reinsertion because fewer cities must keep their relative order. A proposal can therefore improve its score by assigning more work to the executor. Deterministic enumeration also finds improvements from the grammar alone: 19 of 48 binding and term-subset choices beat the parent, and eight attain 41/3. A single case with this property cannot settle how useful feedback is on other problems.
+
+B.2 Comparing repair rules at equal reinsertion budgets
+
+Table 15 allows a rule that opens a larger set of tours to do more work. We therefore re-evaluated all 20 archived proposals with the same budget per start. Twelve is the largest number of distinct candidate orders that every proposal can examine on every start. A candidate preserves the relative order of all cities left in place. Each trial counts, including an infeasible tour or the original tour if drawn. The feasible starting tour is available as a fallback. We reused the responses from the two phases in Appendix B.1.
+
+The primary outcome was the returned length on DBAC, the previously reported probe. To avoid making the comparison depend on one arbitrary ordering, we assigned all rules the same uniformly random ordering of the 24 city permutations and took the first 12 compatible candidates for each rule. We computed the expectation exactly over candidate subsets and averaged the five proposals per view, retaining duplicate rules. The development metric is the expected gain per start, averaged over the three supplied starts and the five proposals.
+
+Table 16. Equal work per proposal: 12 checks per start. A shorter probe tour and a larger development gain are better. The probability of reaching length 7 is over candidate order and the five archived proposals in each view.
+
+History supplied | Expected length on DBAC | Chance of length 7 | Mean dev. gain
+No score or history | 11.60 | 50% | 13.17
+Aggregate score | 11.60 | 50% | 12.64
+Three linked trials | 16.16 | 30% | 13.37
+Full history | 16.16 | 30% | 13.37
+
+The linked view gained 0.20 more per development start than the no-feedback view, but returned a probe tour 4.56 units longer on average. Both differences kept their direction at every budget from one to twelve. The score-only view matched the no-feedback view on the probe. These contrasts describe five archived calls per view on one instance. The no-feedback calls were collected in the later phase.
+
+Two linked proposals selected only the least-slack city and its predecessor. On BACD, removing A and B leaves C before D, consistent with the optimum CBAD. All 12 reinsertions fit the budget. On DBAC the same rule fixes D before C, so CBAD is unreachable and the best compatible tour is BADC at 23. Each no-feedback proposal also removed the successor on DBAC. This left all 24 orders open, with a one-half chance of testing CBAD in 12 checks. In a separate replay using one fixed hash order, all five no-feedback rules returned 7. Three linked rules returned 7 and two returned 23. The supplement records every attempted reinsertion.
+
+B.3 Can a rule detect a harmful ordering before repair?
+
+We evaluated both least-slack rules on every feasible starting tour. Ten of the 24 permutations meet the precedence and window constraints on each matrix, including the optimum. The same ten orders are feasible on both. Each rule received 12 reinsertion checks per start under the counting and fallback conventions of Appendix B.2. Table 17 averages exactly over uniformly ordered candidates. We also replayed 480 individual checks under the fixed hash order. The two matrices differ in a single arc cost and share their optimum, CBAD of length 7.
+
+Table 17. Expected returned length after 12 checks per rule, by starting tour. The second column gives the order preserved by the narrow rule. One value represents both matrices wherever their expected lengths agree. Paired values give the base matrix first, followed by the matrix with D→B cost 8.
+
+Starting tour | Preserved order | Narrow rule | Wide rule
+BACD | C before D | 7.00 | 8.50
+BADC | D before C | 23.00 | 11.61 / 11.48
+BCAD | B before D | 7.00 | 11.61 / 11.48
+BCDA | B before C | 10.00 | 10.00
+BDAC | B before C | 10.00 | 11.73 / 11.60
+CBAD | C before D | 7.00 | 7.00
+CBDA | C before B | 7.00 | 7.00
+CDBA | C before D | 7.00 | 7.00
+DBAC | D before C | 23.00 | 11.73 / 11.60
+DCBA | D before C | 23.00 | 23.00
+
+The narrow rule excludes the optimum on five starts. Widening restores access on BADC, BDAC and DBAC. On BCDA and DCBA the anchor city ends the tour, so adding its successor adds only the depot and the two rules select identical sets. BDAC distinguishes access from performance. Narrow preserves B before C and finds a length-10 tour with certainty. Wide can reach CBAD, but its expected length is 11.73 on the base matrix and 11.60 on the modified matrix.
+
+A signal available to the proposer. Before scoring all starts, we fixed a test motivated by the earlier examples. When the choices differ, prefer narrow if the two retained cities are consecutive on the current tour and their connecting arc costs at most the median of its five traversed arcs. Otherwise prefer wide. The current arrivals and total length supply all five costs. The signal selected the better rule on three of the five strict comparisons per matrix, including one of the three strict comparisons among previously undiscussed orders. It flagged all three locks that widening could remove and also flagged BCAD and CBAD, where narrow still permits the optimum.
+
+A certificate available to the checker. Add the retained order to the input precedence constraints and take their transitive closure. Exclude immediate arcs that run backwards or skip a forced intermediate city. Only a city with no required predecessor can be first, and only one with no required successor can be last. Sum the cheapest allowed outgoing arcs, one per city and depot. Do the same for incoming arcs and take the larger sum. Every compatible feasible tour must pay at least that amount. The checker then tests whether a previously supplied feasible input tour accessible to wide costs strictly less. It uses the instance matrix and the three rechecked E01 input tours. This decision requires no optimum and no new reinsertion trials.
+
+On BADC and DBAC, narrow fixes D before C. On both matrices its lower bound is 15, while the already available BACD tour costs 10 and is accessible to wide. The checker can therefore certify that narrow excludes every optimum before either repair executes. It certified two of the three locks that widening removes, with no false alarms. On BDAC its bound is 9 and the best input witness costs 10, so it abstains. As a retrospective observation, choosing wide only on a certificate and otherwise keeping narrow attained the better expected result or a tie on every start of this example. The certificate proves a limitation of the narrow search space. Its implication for a finite repair budget was measured separately.
+
+B.4 Does checking the certificate pay for the work it costs?
+
+We replayed the same ten starts per matrix under three policies: always narrow, always wide, and narrow unless the checker issues the Appendix B.3 certificate. The decision precedes the first reinsertion. The third policy rechecks the three supplied witness tours once per matrix batch. It skips the certificate on four starts where both removal sets coincide. Of the six remaining checks, two authorize widening and four decline. Each of these six incurs its full cost. Bounds are computed afresh on every request.
+
+We counted accesses to the cost matrix. A candidate tour consumes five reads, including when it fails feasibility. The certificates consume 86 reads per ten starts and witness validation consumes another 15. First we allowed all policies 12 reinsertions per start and charged the 101 extra reads to the certificate policy. We then gave each start an allowance of 60 reads and charged one tenth of the common witness cost to it. As a separate check, we pooled 600 reads across the ten starts, allocated remaining attempts as evenly as possible and rotated the first recipient of extra attempts through all ten positions. Allocation uses no repair outcome.
+
+Table 18. Mean expected returned length on the base / modified matrix, across the same ten starts. Shorter tours are better. The first column of results fixes the number of reinsertion attempts. The next two fix the available matrix reads.
+
+Policy | 12 attempts per start | 60 reads per start | 600 reads pooled
+Always narrow | 12.40 / 12.40 | 12.40 / 12.40 | 12.40 / 12.40
+Always wide | 10.92 / 10.87 | 10.92 / 10.87 | 10.92 / 10.87
+Widen on certificate | 10.13 / 10.11 | 11.89 / 11.85 | 11.53 / 11.48
+
+With 12 attempts per start, the certificate policy improves mean length over always wide by 0.78 and 0.76 units, for 701 reads versus 600. Under the per-start cap it can afford eight attempts after each certificate check and eleven where the check is skipped. Its 92 attempts and decision work use 561 reads, leaving 39 that cannot fund another whole tour at the relevant starts. Pooling funds 99 attempts and uses 596 reads. Always wide gives the shortest expected tour under both read limits. On the pooled allocation curve, the certificate policy needs at least 108 attempts to beat always wide on either matrix. That leaves at most 60 reads for all decision work, compared with the observed 101.
+
+A matrix read accounts for only part of the checker’s work. We also measured the complete ten-start batch at 12 attempts per start in Python on one Windows host. Each of 15 interleaved rounds timed 256 batches per policy and matrix, including witness validation, rule selection, constraint processing and repair. Input packets and candidate priorities were supplied to all policies. The median paired CPU-time ratios for the certificate policy relative to always wide were 1.70 on the base matrix and 1.83 on the modified matrix (interquartile ranges 0.94–2.09 and 1.39–2.69). Elapsed-time ratios were 1.67 and 1.60. These timings describe this implementation. The exact length and read comparisons in Table 18 are independent of the timing measurements.
+
+B.5 Can a previously checked bound pay for its reuse?
+
+We closed the four-city series by changing one operation in Appendix B.4. On the first request for a retained order, the checker stored the lower bound and the start that produced it. A later request for that same ordered sequence could use the bound within the same matrix, precedence regime and checker version. Each ten-start batch began with an empty table. On a hit the checker verified the entry’s scope and retained order, then tested witness compatibility with the current wide neighbourhood. Six requests were made, of which four computed and stored bounds. The other four starts required no certificate because the actions coincided.
+
+The first requests for C before D and D before C cost 14 matrix reads each. B before D and B before C cost 15 each. On CBAD the checker reused the bound from BACD and kept the narrow rule. On DBAC it reused the bound from BADC and widened. Both hits saved 14 reads. The four distinct bounds cost 58 reads and validating the three original witnesses costs 15, giving a physical minimum of 73 decision reads for this implementation and a cold table. All ten choices agreed with the uncached policy on each matrix.
+
+Table 19. Six hundred units shared across ten starts. One repair attempt costs five matrix reads. Expected tour lengths average over candidate order and the balanced allocation in Appendix B.4. The last row also charges one unit per memo lookup and insertion.
+
+Policy and accounting | Decision units | Repair attempts | Mean length: base / modified
+Always wide | 0 | 120 | 10.92 / 10.87
+Certificate, no memo | 101 | 99 | 11.53 / 11.48
+Memo, matrix reads | 73 | 105 | 11.11 / 11.07
+Memo, with access cost | 83 | 103 | 11.25 / 11.20
+
+At prices p per lookup and w per insertion, decision work is 73 + 6p + 4w in matrix-read equivalents. Even at zero prices the bill exceeds the 60-read ceiling for beating always wide under this allocation. At unit prices it is 83. If the twelve attempts per start are preserved and lookup costs are charged in addition, memoization preserves the original expected lengths of 10.13 and 10.11 at a charge of 683 units per batch, down from 701. The two hits preserve the original warrant and reduce the cost of repeating the decisions. The four first requests account for the remaining bound work.
+
+We timed cold batches at twelve repair attempts per start, including scope and key checks, lookups, insertions and current witness comparisons. Across 15 paired rounds of 256 batches, the median elapsed-time ratio for the memoized policy relative to the uncached policy was 0.97 on the base matrix and 0.90 on the modified matrix. Both interquartile ranges included 1 (0.88–1.03 and 0.83–1.01). Relative to always wide, the memoized policy took 1.50 and 1.54 times as long. These single-host timings quantify the implementation cost separately from the read prices in Table 19.

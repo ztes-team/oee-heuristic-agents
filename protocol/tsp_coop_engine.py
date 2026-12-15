@@ -84,7 +84,7 @@ class CoopRun:
 
     def value(self, prefix, c, j, masked=()):
         e = self.cache.get(self.key(prefix, c, j))
-        if e is None or e[2] in masked:
+        if e is None or (masked and (j, e[1]) in masked):
             return self.m.min_in[j]
         return e[0]
 
@@ -196,30 +196,20 @@ class CoopRun:
                 self.cache[self.key(prefix, c, j)] = [e, self.openings, k]
 
     def fresh_reports(self, prefix, cands, k):
-        """{producer city: {candidate: value}} admitted after k's previous decision, with at least
-        one contribution above its static default."""
-        out = {}
+        """IDs (city, publication opening) of visible fresh reports with a positive tightening."""
+        out = set()
         for c in cands:
             for j in coop.rest_after(self.m, prefix, c) + [0]:
                 e = self.cache.get(self.key(prefix, c, j))
-                if e and e[1] > self.last_close[k]:
-                    out.setdefault(j, {})[c] = e[0]
-        return {j: rep for j, rep in out.items() if any(v > self.m.min_in[j] for v in rep.values())}
+                if e and e[1] > self.last_close[k] and e[0] > self.m.min_in[j]:
+                    out.add((j, e[1]))
+        return out
 
-    def world(self, prefix, length, cands, masked_producers, r):
-        """The accepted city when the reports of masked_producers are absent."""
+    def world(self, prefix, length, cands, masked_reports, r):
+        """The accepted city when the specified publications are absent."""
         U = self.incumbent[0]
-        eligible = [c for c in cands if self.bound_masked(prefix, length, c, masked_producers) < U]
+        eligible = [c for c in cands if self.bound(prefix, length, c, masked_reports) < U]
         return (eligible[rng.uniform_index(r, len(eligible))] if eligible else None), eligible
-
-    def bound_masked(self, prefix, length, c, producers):
-        rest = coop.rest_after(self.m, prefix, c)
-        l2 = length + self.m.D[prefix[-1]][c]
-        total = 0
-        for j in rest + [0]:
-            e = self.cache.get(self.key(prefix, c, j))
-            total += self.m.min_in[j] if (e is None or j in producers) else e[0]
-        return l2 + total
 
     def decide(self, k):
         prefix, length, t = self.state[k]
@@ -240,24 +230,26 @@ class CoopRun:
         choice = opened[rng.uniform_index(r, len(opened))] if opened else None
         # the four worlds (§4), on the candidates G3-G6 leave
         fresh = self.fresh_reports(prefix, before, k)
-        if len(fresh) >= 2:
+        if len({j for j, _ in fresh}) >= 2:
             self.two_fresh += 1
-            full, _ = self.world(prefix, length, before, (), r)
+            full, eligible = self.world(prefix, length, before, (), r)
             self.replayed += 1
             self.reproduced += int(full == choice)
             counted = False
-            for j1, j2 in combinations(sorted(fresh), 2):
-                w0, _ = self.world(prefix, length, before, (j1, j2), r)
-                w1, _ = self.world(prefix, length, before, (j2,), r)
-                w2, _ = self.world(prefix, length, before, (j1,), r)
-                w3, el3 = self.world(prefix, length, before, (), r)
-                if (not counted and w0 is not None and w0 == w1 == w2 and w3 is not None
-                        and w3 != w0 and w0 not in el3):
+            for first, second in combinations(sorted(fresh), 2):
+                if first[0] == second[0]:
+                    continue
+                w0, _ = self.world(prefix, length, before, (first, second), r)
+                w1, _ = self.world(prefix, length, before, (second,), r)
+                w2, _ = self.world(prefix, length, before, (first,), r)
+                if (not counted and w0 is not None and w0 == w1 == w2 and full is not None
+                        and full != w0 and w0 not in eligible):
                     counted = True
                     if len(self.examples) < 5:
                         self.examples.append({"constructor": k, "decision": dec, "opening": self.openings,
-                                              "prefix": list(prefix), "reports": [j1, j2],
-                                              "worlds": [w0, w1, w2, w3]})
+                                              "prefix": list(prefix), "reports": [first[0], second[0]],
+                                              "report_openings": [first[1], second[1]],
+                                              "worlds": [w0, w1, w2, full]})
             self.joint += int(counted)
         self.last_close[k] = self.openings
         return choice

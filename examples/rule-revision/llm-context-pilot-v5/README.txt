@@ -1,0 +1,21 @@
+Appendix B.4, ten feasible four-city starts: charge the cost of acting on a certificate
+
+This archive includes the earlier four-city supplements and the new, retrospective cost comparison. The v4 policy was motivated by outcomes on the same ten starts. We use the two existing matrices, one with D-to-B reduced by one. No new LLM calls or model changes. Policy 'certificate' runs one repair, defaulting to narrow, and widens before the first attempt only if the same fixed v4 witness-and-bound certificate is positive. It skips a check only where the two selectors coincide. Raw outcomes and timings are separate.
+
+Read protocol.txt for the pre-calculation accounting choices. A complete candidate consumes five actual matrix reads regardless of feasibility. The ten certificate decisions on each matrix use 15 reads once for validating three input witnesses plus 86 across six checks, of which two succeed and four decline. Four equal actions require no certificate. Tests with no certificate are charged. The 101 reads are in addition to the chosen repairs. Previously recorded decisions, bounds, witness validity and repair outcomes are not cached by the timed policies. Common supplied current-state packets and candidate order are inputs to all three.
+
+Shorter is better. Means below are exact averages over the uniform order of compatible candidate tours, averaged over ten starting tours; numbers are shown as base / DB8.
+ - Fixed 12 attempts per start: always narrow 12.40 / 12.40, always wide 10.92 / 10.87, certificate 10.13 / 10.11. Costs per matrix 600, 600 and 701 reads.
+ - Allowance of 60 reads per start, charging 15/10 of the shared batch setup per start for certificate: 12.40 / 12.40, 10.92 / 10.87 and 11.89 / 11.85. Certificate spends 561 reads in total: 101 for setup and all six consultations, and 460 for 92 candidate checks. 39 allotted reads remain stranded in increments too small for a complete additional check on those starts.
+ - Pooled 600 reads per matrix: 12.40 / 12.40, 10.92 / 10.87 and 11.53 / 11.48. After 101 overhead reads there is room for 99 full attempts and 4 spare reads. Allocation is even, with exact averaging across the ten cyclic choices of first recipient for the extra attempts. On this allocation curve the derived price threshold to beat always wide is 60 overhead reads for all ten starts, leaving 108 attempts. The corresponding threshold to beat always narrow is 160 overhead reads.
+ - sensitivity.csv charges a hypothetical uniform integer price per consulted check instead of the actual bound reads, with the same per-start witness share. This tests a unit conversion; it is not a time measurement.
+
+cost.csv contains per-start actions, certificate status, work, exact lengths and fixed-order outcomes at the two main budgets. cost.json also includes bounded event traces and exact arm totals. pooled.json gives all cyclic allocations and a separately derived threshold; pooled.csv summarizes the three policies. timing.json records the observed raw and summarized paired CPU and wall times for one host on the fixed SHA candidate order and fixed-12 policies. At that specific ordering gated and wide both average 9.2; order-averaged quality is computed separately. Actual elapsed-time ratios (gated/wide) have paired medians 1.67 and 1.60; CPU ratios 1.70 and 1.83. CPU blocks were variable. Times include selecting the rules, evaluating fresh witnesses per batch, computing bounds, screening orders and evaluating candidate feasibility/cost. All policies use a common selector implementation. Time excludes fixture construction, priority hashing, file I/O, retrospective validation/trace creation. Matrix-read counts do not measure all forms of computation.
+
+To recompute deterministic analyses from the unzipped parent directory, using Python 3.9+:
+  python llm-context-pilot-v5/cost.py
+  python llm-context-pilot-v5/pooled.py
+
+To take a NEW (host dependent) timing sample in a separate copy, run:
+  python llm-context-pilot-v5/timing.py
+This replaces timing.json in that copy. The archived timing.json preserves 15 paired rounds, 256 ten-tour batches per matrix, policy and round, on CPython 3.12.16 / Windows 11. All of these are local Python experiments outside the ZTES kernel, with no changes to the original experimental phases.

@@ -1,0 +1,68 @@
+Nacrt ogleda: ko iz istog iskustva konstruiše izvršivi patern?
+
+Ovo je autorski primer za pripremu merenja. Ture i poređenja izabrani su da pokažu kako patern nastaje, kada menja odluku i na kom slučaju greši. Primer sa četiri grada iz prethodnog ogleda je zaključen. Ovde se koristi nova instanca sa pet gradova. U ovom paketu nema odgovora spoljnog modela.
+
+1. Problem i nadležnosti
+
+Kurir polazi iz depoa 0 u trenutku 0 i posle obilaska gradova A, B, C, D, E vraća se u depo. Za red 0,A,B,C,D,E u krugu, cena usmerenog prelaza za pomak 1,2,3,4,5 iznosi redom 2,8,4,9,5. Prozori počinju u nuli i zatvaraju se redom u 25,26,29,44,46. Usluga traje nula. Izvršilac zna matricu i proverava celu izmenjenu turu. Predlagač vidi samo dozvoljenu projekciju, uključujući već proverene događaje.
+
+Na prikazanim stanjima grad u sa najmanjom preostalom vremenskom rezervom je unutrašnji. LEFT zamenjuje u sa prethodnikom, RIGHT sa sledbenikom. Jedna odluka daje jedan pokušaj. Ranija tura ostaje ako nova ne zadovolji rokove ili ako nije strogo kraća. Roditelj ovog primera bira LEFT. Odluka o zameni roditelja donosi se odvojeno od odluke da li je neko konkretno premeštanje dozvoljeno.
+
+2. Šta se može izgraditi
+
+Nema gotovog pravila za ovu instancu u početnoj biblioteci. Dati su tipovi polja, poređenje i oba lokalna poteza. Sastavljaju se dve konstante i šest uslovnih tela: izaberi dva različita polja od slack, incoming, outgoing i predloži RIGHT kada je prvo veće, a inače LEFT. Ograničenje ovog malog jezika vidljivo je u sva četiri uslova. Recimo, incoming > outgoing znači da je cena grane kojom sadašnja tura ulazi u u veća od cene grane kojom izlazi. Iznos se računa pre odluke; za tu operaciju nije potreban obilazak nepoznate ture.
+
+Za svaki građen uslov deterministički predlagač podeli ranije događaje na one u kojima uslov važi i one u kojima ne važi. U svakom događaju pročita već provereni dobitak za izabrani potez. Zbirove koristi za izbor predloga. Izvršna ontologija određuje izbor akcije. Omotač paterna beleži opseg, roditelja, izvore i empirijsku osnovu. Oskudni podaci opravdavaju predlog za popravku; iz njih ne proizlazi ovlašćenje da se trajno odbace druge ture.
+
+3. Zašto je potreban trag
+
+U poljima (incoming, outgoing, slack) i dobicima (LEFT, RIGHT) razvojni događaji glase:
+ T1  ABECD, u=C     (9,2,12)   (0,5)
+ T2  CBEAD, u=A     (8,4,4)    (0,6)
+ T3  ABDCE, u=C     (5,8,12)   (15,0)
+ T4  CAEBD, u=B     (4,8,0)    (10,0)
+U T1 dva kandidata nastaju od iste ture dužine 27. LEFT vraća kandidata dužine 27 i stara tura ostaje, a RIGHT daje ABEDC dužine 22. U T4 kandidat desno krši rok; i taj provereni ishod nosi dobitak nula. Svaki kandidat upoređuje se sa sopstvenim početnim stanjem. Poređenje poteza nije moguće ako se u zapisu sačuva samo odluka koja je bila prihvaćena.
+
+Pravilo incoming > outgoing bira RIGHT na T1 i T2 i LEFT na T3 i T4. Daje ukupno 36, roditelj 25, a stalni RIGHT 11. Pravilo incoming > slack daje 21. Iscrpan proračun nad osam tela daje jednog pobednika. Na dvema odvojenim validacionim turama ADBCE i BADCE novo pravilo donosi ukupno 10, a roditelj 5. Posle odobrenja može se primeniti na EBCAD. LEFT predlaže EBACD iste dužine (32), pa se zadržava EBCAD. RIGHT predlaže dopustivu EBCDA dužine 22. Na drugom novom stanju CADBE to isto pravilo propušta popravku: RIGHT ostavlja početnu dužinu 32, dok bi LEFT dao CABDE dužine 27. Ovi primeri su poznati autorima i služe objašnjenju.
+
+4. Upareni dizajn za stvarne predloge
+
+Grana                Bez sugestije                 Sa sugestijom
+ZTES                 osnovni red gradnje           ista polja sa prioritetom
+LLM                  čist poziv, osnovni paket     čist poziv, paket sa istom sugestijom
+
+U obe grane jednog stupca dostavljaju se identični bajtovi domenskog paketa. Zajednički su roditelj, ponovo otvoreno prikazano stanje, razvojni trag T1–T4, gramatička pravila, obe akcije, cilj, granica nadležnosti i dozvoljeni izlaz. U ćelijama sa sugestijom jedina dopuna sadržaju jeste neuređeni par incoming i outgoing koji bi vredelo uporediti. Ni smer poređenja ni njegova upotreba za ova četiri stanja nisu dati. Samo ime jednog već utvrđenog polja ili puna rešena ontologija predstavljali bi drugačiji tretman. Validacija, druga dva prikazana stanja, matrica, rezultati pretrage determinističkog predlagača i odgovori drugih grana ostaju izvan paketa.
+
+Determinističkom konstruktoru sugestija daje prioritet za oba smera tog para. U iscrpnom obračunu isti skup od osam tela ima isti pobednički skor. Redni broj prvog pojavljivanja pobednika i broj tela razmotrenih do prve unapred definisane dovoljno dobre hipoteze zasebne su mere. Ni ranije pojavljivanje ni promenjen red generisanja sami po sebi ne dokazuju manju potrošnju procesorskog vremena.
+
+U stvarnom nadmetanju se unapred zamrzavaju jezik i red gradnje, prikaz konteksta, sugestija i davalac sugestije nezavisan od testnih rezultata, zaslepljeni skupovi, budžet predloga, kriterijumi i verzije softvera i modela. Na istom prefiksu svaka ćelija dobija isti broj izlaznih mesta za kandidate i jednako pravo na proveru. Broj interno obrađenih tela, računarski rad, broj tokena modela i spoljne evaluacije beleže se odvojeno. Nijedan izvor ne može da postavlja nova pitanja o skrivenim turama. Svaki LLM pokušaj dobija nov poziv i jedan izlaz; neispravan odgovor troši svoje mesto. Determinističko ponavljanje služi proveri reprodukcije. Ponovljeni odgovori istog modela nisu nezavisne problemske instance.
+
+Predlog čuva telo, opseg i izvorne adrese podrške. Fiksni proveravač sam iz tih adresa obnavlja uslove i dobitke, beleži i nepovoljne slučajeve, pa upravljačka odluka utvrđuje može li predlog postati sledeća aktivna verzija. Kod gubitka ili izjednačenja po zadatom kriterijumu roditelj ostaje aktivan u skladu sa pravilom izbora. Ispituju se i grane koje nisu promenile nijednu odluku. Računa se funkcionalno ponašanje, jer različit zapis može davati istu akciju.
+
+Hipotetični odgovori služe proveri načina bodovanja. Ako LLM vrati isto telo kao ZTES, oba imaju iste proverene ishode i zasebno poreklo. Ako vrati incoming > slack, skor je 21 prema roditeljskih 25 i taj predlog ne prolazi razvojni uslov, čak i ako bi na EBCAD slučajno izabrao povoljan potez. Ako nakon sugestije vrati obrnuti smer, outgoing > incoming, razvojni dobitak je 0. Nijedan od ovih primera nije predstavljen kao odgovor modela.
+
+5. Šta vredi zaključiti posle budućeg ogleda
+
+Na pravim izdvojenim instancama osnovni ishod je upareno poboljšanje aktivirane verzije prema zajedničkom roditelju pod istim budžetom. Bez aktivacije doprinos je nula. Posebno prikazati razliku ZTES–LLM u oba stupca, efekat sugestije za svaki izvor i razliku tih efekata. Sačuvati i prve promenjene odluke, njihove izvore, trajanje, broj klasifikovanih stanja, cenu predlaganja i cenu kasnije primene. U grani sa sugestijom označiti šta je već bilo dato, šta je dopunjeno i da li je dopuna promenila prihvaćeni potez. Dve upotrebljene reči ili ista formula nisu dovoljne za pripisivanje porekla pretreniranim težinama. Ovaj autorski primer demonstrira merenje; za procenu razlike između dva predlagača potrebni su novi unapred izdvojeni slučajevi.
+ 
+6. Formalni evolucioni korak
+
+Neka je C(k) prihvaćeni prefiks zapisa, O(k) aktivna ontologija ciljne apstrakcije, L(k) biblioteka sa verzijama metoda, paterna, antipaterna i analogijskih preslikavanja, a tau zaštićeni eshatološki kriterijum. Za svaki indikator Q(j,v) odrediti pitanje, skup događaja koji posmatra, vremenski prozor, jedinicu, agregaciju, postupak kada podaci nedostaju i verziju v. Njegov izlaz je događaj sa vrednošću, granicom očitanog prefiksa i adresama dokaza. Nula je rezultat obavljenog merenja. Odsustvo podatka ima sopstvenu oznaku. Trošak izračunavanja, prenosa i ponovne upotrebe ovih indikatora ulazi u bilans.
+
+Pre predloga dostupni su samo već prihvaćeni KPI i autorizovani deo C(k). Apstrakcija za izbor izvora odlučuje da li se pokušava konstrukcija unutar ZTES-a, traži jedan spoljašnji predlog ili zadržava roditelj. Unutrašnji konstruktor može pronalaziti podudaranja i protivprimere u istoriji i graditi nedostajući patern sastavljanjem dopuštenih operacija. Analogija obavezuje predlagača da navede preslikane uloge i proveri pretpostavke na ciljnom slučaju. LLM dobija samodovoljan paket: trenutno stanje, definicije, jedinice i vrednosti odabranih KPI, dostupne dokaze, relevantne jedinice i eventualnu sugestiju. Veća istorija može se dostaviti kroz dodatni dohvat, uz zabeležen opseg i cenu. Celo malo stanje može stati i u jedan zahtev.
+
+Kandidat nosi adresu roditelja, izvor predloga, verzije upotrebljenih metoda, opseg i upotrebljene događaje. Nakon predloga nastaju nove opservacije za dete i roditelja na istim sačuvanim stanjima. Na primer, delta(V) je srednja razlika proverenih dužina roditelj minus dete na odvojenom skupu V. Aktivacija zahteva dozvoljen tip i opseg promene, strogo bolje razvojno rešenje, delta(V)>0 i rad u zadatom budžetu. Izvršilac zadržava dopustivu polaznu turu kada pokušaj ne uspe. Novi KPI, uključujući neuspehe i trošak, zatim mogu pokrenuti narednu reviziju. Promena definicije KPI ili jezika je posebna upravljana izmena. Pri promeni merila oba pravila se ponovo ocenjuju na istoj osnovi.
+
+U petogradskom primeru razvojni dobici T1–T4 daju zbir 36 prema 25 i usmeravaju izbor kandidata. Tek posle predloga provereni zbir 10 prema 5 na W1/W2 daje odvojenu osnovu za aktivaciju. Razlika prema roditelju iznosi +10 na U1 i −5 na U2. U2 je novi protivprimer. Može se registrovati kao razlog za buduću novu hipotezu ili precizniji opseg, uz dalje provere. U native demonstraciji postoje događaji za ogled, sintezu, validaciju, aktivaciju i upotrebu. Opšti sistem posebno verzionisanih KPI i automatsko preusmeravanje izvoru jesu predlog koji tek treba ispitati.
+
+7. Kako organizovati dokaze za hipotezu o domenskoj specijalizaciji
+
+Radna hipoteza: pri uporedivom ukupnom budžetu, prednost determinističke sinteze raste na novim slučajevima iz domena u kojima postoje primenljivi, provereni paterni, antipaterni i analogije. Pokrivenost se definiše pre ishoda (npr. dopuštena podudarnost, odgovarajuća verzija, dovoljno jaka prethodna validacija). Unapred odvojiti područja sa visokom pokrivenošću, nova područja i pomerenu raspodelu. Za svaku unapred određenu grupu g izračunati D(g), srednji upareni dobitak ZTES-a umanjen za dobitak spoljnog LLM-a pod istim resursnim ograničenjem. Hipoteza predviđa D(visoka)>0 i D(visoka)>D(niska). Interval neizvesnosti računati po nezavisnoj instanci. Dostupnost punog prefiksa daje unutrašnjem predlagaču priliku da pretraži i poveže dokaze, ali samo evidentirano pretraživanje otkriva šta je iskoristio.
+
+I. Taksonomija, SAT i TSP. Postojeći rezultati pokazuju kako se prati poreklo, opravdanje i stvarna upotreba jedne jedinice. Četvorogradske studije mere vrednost prenetog konteksta i cenu sertifikata i memoizacije. Petogradski native trag demonstrira kako hipoteza nastaje i gde njena upotreba uspeva ili podbacuje. Ovi rezultati ne procenjuju nadmoć izvora na domenu.
+
+II. Izvor pri jednakim informacijama. Upariti ZTES i LLM sa istim paketom i istom informacijom o KPI, sa i bez identične parcijalne sugestije (odeljci 1–5). Uporediti provereni dobitak na novim instancama uz isti budžet i evidentirati svaki neaktivirani, neispravan ili ponovljen predlog.
+
+III. Vrednost istorije i biblioteke. Prvo u okviru ZTES-a promeniti samo projekciju u pun autorizovan prefiks uz istu biblioteku. U odvojenom kontrastu zadržati iste informacije o slučaju i uporediti praznu sa sazrelom bibliotekom nastalom isključivo na drugim, razvojnim instancama. Posmatrati koliko daju analogije i antipaterni kada je punoj i redukovanoj biblioteci omogućena ista pretraga. Kontrola za LLM dobija iste pronađene jedinice i KPI kada se porede predlagači uz jednaku informaciju. Uporediti i operativne konfiguracije koje stvarno raspolažu različitim pristupom, uz jasno iskazan trošak. Prikazati cenu izgradnje biblioteke od početka i njen trošak po korišćenju pri unapred zadatom broju novih slučajeva.
+
+IV. Izbor izvora. Prag primenljivosti i minimalno opravdanje se određuju na razvojnom skupu. Ako je registrovan primenljiv patern ili proverena analogija i postoji budžet, pokušati unutrašnju sintezu. Kada pokrivenost izostane ili se ponovi unapred definisan zastoj, zatražiti jedan spoljašnji predlog ako preostali budžet to dopušta, inače zadržati roditelja. Na unapred izdvojenim instancama uporediti ovu politiku sa „uvek ZTES“, „uvek LLM“ i „zadrži roditelja“. Zabeležiti indikator koji je prethodio izboru, cenu pokušaja, poreklo kandidata, odobrenje i prvi stvarni učinak. Ako visokopokriveni ZTES nema pouzdanu prednost pod ovim uslovima, hipoteza ostaje nepodržana. Spoljni predlog može posle provere postati verzionisana domenska jedinica dostupna kasnijoj unutrašnjoj sintezi.

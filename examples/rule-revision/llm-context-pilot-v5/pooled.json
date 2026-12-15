@@ -1,0 +1,1112 @@
+{
+  "base": {
+    "narrow": {
+      "policy": "narrow",
+      "decision_reads": 0,
+      "repair_attempts": 120,
+      "total_reads": 600,
+      "expected_length": "62/5",
+      "start_order": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "rotations": [
+        {
+          "first": 0,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 1,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 2,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 3,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 4,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 5,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 6,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 7,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 8,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 9,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        }
+      ]
+    },
+    "wide": {
+      "policy": "wide",
+      "decision_reads": 0,
+      "repair_attempts": 120,
+      "total_reads": 600,
+      "expected_length": "29041/2660",
+      "start_order": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "rotations": [
+        {
+          "first": 0,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 1,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 2,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 3,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 4,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 5,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 6,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 7,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 8,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        },
+        {
+          "first": 9,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "29041/2660"
+        }
+      ]
+    },
+    "certificate": {
+      "policy": "certificate",
+      "decision_reads": 101,
+      "repair_attempts": 99,
+      "total_reads": 596,
+      "expected_length": "221698379/19228000",
+      "start_order": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "rotations": [
+        {
+          "first": 0,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9
+          ],
+          "mean_length": "3320353/288420"
+        },
+        {
+          "first": 1,
+          "budgets": [
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "3310739/288420"
+        },
+        {
+          "first": 2,
+          "budgets": [
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "13304611/1153680"
+        },
+        {
+          "first": 3,
+          "budgets": [
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "1107367/96140"
+        },
+        {
+          "first": 4,
+          "budgets": [
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "8339557/721050"
+        },
+        {
+          "first": 5,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "8339557/721050"
+        },
+        {
+          "first": 6,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "6607057/576840"
+        },
+        {
+          "first": 7,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "608587/52440"
+        },
+        {
+          "first": 8,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10
+          ],
+          "mean_length": "1107367/96140"
+        },
+        {
+          "first": 9,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10
+          ],
+          "mean_length": "444121/38456"
+        }
+      ],
+      "derived_break_even": {
+        "narrow": {
+          "minimum_attempts_for_strict_gain": 88,
+          "maximum_integer_overhead_reads": 160
+        },
+        "wide": {
+          "minimum_attempts_for_strict_gain": 108,
+          "maximum_integer_overhead_reads": 60
+        }
+      }
+    }
+  },
+  "db8": {
+    "narrow": {
+      "policy": "narrow",
+      "decision_reads": 0,
+      "repair_attempts": 120,
+      "total_reads": 600,
+      "expected_length": "62/5",
+      "start_order": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "rotations": [
+        {
+          "first": 0,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 1,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 2,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 3,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 4,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 5,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 6,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 7,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 8,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        },
+        {
+          "first": 9,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "62/5"
+        }
+      ]
+    },
+    "wide": {
+      "policy": "wide",
+      "decision_reads": 0,
+      "repair_attempts": 120,
+      "total_reads": 600,
+      "expected_length": "11300361/1040060",
+      "start_order": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "rotations": [
+        {
+          "first": 0,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 1,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 2,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 3,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 4,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 5,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 6,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 7,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 8,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        },
+        {
+          "first": 9,
+          "budgets": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12,
+            12
+          ],
+          "mean_length": "11300361/1040060"
+        }
+      ]
+    },
+    "certificate": {
+      "policy": "certificate",
+      "decision_reads": 101,
+      "repair_attempts": 99,
+      "total_reads": 596,
+      "expected_length": "27595107/2403500",
+      "start_order": [
+        "BACD",
+        "BADC",
+        "BCAD",
+        "BCDA",
+        "BDAC",
+        "CBAD",
+        "CBDA",
+        "CDBA",
+        "DBAC",
+        "DCBA"
+      ],
+      "rotations": [
+        {
+          "first": 0,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9
+          ],
+          "mean_length": "220441/19228"
+        },
+        {
+          "first": 1,
+          "budgets": [
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "3297001/288420"
+        },
+        {
+          "first": 2,
+          "budgets": [
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "602227/52440"
+        },
+        {
+          "first": 3,
+          "budgets": [
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "3308363/288420"
+        },
+        {
+          "first": 4,
+          "budgets": [
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "11073179/961400"
+        },
+        {
+          "first": 5,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "11073179/961400"
+        },
+        {
+          "first": 6,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "6579581/576840"
+        },
+        {
+          "first": 7,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10,
+            10
+          ],
+          "mean_length": "3331961/288420"
+        },
+        {
+          "first": 8,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10,
+            10
+          ],
+          "mean_length": "3307489/288420"
+        },
+        {
+          "first": 9,
+          "budgets": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            10
+          ],
+          "mean_length": "301523/26220"
+        }
+      ],
+      "derived_break_even": {
+        "narrow": {
+          "minimum_attempts_for_strict_gain": 88,
+          "maximum_integer_overhead_reads": 160
+        },
+        "wide": {
+          "minimum_attempts_for_strict_gain": 108,
+          "maximum_integer_overhead_reads": 60
+        }
+      }
+    }
+  }
+}

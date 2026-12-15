@@ -1,0 +1,78 @@
+{
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "jobs": [
+    {
+      "id": "without-hint-01",
+      "arm": "without-hint",
+      "block": 1,
+      "prompt": "prompts/without-hint.txt"
+    },
+    {
+      "id": "with-hint-01",
+      "arm": "with-hint",
+      "block": 1,
+      "prompt": "prompts/with-hint.txt"
+    },
+    {
+      "id": "with-hint-02",
+      "arm": "with-hint",
+      "block": 2,
+      "prompt": "prompts/with-hint.txt"
+    },
+    {
+      "id": "without-hint-02",
+      "arm": "without-hint",
+      "block": 2,
+      "prompt": "prompts/without-hint.txt"
+    },
+    {
+      "id": "without-hint-03",
+      "arm": "without-hint",
+      "block": 3,
+      "prompt": "prompts/without-hint.txt"
+    },
+    {
+      "id": "with-hint-03",
+      "arm": "with-hint",
+      "block": 3,
+      "prompt": "prompts/with-hint.txt"
+    },
+    {
+      "id": "with-hint-04",
+      "arm": "with-hint",
+      "block": 4,
+      "prompt": "prompts/with-hint.txt"
+    },
+    {
+      "id": "without-hint-04",
+      "arm": "without-hint",
+      "block": 4,
+      "prompt": "prompts/without-hint.txt"
+    },
+    {
+      "id": "without-hint-05",
+      "arm": "without-hint",
+      "block": 5,
+      "prompt": "prompts/without-hint.txt"
+    },
+    {
+      "id": "with-hint-05",
+      "arm": "with-hint",
+      "block": 5,
+      "prompt": "prompts/with-hint.txt"
+    }
+  ],
+  "account": "Existing ChatGPT login",
+  "eligibility": "One fresh ephemeral process per slot. One unmodified answer each. No selection or replacement of completed answers.",
+  "gate": "Strict increases over the parent on both T1-T4 and W1-W2 under the frozen judge.",
+  "measures": [
+    "slot validity",
+    "exact same rule as native ZTES",
+    "activated",
+    "checked gain on T and W",
+    "U1 and U2 outcomes per start and paired difference from ZTES",
+    "wall time and provider-reported tokens separately from move budget"
+  ],
+  "budget": "One proposal per slot, two single-swap validation starts and two single-swap post-activation starts for both sources; identical stored development records T1-T4. A rejected swap retains the input. Rejected proposals retain the parent."
+}

@@ -1,0 +1,18 @@
+{
+  "python": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "ztes": "b0d94e4fc74023219e6bbbbd15e24dd0c98809b57360c90a40257ea1d30441bc",
+  "sha256": {
+    "inputs/p4-h3-s1.json": "c946b684beeb53182fd2fc2fde90eafbfefa8e52b9a58b6025490b8bde86ba9e",
+    "inputs/p4-h3-s2.json": "dc901d8c85537add9aff3206e3f98626908c54016f6a4b419579d650aba05197",
+    "inputs/p5-h4-s1.json": "f1997e86a007e52ddcbeed3bb46eb2b487096e9f052c5c2ad08e04ca62da2f06",
+    "inputs/p5-h4-s2.json": "7976d6b7a72999ab95b0ab9e3254ccee4d26c4145a90a3743c17a3664eb466d6",
+    "language-transfer/freeze.json": "4942d15fb75675426cf7db337a893003798d4c395c0aa9276c3ee340afb48627",
+    "metarule-transfer/assessment.py": "9f3e25326c2d24dab2a656edab696c8b0cccbe4ed211f7fd27534746ea153ed3",
+    "metarule-transfer/grammar.py": "402f841952b7b36eb9fd3d986a6fb7b3ea47384fd09d5382cb9c1bdbbde0e884",
+    "metarule-transfer/grammar_audit.py": "4fc393b078ecbf55fbf6573ac573fa7df2a791a7d78490948e69d29724254b7f",
+    "metarule-transfer/policy_rules.py": "08b9f859dd6d7dfb3e027f9c44d87c04687004a571549998ec69923faa05aa2f",
+    "metarule-transfer/PROTOCOL.md": "adec5df8dd104dddb484415e8f765ec4ed6aa358a03ba94670af4f1980fb496f",
+    "metarule-transfer/runtime.py": "605b821c60ed46e2b819a9ceece511be2d24437b2b57083aabb0fcb9798abf36",
+    "metarule-transfer/study_meta.py": "bb4dc83c50cf52c0b4c5a8f1da3ad286108797c80212f6d7ada90de42583152a"
+  }
+}

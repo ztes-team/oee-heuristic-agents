@@ -1,0 +1,5 @@
+*.json text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+# The schema-transfer freeze hashes these exact bytes, including CRLF.
+recognizer-comparison/freeze.json binary !eol

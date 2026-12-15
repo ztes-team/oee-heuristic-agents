@@ -1,0 +1,93 @@
+{
+  "arm": "given_grammar",
+  "source": "h3-s2",
+  "input_sha256": "dc901d8c85537add9aff3206e3f98626908c54016f6a4b419579d650aba05197",
+  "statuses": {
+    "grammar": "admitted",
+    "policy": "admitted",
+    "vocab": "admitted",
+    "schema": "admitted"
+  },
+  "objects": {
+    "grammar": {
+      "productions": [
+        {
+          "skeleton": [
+            "path",
+            [
+              2,
+              2
+            ],
+            []
+          ],
+          "parameters": 1,
+          "iterate": true
+        }
+      ]
+    },
+    "policy": {
+      "all": [
+        "some_intermediate_row",
+        "overlaps_equal"
+      ]
+    },
+    "vocab": {
+      "definitions": [
+        [
+          "path",
+          [
+            1,
+            1
+          ],
+          []
+        ],
+        [
+          "path",
+          [
+            -1,
+            -1
+          ],
+          []
+        ]
+      ]
+    },
+    "schema": {
+      "layout": "product",
+      "channels": [
+        {
+          "sign": 1,
+          "macro": 0,
+          "subset": "whole"
+        },
+        {
+          "sign": -1,
+          "macro": 1,
+          "subset": 2
+        }
+      ]
+    }
+  },
+  "verified": {
+    "replay_errors": [],
+    "record_events": 16,
+    "grammar_supplied": true,
+    "policy_supplied": false,
+    "addresses": {
+      "grammar": "784c661db9a0063726f2f4a7da5be9f55ee378358e0801e4d04d7abc049d2bc8",
+      "policy": "8f1f59ee60bb72b16f2f2ce0ced49e80b19c1c9c05d8d3ce98dd1edb79140d72",
+      "vocab": "89b20075d8f3b327e09204ac41049efa831a0d0b62336b79949710534f1f4ba8",
+      "schema": "4f399f375e1ff9332c71742935307345882f3684f0e90f7ea864dbdb724b7184"
+    }
+  },
+  "work": {
+    "source_setup": 10854214,
+    "source_ingest": 2761,
+    "grammar": 11851,
+    "policy": 232534,
+    "vocab": 71079,
+    "schema": 52958,
+    "source_export": 1097,
+    "source_online": 372280,
+    "source_cold": 11226494
+  }
+}

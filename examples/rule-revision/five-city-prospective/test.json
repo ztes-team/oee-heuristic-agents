@@ -1,0 +1,1209 @@
+{
+  "decision_sha256": "91d9f7b3f9d393c10952d271f98f721afad9c93b25cc268d19d7cceb6acf3433",
+  "policies": {
+    "P1": {
+      "starts": 30,
+      "gain": 56,
+      "deadline_attempts": 10,
+      "accepted": 10,
+      "initial_length": 944,
+      "final_length": 888
+    },
+    "P2": {
+      "starts": 30,
+      "gain": 59,
+      "deadline_attempts": 9,
+      "accepted": 11,
+      "initial_length": 944,
+      "final_length": 885
+    }
+  },
+  "active": {
+    "strict": {
+      "starts": 30,
+      "gain": 59,
+      "deadline_attempts": 9,
+      "accepted": 11,
+      "initial_length": 944,
+      "final_length": 885
+    },
+    "tiebreak": {
+      "starts": 30,
+      "gain": 59,
+      "deadline_attempts": 9,
+      "accepted": 11,
+      "initial_length": 944,
+      "final_length": 885
+    }
+  },
+  "paired_active": {
+    "starts": 30,
+    "net_gain": 0,
+    "wins": 0,
+    "ties": 30,
+    "losses": 0,
+    "changed_moves": 0,
+    "changed_tours": []
+  },
+  "paired_candidates": {
+    "starts": 30,
+    "net_gain": 3,
+    "wins": 1,
+    "ties": 29,
+    "losses": 0,
+    "changed_moves": 2,
+    "changed_tours": [
+      "BCEAD"
+    ]
+  },
+  "rows": [
+    {
+      "tour": "BCEAD",
+      "initial_length": 36,
+      "before": {
+        "length": 36,
+        "anchor": "A",
+        "index": 3,
+        "slack": 0,
+        "incoming": 9,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "BCEDA",
+          "candidate_length": 29,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "BCEAD",
+          "after_length": 36,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "BCAED",
+          "candidate_length": 33,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BCAED",
+          "after_length": 33,
+          "gain": 3
+        }
+      }
+    },
+    {
+      "tour": "AECBD",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "B",
+        "index": 3,
+        "slack": 3,
+        "incoming": 7,
+        "outgoing": 5,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "AECDB",
+          "candidate_length": 32,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "AECBD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "AECDB",
+          "candidate_length": 32,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "AECBD",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "BEDAC",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "A",
+        "index": 3,
+        "slack": 3,
+        "incoming": 5,
+        "outgoing": 3,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "BEDCA",
+          "candidate_length": 30,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "BEDAC",
+          "after_length": 32,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "BEDCA",
+          "candidate_length": 30,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "BEDAC",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "CBDAE",
+      "initial_length": 34,
+      "before": {
+        "length": 34,
+        "anchor": "A",
+        "index": 3,
+        "slack": 4,
+        "incoming": 5,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "CBADE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBDAE",
+          "after_length": 34,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "CBADE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBDAE",
+          "after_length": 34,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "BAECD",
+      "initial_length": 35,
+      "before": {
+        "length": 35,
+        "anchor": "C",
+        "index": 3,
+        "slack": 2,
+        "incoming": 5,
+        "outgoing": 6,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "BACED",
+          "candidate_length": 30,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BACED",
+          "after_length": 30,
+          "gain": 5
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "BACED",
+          "candidate_length": 30,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BACED",
+          "after_length": 30,
+          "gain": 5
+        }
+      }
+    },
+    {
+      "tour": "EBCAD",
+      "initial_length": 33,
+      "before": {
+        "length": 33,
+        "anchor": "A",
+        "index": 3,
+        "slack": 3,
+        "incoming": 5,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "EBACD",
+          "candidate_length": 31,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBACD",
+          "after_length": 31,
+          "gain": 2
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "EBACD",
+          "candidate_length": 31,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBACD",
+          "after_length": 31,
+          "gain": 2
+        }
+      }
+    },
+    {
+      "tour": "ECDAB",
+      "initial_length": 30,
+      "before": {
+        "length": 30,
+        "anchor": "A",
+        "index": 3,
+        "slack": 1,
+        "incoming": 5,
+        "outgoing": 2,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "ECDBA",
+          "candidate_length": 33,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "ECDAB",
+          "after_length": 30,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "ECDBA",
+          "candidate_length": 33,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "ECDAB",
+          "after_length": 30,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "CEDAB",
+      "initial_length": 26,
+      "before": {
+        "length": 26,
+        "anchor": "A",
+        "index": 3,
+        "slack": 5,
+        "incoming": 5,
+        "outgoing": 2,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "CEDBA",
+          "candidate_length": 29,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "CEDAB",
+          "after_length": 26,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "CEDBA",
+          "candidate_length": 29,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "CEDAB",
+          "after_length": 26,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "ACEBD",
+      "initial_length": 24,
+      "before": {
+        "length": 24,
+        "anchor": "B",
+        "index": 3,
+        "slack": 11,
+        "incoming": 4,
+        "outgoing": 5,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "ACBED",
+          "candidate_length": 28,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ACEBD",
+          "after_length": 24,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "ACBED",
+          "candidate_length": 28,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ACEBD",
+          "after_length": 24,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "BECAD",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "A",
+        "index": 3,
+        "slack": 4,
+        "incoming": 5,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "BEACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BECAD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "BEACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BECAD",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "BDEAC",
+      "initial_length": 34,
+      "before": {
+        "length": 34,
+        "anchor": "A",
+        "index": 3,
+        "slack": 1,
+        "incoming": 9,
+        "outgoing": 3,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "BDECA",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BDECA",
+          "after_length": 27,
+          "gain": 7
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "BDECA",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BDECA",
+          "after_length": 27,
+          "gain": 7
+        }
+      }
+    },
+    {
+      "tour": "ABECD",
+      "initial_length": 25,
+      "before": {
+        "length": 25,
+        "anchor": "C",
+        "index": 3,
+        "slack": 12,
+        "incoming": 5,
+        "outgoing": 6,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "ABCED",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABECD",
+          "after_length": 25,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "ABCED",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABECD",
+          "after_length": 25,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "AEBCD",
+      "initial_length": 30,
+      "before": {
+        "length": 30,
+        "anchor": "C",
+        "index": 3,
+        "slack": 7,
+        "incoming": 5,
+        "outgoing": 6,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "AECBD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "AEBCD",
+          "after_length": 30,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "AECBD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "AEBCD",
+          "after_length": 30,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "CABDE",
+      "initial_length": 25,
+      "before": {
+        "length": 25,
+        "anchor": "A",
+        "index": 1,
+        "slack": 16,
+        "incoming": 5,
+        "outgoing": 2,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "CBADE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CABDE",
+          "after_length": 25,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "CBADE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CABDE",
+          "after_length": 25,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "EBDAC",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "A",
+        "index": 3,
+        "slack": 3,
+        "incoming": 5,
+        "outgoing": 3,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "EBDCA",
+          "candidate_length": 30,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "EBDAC",
+          "after_length": 32,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "EBDCA",
+          "candidate_length": 30,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "EBDAC",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "BDCAE",
+      "initial_length": 35,
+      "before": {
+        "length": 35,
+        "anchor": "A",
+        "index": 3,
+        "slack": 3,
+        "incoming": 5,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "BDACE",
+          "candidate_length": 29,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BDACE",
+          "after_length": 29,
+          "gain": 6
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "BDACE",
+          "candidate_length": 29,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BDACE",
+          "after_length": 29,
+          "gain": 6
+        }
+      }
+    },
+    {
+      "tour": "CBADE",
+      "initial_length": 35,
+      "before": {
+        "length": 35,
+        "anchor": "A",
+        "index": 2,
+        "slack": 7,
+        "incoming": 7,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "CABDE",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 25,
+          "gain": 10
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "CABDE",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 25,
+          "gain": 10
+        }
+      }
+    },
+    {
+      "tour": "ABCDE",
+      "initial_length": 26,
+      "before": {
+        "length": 26,
+        "anchor": "C",
+        "index": 2,
+        "slack": 17,
+        "incoming": 5,
+        "outgoing": 6,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "ACBDE",
+          "candidate_length": 28,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCDE",
+          "after_length": 26,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "ACBDE",
+          "candidate_length": 28,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCDE",
+          "after_length": 26,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "CAEBD",
+      "initial_length": 29,
+      "before": {
+        "length": 29,
+        "anchor": "B",
+        "index": 3,
+        "slack": 6,
+        "incoming": 4,
+        "outgoing": 5,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "CABED",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 25,
+          "gain": 4
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "CABED",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 25,
+          "gain": 4
+        }
+      }
+    },
+    {
+      "tour": "EDCAB",
+      "initial_length": 31,
+      "before": {
+        "length": 31,
+        "anchor": "A",
+        "index": 3,
+        "slack": 0,
+        "incoming": 5,
+        "outgoing": 2,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "EDCBA",
+          "candidate_length": 36,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "EDCAB",
+          "after_length": 31,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "EDACB",
+          "candidate_length": 33,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "EDCAB",
+          "after_length": 31,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "BEACD",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "A",
+        "index": 2,
+        "slack": 5,
+        "incoming": 9,
+        "outgoing": 3,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "BECAD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BEACD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "BECAD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BEACD",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "DBCAE",
+      "initial_length": 37,
+      "before": {
+        "length": 37,
+        "anchor": "A",
+        "index": 3,
+        "slack": 1,
+        "incoming": 5,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "DBACE",
+          "candidate_length": 34,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "DBACE",
+          "after_length": 34,
+          "gain": 3
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "DBACE",
+          "candidate_length": 34,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "DBACE",
+          "after_length": 34,
+          "gain": 3
+        }
+      }
+    },
+    {
+      "tour": "ECABD",
+      "initial_length": 28,
+      "before": {
+        "length": 28,
+        "anchor": "A",
+        "index": 2,
+        "slack": 7,
+        "incoming": 5,
+        "outgoing": 2,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "ECBAD",
+          "candidate_length": 38,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "ECABD",
+          "after_length": 28,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "ECBAD",
+          "candidate_length": 38,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "ECABD",
+          "after_length": 28,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "ADBCE",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "C",
+        "index": 3,
+        "slack": 6,
+        "incoming": 5,
+        "outgoing": 5,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "ADCBE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADBCE",
+          "after_length": 32,
+          "gain": 0
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "ADCBE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADBCE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "DCABE",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "A",
+        "index": 2,
+        "slack": 5,
+        "incoming": 5,
+        "outgoing": 2,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "DCBAE",
+          "candidate_length": 42,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "DCABE",
+          "after_length": 32,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "DCBAE",
+          "candidate_length": 42,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "DCABE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "CADBE",
+      "initial_length": 32,
+      "before": {
+        "length": 32,
+        "anchor": "B",
+        "index": 3,
+        "slack": 5,
+        "incoming": 5,
+        "outgoing": 5,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "CABDE",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 25,
+          "gain": 7
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "CABDE",
+          "candidate_length": 25,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 25,
+          "gain": 7
+        }
+      }
+    },
+    {
+      "tour": "DACBE",
+      "initial_length": 34,
+      "before": {
+        "length": 34,
+        "anchor": "B",
+        "index": 3,
+        "slack": 3,
+        "incoming": 7,
+        "outgoing": 5,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "DACEB",
+          "candidate_length": 30,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "DACEB",
+          "after_length": 30,
+          "gain": 4
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "DACEB",
+          "candidate_length": 30,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "DACEB",
+          "after_length": 30,
+          "gain": 4
+        }
+      }
+    },
+    {
+      "tour": "BADCE",
+      "initial_length": 37,
+      "before": {
+        "length": 37,
+        "anchor": "C",
+        "index": 3,
+        "slack": 1,
+        "incoming": 6,
+        "outgoing": 5,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "BADEC",
+          "candidate_length": 37,
+          "feasible": false,
+          "violated_windows": [
+            "C"
+          ],
+          "accepted": false,
+          "after": "BADCE",
+          "after_length": 37,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "BADEC",
+          "candidate_length": 37,
+          "feasible": false,
+          "violated_windows": [
+            "C"
+          ],
+          "accepted": false,
+          "after": "BADCE",
+          "after_length": 37,
+          "gain": 0
+        }
+      }
+    },
+    {
+      "tour": "CDBAE",
+      "initial_length": 35,
+      "before": {
+        "length": 35,
+        "anchor": "A",
+        "index": 3,
+        "slack": 3,
+        "incoming": 7,
+        "outgoing": 8,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "LEFT",
+          "candidate": "CDABE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CDABE",
+          "after_length": 27,
+          "gain": 8
+        },
+        "P2": {
+          "move": "LEFT",
+          "candidate": "CDABE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CDABE",
+          "after_length": 27,
+          "gain": 8
+        }
+      }
+    },
+    {
+      "tour": "BDACE",
+      "initial_length": 29,
+      "before": {
+        "length": 29,
+        "anchor": "A",
+        "index": 2,
+        "slack": 9,
+        "incoming": 5,
+        "outgoing": 3,
+        "late": []
+      },
+      "policies": {
+        "P1": {
+          "move": "RIGHT",
+          "candidate": "BDCAE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BDACE",
+          "after_length": 29,
+          "gain": 0
+        },
+        "P2": {
+          "move": "RIGHT",
+          "candidate": "BDCAE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BDACE",
+          "after_length": 29,
+          "gain": 0
+        }
+      }
+    }
+  ]
+}

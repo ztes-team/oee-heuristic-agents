@@ -1,0 +1,12 @@
+Public call records
+
+The ten slots contain the first responses from ten separate, one-turn sessions.
+The original session identifiers were checked for uniqueness before replacement
+by public slot labels in stdout.jsonl and meta.json. The local configuration
+file location in each startup diagnostic was replaced by <user-config>/config.toml.
+Process stderr contained a local shell startup diagnostic and is omitted.
+
+The frozen scientific inputs, submitted prompt bytes, returned answer bytes,
+token counts, and route results match the local source archive. Several calls
+returned byte-identical answers. Run "python -B verify_calls.py" here for the
+offline integrity checks on the published records.

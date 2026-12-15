@@ -1,0 +1,1866 @@
+{
+  "source_filename": "main_runs.jsonl",
+  "source_bytes": 165162539,
+  "source_sha256": "6bd43f3d22866424d906f5ca5d477ace28ede5ddf2332d598ca0891b123506a9",
+  "frozen_tours_sha256": "e98b1f2cfe5949fd59a770c2345cec36918250ea339667d567fd2b5b1f185567",
+  "unique_jobs": 1556,
+  "jobs_by_kind": {
+    "coop": 76,
+    "anomaly": 1480
+  },
+  "saved_anomaly_examples_by_unit_and_recorded_validity": [
+    {
+      "unit": "A5",
+      "recorded_valid": false,
+      "count": 724
+    },
+    {
+      "unit": "G6",
+      "recorded_valid": true,
+      "count": 1533
+    }
+  ],
+  "jobs_without_counterexamples_field_by_arm": {
+    "GVNS": 60
+  },
+  "max_saved_examples_in_one_job": 20,
+  "saved_certified_examples": 1533,
+  "unique_jobs_with_saved_certified_examples": 79,
+  "contributing_jobs_by_arm": {
+    "Z2": 6,
+    "Z3": 6,
+    "Z4": 55,
+    "Z4a": 6,
+    "Z4b": 6
+  },
+  "contributing_jobs_reaching_designated_optimal_value": 77,
+  "saved_certified_prefixes_checked_against_designated_tour": 1533,
+  "designated_tour_prefix_mismatches": 0,
+  "issued_checks_recorded_in_anomaly_jobs": 116848744427,
+  "recorded_invalid": 0,
+  "contributing_jobs": [
+    {
+      "jsonl_line": 78,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z2",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 80,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4a",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 81,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z3",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 82,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q2",
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 84,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4b",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 178,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z2",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 180,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z3",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 182,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4a",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 183,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4b",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 184,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q2",
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 277,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z2",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 281,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z3",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 282,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4a",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 283,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q2",
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 284,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4b",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 378,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z2",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 380,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4a",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 381,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z3",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 383,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q2",
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 384,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4b",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 478,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z2",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 480,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z3",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 482,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4a",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 484,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4b",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 485,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q2",
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 578,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z2",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 580,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4a",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 581,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z3",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 583,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4b",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q2"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 585,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q2",
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 703,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 715,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 722,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 500,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "140cfabad01c37672fc885fd22a328e4aad34d3be3751a4a5925846f7cb49231",
+      "certified_examples": 7,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 7
+        }
+      ]
+    },
+    {
+      "jsonl_line": 751,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 1,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 771,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 783,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 796,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 803,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 500,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "140cfabad01c37672fc885fd22a328e4aad34d3be3751a4a5925846f7cb49231",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 831,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 2,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 850,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 863,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 875,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 910,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 3,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 930,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 943,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 956,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 991,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 4,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1011,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1023,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1035,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1043,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 500,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "140cfabad01c37672fc885fd22a328e4aad34d3be3751a4a5925846f7cb49231",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1071,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 5,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1090,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 3,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1103,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1115,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1122,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 500,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "140cfabad01c37672fc885fd22a328e4aad34d3be3751a4a5925846f7cb49231",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1150,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 6,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1164,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 7,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1173,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 7,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1189,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 7,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1207,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 7,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1213,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 500,
+        "seed": 7,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "140cfabad01c37672fc885fd22a328e4aad34d3be3751a4a5925846f7cb49231",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1247,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 7,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 3,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 3
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1264,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 8,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1273,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 8,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1289,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 8,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1307,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 8,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1348,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 8,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1365,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 9,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1373,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 9,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1389,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 9,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1407,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 9,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1448,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 9,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1464,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 250,
+        "seed": 10,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "e2cf0ea8d48b8b1a2ba344d348f215afd5a3bf6f47c58fe4e6820e53770417df",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1473,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 101,
+        "width": 500,
+        "seed": 10,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "8ba46f5a8f62f87b3eb5b972670e74b3e1c0eced7086c323b8758cc0d66d8f04",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1489,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 102,
+        "width": 350,
+        "seed": 10,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "c2ff44636d7c91044d66299e972de73f78a0db8e410f96e517066edc145d349e",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1508,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 300,
+        "seed": 10,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "b159dc21dffe85807e78510f9920937af91e56d0d090f23a31eea9879083fcc1",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1513,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 103,
+        "width": 500,
+        "seed": 10,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "140cfabad01c37672fc885fd22a328e4aad34d3be3751a4a5925846f7cb49231",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    },
+    {
+      "jsonl_line": 1548,
+      "job": {
+        "kind": "anomaly",
+        "arm": "Z4",
+        "window_seed": 105,
+        "width": 350,
+        "seed": 10,
+        "budget": 100000000,
+        "sets": [
+          "Q1"
+        ]
+      },
+      "instance_sha256": "777942ab9fbc861503b8f868fa7d3e4b900e08c6cf79350033fd00bf101c14a6",
+      "certified_examples": 20,
+      "by_unit_and_validity": [
+        {
+          "unit": "G6",
+          "recorded_valid": true,
+          "count": 20
+        }
+      ]
+    }
+  ]
+}

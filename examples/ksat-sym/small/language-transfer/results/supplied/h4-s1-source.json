@@ -1,0 +1,210 @@
+{
+  "arm": "supplied",
+  "case": "h4-s1",
+  "input_sha256": "f1997e86a007e52ddcbeed3bb46eb2b487096e9f052c5c2ad08e04ca62da2f06",
+  "language": {
+    "definitions": [
+      [
+        "walk",
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        "walk",
+        [
+          -1,
+          -1
+        ]
+      ]
+    ]
+  },
+  "schema": {
+    "layout": "product",
+    "channels": [
+      {
+        "sign": 1,
+        "macro": 0,
+        "subset": "whole"
+      },
+      {
+        "sign": -1,
+        "macro": 1,
+        "subset": 2
+      }
+    ]
+  },
+  "language_step": "admitted",
+  "schema_step": "admitted",
+  "replay": {
+    "record_events": 10,
+    "replay_errors": [],
+    "schema_address": "4f66d8fc0c94806d95b6f8d7e672e9ece325584e18aea9e9ae96401a9796b317",
+    "language_address": "4111123911d728d2930bcf2f5572ae8106c8c48326737282e6aaa63200875716",
+    "language_supplied": true
+  },
+  "offline_diagnostics": {
+    "candidates": 40,
+    "equivalences": 10,
+    "distinct_macros": 2,
+    "matches_recorded_language": true,
+    "definitions": [
+      [
+        "walk",
+        [
+          1,
+          1
+        ]
+      ],
+      [
+        "walk",
+        [
+          -1,
+          -1
+        ]
+      ]
+    ],
+    "source_aliases": [
+      [
+        [
+          "walk",
+          [
+            1,
+            1
+          ]
+        ],
+        [
+          "walk",
+          [
+            1,
+            1,
+            1,
+            1
+          ]
+        ],
+        [
+          "union",
+          [
+            "id"
+          ],
+          [
+            "walk",
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        [
+          "union",
+          [
+            "walk",
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            "walk",
+            [
+              1,
+              -1
+            ]
+          ]
+        ],
+        [
+          "union",
+          [
+            "walk",
+            [
+              1,
+              1
+            ]
+          ],
+          [
+            "walk",
+            [
+              -1,
+              1
+            ]
+          ]
+        ]
+      ],
+      [
+        [
+          "walk",
+          [
+            -1,
+            -1
+          ]
+        ],
+        [
+          "walk",
+          [
+            -1,
+            -1,
+            -1,
+            -1
+          ]
+        ],
+        [
+          "union",
+          [
+            "id"
+          ],
+          [
+            "walk",
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        [
+          "union",
+          [
+            "walk",
+            [
+              1,
+              -1
+            ]
+          ],
+          [
+            "walk",
+            [
+              -1,
+              -1
+            ]
+          ]
+        ],
+        [
+          "union",
+          [
+            "walk",
+            [
+              -1,
+              1
+            ]
+          ],
+          [
+            "walk",
+            [
+              -1,
+              -1
+            ]
+          ]
+        ]
+      ]
+    ]
+  },
+  "work": {
+    "source_setup": 3099783,
+    "ingest": 3931,
+    "language": 15729,
+    "fit_schema": 49729,
+    "source_export": 622,
+    "source_after_setup": 70011,
+    "source_cold": 3169794
+  }
+}

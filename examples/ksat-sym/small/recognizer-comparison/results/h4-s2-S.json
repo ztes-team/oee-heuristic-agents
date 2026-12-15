@@ -1,0 +1,3376 @@
+{
+  "id": "h4-s2-S",
+  "arm": "S",
+  "input": "inputs/p5-h4-s2.json",
+  "input_sha256": "7976d6b7a72999ab95b0ab9e3254ccee4d26c4145a90a3743c17a3664eb466d6",
+  "runtime": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]",
+  "python_hash_seed": 0,
+  "freeze_sha256": "33765a4b48b007ef34333efa9585f8471fc403aa4dec5a721a81f406f0662199",
+  "recognizer": {
+    "variables": 20,
+    "clauses": 45,
+    "literal_incidences": 100,
+    "witness_limit": 12,
+    "complete_maps_checked": 12,
+    "mapped_literal_checks": 1200,
+    "witnesses": 12,
+    "stop_reason": "witness_limit"
+  },
+  "admissions": [
+    {
+      "id": 1,
+      "permutation": [
+        2,
+        1,
+        14,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        20,
+        13,
+        3,
+        15,
+        19,
+        17,
+        18,
+        16,
+        12
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 2,
+      "permutation": [
+        14,
+        3,
+        2,
+        4,
+        15,
+        17,
+        7,
+        8,
+        18,
+        10,
+        11,
+        12,
+        13,
+        1,
+        5,
+        16,
+        6,
+        9,
+        19,
+        20
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 3,
+      "permutation": [
+        1,
+        5,
+        15,
+        12,
+        2,
+        6,
+        7,
+        8,
+        9,
+        19,
+        11,
+        4,
+        13,
+        14,
+        3,
+        16,
+        17,
+        18,
+        10,
+        20
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 4,
+      "permutation": [
+        1,
+        2,
+        12,
+        15,
+        5,
+        6,
+        7,
+        18,
+        9,
+        10,
+        17,
+        3,
+        13,
+        20,
+        4,
+        16,
+        11,
+        8,
+        19,
+        14
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 5,
+      "permutation": [
+        1,
+        2,
+        3,
+        11,
+        6,
+        5,
+        7,
+        8,
+        9,
+        13,
+        4,
+        12,
+        10,
+        14,
+        17,
+        16,
+        15,
+        18,
+        19,
+        20
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 6,
+      "permutation": [
+        1,
+        2,
+        3,
+        10,
+        5,
+        6,
+        8,
+        7,
+        9,
+        4,
+        13,
+        19,
+        11,
+        14,
+        15,
+        20,
+        17,
+        18,
+        12,
+        16
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 7,
+      "permutation": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        9,
+        13,
+        11,
+        6,
+        10,
+        8,
+        12,
+        7,
+        14,
+        15,
+        16,
+        18,
+        17,
+        19,
+        20
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 8,
+      "permutation": [
+        3,
+        14,
+        1,
+        4,
+        15,
+        17,
+        7,
+        8,
+        18,
+        10,
+        11,
+        20,
+        13,
+        2,
+        5,
+        19,
+        6,
+        9,
+        16,
+        12
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 9,
+      "permutation": [
+        5,
+        1,
+        14,
+        12,
+        2,
+        6,
+        7,
+        8,
+        9,
+        19,
+        11,
+        20,
+        13,
+        15,
+        3,
+        10,
+        17,
+        18,
+        16,
+        4
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 10,
+      "permutation": [
+        2,
+        1,
+        20,
+        15,
+        5,
+        6,
+        7,
+        18,
+        9,
+        10,
+        17,
+        14,
+        13,
+        12,
+        4,
+        19,
+        11,
+        8,
+        16,
+        3
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 11,
+      "permutation": [
+        2,
+        1,
+        14,
+        11,
+        6,
+        5,
+        7,
+        8,
+        9,
+        13,
+        4,
+        20,
+        10,
+        3,
+        17,
+        19,
+        15,
+        18,
+        16,
+        12
+      ],
+      "clauses_checked": 45
+    },
+    {
+      "id": 12,
+      "permutation": [
+        2,
+        1,
+        14,
+        10,
+        5,
+        6,
+        8,
+        7,
+        9,
+        4,
+        13,
+        16,
+        11,
+        3,
+        15,
+        12,
+        17,
+        18,
+        20,
+        19
+      ],
+      "clauses_checked": 45
+    }
+  ],
+  "verdict": "UNSAT",
+  "status": "UNSAT",
+  "empty": 129,
+  "decisions": 11,
+  "propagations": 71,
+  "conflicts": 11,
+  "learned": 11,
+  "orbit_clauses": 73,
+  "events": [
+    {
+      "type": "decide",
+      "lit": -1
+    },
+    {
+      "type": "decide",
+      "lit": -3
+    },
+    {
+      "type": "decide",
+      "lit": -4
+    },
+    {
+      "type": "decide",
+      "lit": -7
+    },
+    {
+      "type": "decide",
+      "lit": -2
+    },
+    {
+      "type": "decide",
+      "lit": -8
+    },
+    {
+      "type": "decide",
+      "lit": -10
+    },
+    {
+      "type": "decide",
+      "lit": -14
+    },
+    {
+      "type": "decide",
+      "lit": -5
+    },
+    {
+      "type": "propagate",
+      "lit": 15,
+      "clause": 39
+    },
+    {
+      "type": "propagate",
+      "lit": -18,
+      "clause": 1
+    },
+    {
+      "type": "propagate",
+      "lit": 9,
+      "clause": 27
+    },
+    {
+      "type": "propagate",
+      "lit": -6,
+      "clause": 5
+    },
+    {
+      "type": "propagate",
+      "lit": -17,
+      "clause": 45
+    },
+    {
+      "type": "decide",
+      "lit": -11
+    },
+    {
+      "type": "propagate",
+      "lit": 13,
+      "clause": 6
+    },
+    {
+      "type": "propagate",
+      "lit": -19,
+      "clause": 34
+    },
+    {
+      "type": "propagate",
+      "lit": 12,
+      "clause": 23
+    },
+    {
+      "type": "propagate",
+      "lit": -20,
+      "clause": 20
+    },
+    {
+      "type": "propagate",
+      "lit": -16,
+      "clause": 35
+    },
+    {
+      "type": "conflict",
+      "clause": 38
+    },
+    {
+      "type": "learn",
+      "id": 46,
+      "clause": [
+        -13,
+        1,
+        2,
+        3,
+        14
+      ],
+      "start": 38,
+      "chain": [
+        [
+          16,
+          35
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          19,
+          34
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 47,
+      "clause": [
+        -13,
+        1,
+        5,
+        14,
+        15
+      ],
+      "source": 46,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 48,
+      "clause": [
+        -13,
+        1,
+        2,
+        12,
+        20
+      ],
+      "source": 46,
+      "perm": 4
+    },
+    {
+      "type": "orbit",
+      "id": 49,
+      "clause": [
+        -10,
+        1,
+        2,
+        3,
+        14
+      ],
+      "source": 46,
+      "perm": 5
+    },
+    {
+      "type": "orbit",
+      "id": 50,
+      "clause": [
+        -11,
+        1,
+        2,
+        3,
+        14
+      ],
+      "source": 46,
+      "perm": 6
+    },
+    {
+      "type": "orbit",
+      "id": 51,
+      "clause": [
+        -7,
+        1,
+        2,
+        3,
+        14
+      ],
+      "source": 46,
+      "perm": 7
+    },
+    {
+      "type": "backtrack",
+      "to": 8
+    },
+    {
+      "type": "propagate",
+      "lit": -13,
+      "clause": 46
+    },
+    {
+      "type": "propagate",
+      "lit": -11,
+      "clause": 50
+    },
+    {
+      "type": "decide",
+      "lit": -5
+    },
+    {
+      "type": "propagate",
+      "lit": 15,
+      "clause": 39
+    },
+    {
+      "type": "propagate",
+      "lit": -18,
+      "clause": 1
+    },
+    {
+      "type": "propagate",
+      "lit": 9,
+      "clause": 27
+    },
+    {
+      "type": "propagate",
+      "lit": -6,
+      "clause": 5
+    },
+    {
+      "type": "propagate",
+      "lit": 17,
+      "clause": 6
+    },
+    {
+      "type": "conflict",
+      "clause": 45
+    },
+    {
+      "type": "learn",
+      "id": 52,
+      "clause": [
+        -15,
+        7,
+        8,
+        11,
+        13
+      ],
+      "start": 45,
+      "chain": [
+        [
+          17,
+          6
+        ],
+        [
+          6,
+          5
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          18,
+          1
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 53,
+      "clause": [
+        -5,
+        7,
+        8,
+        11,
+        13
+      ],
+      "source": 52,
+      "perm": 2
+    },
+    {
+      "type": "orbit",
+      "id": 54,
+      "clause": [
+        -3,
+        7,
+        8,
+        11,
+        13
+      ],
+      "source": 52,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 55,
+      "clause": [
+        -4,
+        7,
+        13,
+        17,
+        18
+      ],
+      "source": 52,
+      "perm": 4
+    },
+    {
+      "type": "orbit",
+      "id": 56,
+      "clause": [
+        -17,
+        4,
+        7,
+        8,
+        10
+      ],
+      "source": 52,
+      "perm": 5
+    },
+    {
+      "type": "backtrack",
+      "to": 8
+    },
+    {
+      "type": "propagate",
+      "lit": -15,
+      "clause": 52
+    },
+    {
+      "type": "propagate",
+      "lit": 5,
+      "clause": 39
+    },
+    {
+      "type": "conflict",
+      "clause": 53
+    },
+    {
+      "type": "learn",
+      "id": 57,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        10,
+        14
+      ],
+      "start": 53,
+      "chain": [
+        [
+          5,
+          39
+        ],
+        [
+          15,
+          52
+        ],
+        [
+          11,
+          50
+        ],
+        [
+          13,
+          46
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 58,
+      "clause": [
+        1,
+        5,
+        7,
+        8,
+        12,
+        14,
+        15,
+        19
+      ],
+      "source": 57,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 59,
+      "clause": [
+        1,
+        2,
+        7,
+        10,
+        12,
+        15,
+        18,
+        20
+      ],
+      "source": 57,
+      "perm": 4
+    },
+    {
+      "type": "orbit",
+      "id": 60,
+      "clause": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        11,
+        13,
+        14
+      ],
+      "source": 57,
+      "perm": 5
+    },
+    {
+      "type": "orbit",
+      "id": 61,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        13,
+        14
+      ],
+      "source": 57,
+      "perm": 7
+    },
+    {
+      "type": "backtrack",
+      "to": 7
+    },
+    {
+      "type": "propagate",
+      "lit": -17,
+      "clause": 56
+    },
+    {
+      "type": "propagate",
+      "lit": 14,
+      "clause": 57
+    },
+    {
+      "type": "propagate",
+      "lit": -18,
+      "clause": 24
+    },
+    {
+      "type": "propagate",
+      "lit": 9,
+      "clause": 27
+    },
+    {
+      "type": "propagate",
+      "lit": -6,
+      "clause": 5
+    },
+    {
+      "type": "propagate",
+      "lit": -5,
+      "clause": 17
+    },
+    {
+      "type": "propagate",
+      "lit": -15,
+      "clause": 36
+    },
+    {
+      "type": "conflict",
+      "clause": 39
+    },
+    {
+      "type": "learn",
+      "id": 62,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8,
+        10
+      ],
+      "start": 39,
+      "chain": [
+        [
+          15,
+          36
+        ],
+        [
+          5,
+          17
+        ],
+        [
+          9,
+          27
+        ],
+        [
+          18,
+          24
+        ],
+        [
+          14,
+          57
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 63,
+      "clause": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        10,
+        14
+      ],
+      "source": 62,
+      "perm": 1
+    },
+    {
+      "type": "orbit",
+      "id": 64,
+      "clause": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        10,
+        14
+      ],
+      "source": 62,
+      "perm": 2
+    },
+    {
+      "type": "orbit",
+      "id": 65,
+      "clause": [
+        1,
+        5,
+        7,
+        8,
+        12,
+        15,
+        19
+      ],
+      "source": 62,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 66,
+      "clause": [
+        1,
+        2,
+        7,
+        10,
+        12,
+        15,
+        18
+      ],
+      "source": 62,
+      "perm": 4
+    },
+    {
+      "type": "orbit",
+      "id": 67,
+      "clause": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        11,
+        13
+      ],
+      "source": 62,
+      "perm": 5
+    },
+    {
+      "type": "orbit",
+      "id": 68,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        13
+      ],
+      "source": 62,
+      "perm": 7
+    },
+    {
+      "type": "orbit",
+      "id": 69,
+      "clause": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        10,
+        14
+      ],
+      "source": 62,
+      "perm": 8
+    },
+    {
+      "type": "orbit",
+      "id": 70,
+      "clause": [
+        1,
+        5,
+        7,
+        8,
+        12,
+        14,
+        19
+      ],
+      "source": 62,
+      "perm": 9
+    },
+    {
+      "type": "orbit",
+      "id": 71,
+      "clause": [
+        1,
+        2,
+        7,
+        10,
+        15,
+        18,
+        20
+      ],
+      "source": 62,
+      "perm": 10
+    },
+    {
+      "type": "orbit",
+      "id": 72,
+      "clause": [
+        1,
+        2,
+        7,
+        8,
+        11,
+        13,
+        14
+      ],
+      "source": 62,
+      "perm": 11
+    },
+    {
+      "type": "backtrack",
+      "to": 6
+    },
+    {
+      "type": "propagate",
+      "lit": 10,
+      "clause": 62
+    },
+    {
+      "type": "propagate",
+      "lit": -13,
+      "clause": 2
+    },
+    {
+      "type": "propagate",
+      "lit": -16,
+      "clause": 13
+    },
+    {
+      "type": "propagate",
+      "lit": -19,
+      "clause": 44
+    },
+    {
+      "type": "propagate",
+      "lit": 12,
+      "clause": 23
+    },
+    {
+      "type": "propagate",
+      "lit": -11,
+      "clause": 16
+    },
+    {
+      "type": "conflict",
+      "clause": 67
+    },
+    {
+      "type": "learn",
+      "id": 73,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        7,
+        8
+      ],
+      "start": 67,
+      "chain": [
+        [
+          11,
+          16
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          19,
+          44
+        ],
+        [
+          13,
+          2
+        ],
+        [
+          10,
+          62
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 74,
+      "clause": [
+        1,
+        2,
+        4,
+        7,
+        8,
+        14
+      ],
+      "source": 73,
+      "perm": 1
+    },
+    {
+      "type": "orbit",
+      "id": 75,
+      "clause": [
+        2,
+        3,
+        4,
+        7,
+        8,
+        14
+      ],
+      "source": 73,
+      "perm": 2
+    },
+    {
+      "type": "orbit",
+      "id": 76,
+      "clause": [
+        1,
+        5,
+        7,
+        8,
+        12,
+        15
+      ],
+      "source": 73,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 77,
+      "clause": [
+        1,
+        2,
+        7,
+        12,
+        15,
+        18
+      ],
+      "source": 73,
+      "perm": 4
+    },
+    {
+      "type": "orbit",
+      "id": 78,
+      "clause": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        11
+      ],
+      "source": 73,
+      "perm": 5
+    },
+    {
+      "type": "orbit",
+      "id": 79,
+      "clause": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        10
+      ],
+      "source": 73,
+      "perm": 6
+    },
+    {
+      "type": "orbit",
+      "id": 80,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        11,
+        13
+      ],
+      "source": 73,
+      "perm": 7
+    },
+    {
+      "type": "orbit",
+      "id": 81,
+      "clause": [
+        1,
+        3,
+        4,
+        7,
+        8,
+        14
+      ],
+      "source": 73,
+      "perm": 8
+    },
+    {
+      "type": "orbit",
+      "id": 82,
+      "clause": [
+        1,
+        5,
+        7,
+        8,
+        12,
+        14
+      ],
+      "source": 73,
+      "perm": 9
+    },
+    {
+      "type": "orbit",
+      "id": 83,
+      "clause": [
+        1,
+        2,
+        7,
+        15,
+        18,
+        20
+      ],
+      "source": 73,
+      "perm": 10
+    },
+    {
+      "type": "orbit",
+      "id": 84,
+      "clause": [
+        1,
+        2,
+        7,
+        8,
+        11,
+        14
+      ],
+      "source": 73,
+      "perm": 11
+    },
+    {
+      "type": "orbit",
+      "id": 85,
+      "clause": [
+        1,
+        2,
+        7,
+        8,
+        10,
+        14
+      ],
+      "source": 73,
+      "perm": 12
+    },
+    {
+      "type": "backtrack",
+      "to": 5
+    },
+    {
+      "type": "propagate",
+      "lit": 8,
+      "clause": 73
+    },
+    {
+      "type": "propagate",
+      "lit": -12,
+      "clause": 12
+    },
+    {
+      "type": "propagate",
+      "lit": 19,
+      "clause": 23
+    },
+    {
+      "type": "propagate",
+      "lit": -16,
+      "clause": 21
+    },
+    {
+      "type": "propagate",
+      "lit": -11,
+      "clause": 29
+    },
+    {
+      "type": "propagate",
+      "lit": -20,
+      "clause": 30
+    },
+    {
+      "type": "propagate",
+      "lit": -13,
+      "clause": 34
+    },
+    {
+      "type": "conflict",
+      "clause": 80
+    },
+    {
+      "type": "learn",
+      "id": 86,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        7
+      ],
+      "start": 80,
+      "chain": [
+        [
+          13,
+          34
+        ],
+        [
+          11,
+          29
+        ],
+        [
+          19,
+          23
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          8,
+          73
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 87,
+      "clause": [
+        1,
+        2,
+        4,
+        7,
+        14
+      ],
+      "source": 86,
+      "perm": 1
+    },
+    {
+      "type": "orbit",
+      "id": 88,
+      "clause": [
+        2,
+        3,
+        4,
+        7,
+        14
+      ],
+      "source": 86,
+      "perm": 2
+    },
+    {
+      "type": "orbit",
+      "id": 89,
+      "clause": [
+        1,
+        5,
+        7,
+        12,
+        15
+      ],
+      "source": 86,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 90,
+      "clause": [
+        1,
+        2,
+        7,
+        12,
+        15
+      ],
+      "source": 86,
+      "perm": 4
+    },
+    {
+      "type": "orbit",
+      "id": 91,
+      "clause": [
+        1,
+        2,
+        3,
+        7,
+        11
+      ],
+      "source": 86,
+      "perm": 5
+    },
+    {
+      "type": "orbit",
+      "id": 92,
+      "clause": [
+        1,
+        2,
+        3,
+        8,
+        10
+      ],
+      "source": 86,
+      "perm": 6
+    },
+    {
+      "type": "orbit",
+      "id": 93,
+      "clause": [
+        1,
+        2,
+        3,
+        4,
+        13
+      ],
+      "source": 86,
+      "perm": 7
+    },
+    {
+      "type": "orbit",
+      "id": 94,
+      "clause": [
+        1,
+        3,
+        4,
+        7,
+        14
+      ],
+      "source": 86,
+      "perm": 8
+    },
+    {
+      "type": "orbit",
+      "id": 95,
+      "clause": [
+        1,
+        5,
+        7,
+        12,
+        14
+      ],
+      "source": 86,
+      "perm": 9
+    },
+    {
+      "type": "orbit",
+      "id": 96,
+      "clause": [
+        1,
+        2,
+        7,
+        15,
+        20
+      ],
+      "source": 86,
+      "perm": 10
+    },
+    {
+      "type": "orbit",
+      "id": 97,
+      "clause": [
+        1,
+        2,
+        7,
+        11,
+        14
+      ],
+      "source": 86,
+      "perm": 11
+    },
+    {
+      "type": "orbit",
+      "id": 98,
+      "clause": [
+        1,
+        2,
+        8,
+        10,
+        14
+      ],
+      "source": 86,
+      "perm": 12
+    },
+    {
+      "type": "backtrack",
+      "to": 4
+    },
+    {
+      "type": "propagate",
+      "lit": 2,
+      "clause": 86
+    },
+    {
+      "type": "propagate",
+      "lit": -9,
+      "clause": 3
+    },
+    {
+      "type": "propagate",
+      "lit": -5,
+      "clause": 37
+    },
+    {
+      "type": "propagate",
+      "lit": -6,
+      "clause": 41
+    },
+    {
+      "type": "propagate",
+      "lit": 14,
+      "clause": 94
+    },
+    {
+      "type": "propagate",
+      "lit": -17,
+      "clause": 18
+    },
+    {
+      "type": "propagate",
+      "lit": -18,
+      "clause": 24
+    },
+    {
+      "type": "propagate",
+      "lit": 8,
+      "clause": 27
+    },
+    {
+      "type": "propagate",
+      "lit": -12,
+      "clause": 12
+    },
+    {
+      "type": "propagate",
+      "lit": -11,
+      "clause": 29
+    },
+    {
+      "type": "propagate",
+      "lit": 13,
+      "clause": 6
+    },
+    {
+      "type": "propagate",
+      "lit": -10,
+      "clause": 2
+    },
+    {
+      "type": "propagate",
+      "lit": -20,
+      "clause": 30
+    },
+    {
+      "type": "propagate",
+      "lit": -19,
+      "clause": 34
+    },
+    {
+      "type": "propagate",
+      "lit": -16,
+      "clause": 35
+    },
+    {
+      "type": "propagate",
+      "lit": -15,
+      "clause": 36
+    },
+    {
+      "type": "conflict",
+      "clause": 39
+    },
+    {
+      "type": "learn",
+      "id": 99,
+      "clause": [
+        1,
+        3,
+        4,
+        7
+      ],
+      "start": 39,
+      "chain": [
+        [
+          15,
+          36
+        ],
+        [
+          10,
+          2
+        ],
+        [
+          13,
+          6
+        ],
+        [
+          11,
+          29
+        ],
+        [
+          8,
+          27
+        ],
+        [
+          18,
+          24
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          14,
+          94
+        ],
+        [
+          6,
+          41
+        ],
+        [
+          5,
+          37
+        ],
+        [
+          9,
+          3
+        ],
+        [
+          2,
+          86
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 100,
+      "clause": [
+        2,
+        4,
+        7,
+        14
+      ],
+      "source": 99,
+      "perm": 1
+    },
+    {
+      "type": "orbit",
+      "id": 101,
+      "clause": [
+        1,
+        7,
+        12,
+        15
+      ],
+      "source": 99,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 102,
+      "clause": [
+        1,
+        3,
+        7,
+        11
+      ],
+      "source": 99,
+      "perm": 5
+    },
+    {
+      "type": "orbit",
+      "id": 103,
+      "clause": [
+        1,
+        3,
+        8,
+        10
+      ],
+      "source": 99,
+      "perm": 6
+    },
+    {
+      "type": "orbit",
+      "id": 104,
+      "clause": [
+        1,
+        3,
+        4,
+        13
+      ],
+      "source": 99,
+      "perm": 7
+    },
+    {
+      "type": "orbit",
+      "id": 105,
+      "clause": [
+        5,
+        7,
+        12,
+        14
+      ],
+      "source": 99,
+      "perm": 9
+    },
+    {
+      "type": "orbit",
+      "id": 106,
+      "clause": [
+        2,
+        7,
+        15,
+        20
+      ],
+      "source": 99,
+      "perm": 10
+    },
+    {
+      "type": "orbit",
+      "id": 107,
+      "clause": [
+        2,
+        7,
+        11,
+        14
+      ],
+      "source": 99,
+      "perm": 11
+    },
+    {
+      "type": "orbit",
+      "id": 108,
+      "clause": [
+        2,
+        8,
+        10,
+        14
+      ],
+      "source": 99,
+      "perm": 12
+    },
+    {
+      "type": "backtrack",
+      "to": 3
+    },
+    {
+      "type": "propagate",
+      "lit": 7,
+      "clause": 99
+    },
+    {
+      "type": "propagate",
+      "lit": -16,
+      "clause": 8
+    },
+    {
+      "type": "propagate",
+      "lit": -19,
+      "clause": 11
+    },
+    {
+      "type": "propagate",
+      "lit": -10,
+      "clause": 22
+    },
+    {
+      "type": "propagate",
+      "lit": -13,
+      "clause": 40
+    },
+    {
+      "type": "conflict",
+      "clause": 104
+    },
+    {
+      "type": "learn",
+      "id": 109,
+      "clause": [
+        1,
+        3,
+        4
+      ],
+      "start": 104,
+      "chain": [
+        [
+          13,
+          40
+        ],
+        [
+          7,
+          99
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 110,
+      "clause": [
+        2,
+        4,
+        14
+      ],
+      "source": 109,
+      "perm": 1
+    },
+    {
+      "type": "orbit",
+      "id": 111,
+      "clause": [
+        1,
+        12,
+        15
+      ],
+      "source": 109,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 112,
+      "clause": [
+        1,
+        3,
+        11
+      ],
+      "source": 109,
+      "perm": 5
+    },
+    {
+      "type": "orbit",
+      "id": 113,
+      "clause": [
+        1,
+        3,
+        10
+      ],
+      "source": 109,
+      "perm": 6
+    },
+    {
+      "type": "orbit",
+      "id": 114,
+      "clause": [
+        5,
+        12,
+        14
+      ],
+      "source": 109,
+      "perm": 9
+    },
+    {
+      "type": "orbit",
+      "id": 115,
+      "clause": [
+        2,
+        15,
+        20
+      ],
+      "source": 109,
+      "perm": 10
+    },
+    {
+      "type": "orbit",
+      "id": 116,
+      "clause": [
+        2,
+        11,
+        14
+      ],
+      "source": 109,
+      "perm": 11
+    },
+    {
+      "type": "orbit",
+      "id": 117,
+      "clause": [
+        2,
+        10,
+        14
+      ],
+      "source": 109,
+      "perm": 12
+    },
+    {
+      "type": "backtrack",
+      "to": 2
+    },
+    {
+      "type": "propagate",
+      "lit": 4,
+      "clause": 109
+    },
+    {
+      "type": "propagate",
+      "lit": -12,
+      "clause": 7
+    },
+    {
+      "type": "propagate",
+      "lit": -20,
+      "clause": 10
+    },
+    {
+      "type": "propagate",
+      "lit": -8,
+      "clause": 14
+    },
+    {
+      "type": "propagate",
+      "lit": -11,
+      "clause": 15
+    },
+    {
+      "type": "conflict",
+      "clause": 112
+    },
+    {
+      "type": "learn",
+      "id": 118,
+      "clause": [
+        1,
+        3
+      ],
+      "start": 112,
+      "chain": [
+        [
+          11,
+          15
+        ],
+        [
+          4,
+          109
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 119,
+      "clause": [
+        2,
+        14
+      ],
+      "source": 118,
+      "perm": 1
+    },
+    {
+      "type": "orbit",
+      "id": 120,
+      "clause": [
+        1,
+        15
+      ],
+      "source": 118,
+      "perm": 3
+    },
+    {
+      "type": "orbit",
+      "id": 121,
+      "clause": [
+        1,
+        12
+      ],
+      "source": 118,
+      "perm": 4
+    },
+    {
+      "type": "orbit",
+      "id": 122,
+      "clause": [
+        5,
+        14
+      ],
+      "source": 118,
+      "perm": 9
+    },
+    {
+      "type": "orbit",
+      "id": 123,
+      "clause": [
+        2,
+        20
+      ],
+      "source": 118,
+      "perm": 10
+    },
+    {
+      "type": "backtrack",
+      "to": 1
+    },
+    {
+      "type": "propagate",
+      "lit": 3,
+      "clause": 118
+    },
+    {
+      "type": "propagate",
+      "lit": -15,
+      "clause": 9
+    },
+    {
+      "type": "conflict",
+      "clause": 120
+    },
+    {
+      "type": "learn",
+      "id": 124,
+      "clause": [
+        1
+      ],
+      "start": 120,
+      "chain": [
+        [
+          15,
+          9
+        ],
+        [
+          3,
+          118
+        ]
+      ]
+    },
+    {
+      "type": "orbit",
+      "id": 125,
+      "clause": [
+        2
+      ],
+      "source": 124,
+      "perm": 1
+    },
+    {
+      "type": "orbit",
+      "id": 126,
+      "clause": [
+        14
+      ],
+      "source": 124,
+      "perm": 2
+    },
+    {
+      "type": "orbit",
+      "id": 127,
+      "clause": [
+        3
+      ],
+      "source": 124,
+      "perm": 8
+    },
+    {
+      "type": "orbit",
+      "id": 128,
+      "clause": [
+        5
+      ],
+      "source": 124,
+      "perm": 9
+    },
+    {
+      "type": "backtrack",
+      "to": 0
+    },
+    {
+      "type": "propagate",
+      "lit": 1,
+      "clause": 124
+    },
+    {
+      "type": "propagate",
+      "lit": -6,
+      "clause": 4
+    },
+    {
+      "type": "propagate",
+      "lit": -9,
+      "clause": 26
+    },
+    {
+      "type": "propagate",
+      "lit": -2,
+      "clause": 28
+    },
+    {
+      "type": "conflict",
+      "clause": 125
+    },
+    {
+      "type": "learn",
+      "id": 129,
+      "clause": [],
+      "start": 125,
+      "chain": [
+        [
+          2,
+          28
+        ],
+        [
+          1,
+          124
+        ]
+      ]
+    },
+    {
+      "type": "verdict",
+      "status": "UNSAT",
+      "empty": 129
+    }
+  ],
+  "check": {
+    "verified": true,
+    "status": "UNSAT",
+    "events_checked": 188,
+    "permutations_checked": 12,
+    "final_clause_id": 129,
+    "first_orbit_use": {
+      "orbit_clause_id": 50,
+      "orbit_event_index": 26,
+      "image": [
+        1,
+        2,
+        3,
+        -11,
+        14
+      ],
+      "source_clause_id": 46,
+      "source": [
+        1,
+        2,
+        3,
+        -13,
+        14
+      ],
+      "perm_id": 6,
+      "permutation": [
+        1,
+        2,
+        3,
+        10,
+        5,
+        6,
+        8,
+        7,
+        9,
+        4,
+        13,
+        19,
+        11,
+        14,
+        15,
+        20,
+        17,
+        18,
+        12,
+        16
+      ],
+      "source_event_index": 22,
+      "source_proof": {
+        "type": "learn",
+        "id": 46,
+        "clause": [
+          -13,
+          1,
+          2,
+          3,
+          14
+        ],
+        "start": 38,
+        "chain": [
+          [
+            16,
+            35
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            19,
+            34
+          ]
+        ]
+      },
+      "event_index": 30,
+      "event_type": "propagate",
+      "use": "trail",
+      "event": {
+        "type": "propagate",
+        "lit": -11,
+        "clause": 50
+      }
+    },
+    "first_orbit_trail_use": {
+      "orbit_clause_id": 50,
+      "orbit_event_index": 26,
+      "image": [
+        1,
+        2,
+        3,
+        -11,
+        14
+      ],
+      "source_clause_id": 46,
+      "source": [
+        1,
+        2,
+        3,
+        -13,
+        14
+      ],
+      "perm_id": 6,
+      "permutation": [
+        1,
+        2,
+        3,
+        10,
+        5,
+        6,
+        8,
+        7,
+        9,
+        4,
+        13,
+        19,
+        11,
+        14,
+        15,
+        20,
+        17,
+        18,
+        12,
+        16
+      ],
+      "source_event_index": 22,
+      "source_proof": {
+        "type": "learn",
+        "id": 46,
+        "clause": [
+          -13,
+          1,
+          2,
+          3,
+          14
+        ],
+        "start": 38,
+        "chain": [
+          [
+            16,
+            35
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            19,
+            34
+          ]
+        ]
+      },
+      "event_index": 30,
+      "event_type": "propagate",
+      "use": "trail",
+      "event": {
+        "type": "propagate",
+        "lit": -11,
+        "clause": 50
+      }
+    },
+    "first_direct_use": {
+      "orbit_clause_id": 50,
+      "orbit_event_index": 26,
+      "image": [
+        1,
+        2,
+        3,
+        -11,
+        14
+      ],
+      "source_clause_id": 46,
+      "source": [
+        1,
+        2,
+        3,
+        -13,
+        14
+      ],
+      "perm_id": 6,
+      "permutation": [
+        1,
+        2,
+        3,
+        10,
+        5,
+        6,
+        8,
+        7,
+        9,
+        4,
+        13,
+        19,
+        11,
+        14,
+        15,
+        20,
+        17,
+        18,
+        12,
+        16
+      ],
+      "source_event_index": 22,
+      "source_proof": {
+        "type": "learn",
+        "id": 46,
+        "clause": [
+          -13,
+          1,
+          2,
+          3,
+          14
+        ],
+        "start": 38,
+        "chain": [
+          [
+            16,
+            35
+          ],
+          [
+            20,
+            20
+          ],
+          [
+            12,
+            23
+          ],
+          [
+            19,
+            34
+          ]
+        ]
+      },
+      "event_index": 30,
+      "event_type": "propagate",
+      "use": "trail",
+      "event": {
+        "type": "propagate",
+        "lit": -11,
+        "clause": 50
+      }
+    },
+    "first_orbit_ancestry_use": {
+      "orbit_clause_id": 53,
+      "orbit_event_index": 39,
+      "image": [
+        -5,
+        7,
+        8,
+        11,
+        13
+      ],
+      "source_clause_id": 52,
+      "source": [
+        7,
+        8,
+        11,
+        13,
+        -15
+      ],
+      "perm_id": 2,
+      "permutation": [
+        14,
+        3,
+        2,
+        4,
+        15,
+        17,
+        7,
+        8,
+        18,
+        10,
+        11,
+        12,
+        13,
+        1,
+        5,
+        16,
+        6,
+        9,
+        19,
+        20
+      ],
+      "source_event_index": 38,
+      "source_proof": {
+        "type": "learn",
+        "id": 52,
+        "clause": [
+          -15,
+          7,
+          8,
+          11,
+          13
+        ],
+        "start": 45,
+        "chain": [
+          [
+            17,
+            6
+          ],
+          [
+            6,
+            5
+          ],
+          [
+            9,
+            27
+          ],
+          [
+            18,
+            1
+          ]
+        ]
+      },
+      "event_index": 47,
+      "event_type": "learn",
+      "use": "final-proof premise",
+      "event": {
+        "type": "learn",
+        "id": 57,
+        "clause": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          10,
+          14
+        ],
+        "start": 53,
+        "chain": [
+          [
+            5,
+            39
+          ],
+          [
+            15,
+            52
+          ],
+          [
+            11,
+            50
+          ],
+          [
+            13,
+            46
+          ]
+        ]
+      },
+      "consumer_clause_id": 57
+    },
+    "proof_orbits": [
+      {
+        "orbit_clause_id": 50,
+        "orbit_event_index": 26,
+        "image": [
+          1,
+          2,
+          3,
+          -11,
+          14
+        ],
+        "source_clause_id": 46,
+        "source": [
+          1,
+          2,
+          3,
+          -13,
+          14
+        ],
+        "perm_id": 6,
+        "permutation": [
+          1,
+          2,
+          3,
+          10,
+          5,
+          6,
+          8,
+          7,
+          9,
+          4,
+          13,
+          19,
+          11,
+          14,
+          15,
+          20,
+          17,
+          18,
+          12,
+          16
+        ],
+        "source_event_index": 22,
+        "source_proof": {
+          "type": "learn",
+          "id": 46,
+          "clause": [
+            -13,
+            1,
+            2,
+            3,
+            14
+          ],
+          "start": 38,
+          "chain": [
+            [
+              16,
+              35
+            ],
+            [
+              20,
+              20
+            ],
+            [
+              12,
+              23
+            ],
+            [
+              19,
+              34
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 53,
+        "orbit_event_index": 39,
+        "image": [
+          -5,
+          7,
+          8,
+          11,
+          13
+        ],
+        "source_clause_id": 52,
+        "source": [
+          7,
+          8,
+          11,
+          13,
+          -15
+        ],
+        "perm_id": 2,
+        "permutation": [
+          14,
+          3,
+          2,
+          4,
+          15,
+          17,
+          7,
+          8,
+          18,
+          10,
+          11,
+          12,
+          13,
+          1,
+          5,
+          16,
+          6,
+          9,
+          19,
+          20
+        ],
+        "source_event_index": 38,
+        "source_proof": {
+          "type": "learn",
+          "id": 52,
+          "clause": [
+            -15,
+            7,
+            8,
+            11,
+            13
+          ],
+          "start": 45,
+          "chain": [
+            [
+              17,
+              6
+            ],
+            [
+              6,
+              5
+            ],
+            [
+              9,
+              27
+            ],
+            [
+              18,
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 67,
+        "orbit_event_index": 66,
+        "image": [
+          1,
+          2,
+          3,
+          7,
+          8,
+          11,
+          13
+        ],
+        "source_clause_id": 62,
+        "source": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8,
+          10
+        ],
+        "perm_id": 5,
+        "permutation": [
+          1,
+          2,
+          3,
+          11,
+          6,
+          5,
+          7,
+          8,
+          9,
+          13,
+          4,
+          12,
+          10,
+          14,
+          17,
+          16,
+          15,
+          18,
+          19,
+          20
+        ],
+        "source_event_index": 61,
+        "source_proof": {
+          "type": "learn",
+          "id": 62,
+          "clause": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8,
+            10
+          ],
+          "start": 39,
+          "chain": [
+            [
+              15,
+              36
+            ],
+            [
+              5,
+              17
+            ],
+            [
+              9,
+              27
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              14,
+              57
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 80,
+        "orbit_event_index": 87,
+        "image": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          13
+        ],
+        "source_clause_id": 73,
+        "source": [
+          1,
+          2,
+          3,
+          4,
+          7,
+          8
+        ],
+        "perm_id": 7,
+        "permutation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          13,
+          11,
+          6,
+          10,
+          8,
+          12,
+          7,
+          14,
+          15,
+          16,
+          18,
+          17,
+          19,
+          20
+        ],
+        "source_event_index": 80,
+        "source_proof": {
+          "type": "learn",
+          "id": 73,
+          "clause": [
+            1,
+            2,
+            3,
+            4,
+            7,
+            8
+          ],
+          "start": 67,
+          "chain": [
+            [
+              11,
+              16
+            ],
+            [
+              12,
+              23
+            ],
+            [
+              19,
+              44
+            ],
+            [
+              13,
+              2
+            ],
+            [
+              10,
+              62
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 94,
+        "orbit_event_index": 110,
+        "image": [
+          1,
+          3,
+          4,
+          7,
+          14
+        ],
+        "source_clause_id": 86,
+        "source": [
+          1,
+          2,
+          3,
+          4,
+          7
+        ],
+        "perm_id": 8,
+        "permutation": [
+          3,
+          14,
+          1,
+          4,
+          15,
+          17,
+          7,
+          8,
+          18,
+          10,
+          11,
+          20,
+          13,
+          2,
+          5,
+          19,
+          6,
+          9,
+          16,
+          12
+        ],
+        "source_event_index": 102,
+        "source_proof": {
+          "type": "learn",
+          "id": 86,
+          "clause": [
+            1,
+            2,
+            3,
+            4,
+            7
+          ],
+          "start": 80,
+          "chain": [
+            [
+              13,
+              34
+            ],
+            [
+              11,
+              29
+            ],
+            [
+              19,
+              23
+            ],
+            [
+              12,
+              12
+            ],
+            [
+              8,
+              73
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 104,
+        "orbit_event_index": 138,
+        "image": [
+          1,
+          3,
+          4,
+          13
+        ],
+        "source_clause_id": 99,
+        "source": [
+          1,
+          3,
+          4,
+          7
+        ],
+        "perm_id": 7,
+        "permutation": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          9,
+          13,
+          11,
+          6,
+          10,
+          8,
+          12,
+          7,
+          14,
+          15,
+          16,
+          18,
+          17,
+          19,
+          20
+        ],
+        "source_event_index": 133,
+        "source_proof": {
+          "type": "learn",
+          "id": 99,
+          "clause": [
+            1,
+            3,
+            4,
+            7
+          ],
+          "start": 39,
+          "chain": [
+            [
+              15,
+              36
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              13,
+              6
+            ],
+            [
+              11,
+              29
+            ],
+            [
+              8,
+              27
+            ],
+            [
+              18,
+              24
+            ],
+            [
+              17,
+              18
+            ],
+            [
+              14,
+              94
+            ],
+            [
+              6,
+              41
+            ],
+            [
+              5,
+              37
+            ],
+            [
+              9,
+              3
+            ],
+            [
+              2,
+              86
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 112,
+        "orbit_event_index": 153,
+        "image": [
+          1,
+          3,
+          11
+        ],
+        "source_clause_id": 109,
+        "source": [
+          1,
+          3,
+          4
+        ],
+        "perm_id": 5,
+        "permutation": [
+          1,
+          2,
+          3,
+          11,
+          6,
+          5,
+          7,
+          8,
+          9,
+          13,
+          4,
+          12,
+          10,
+          14,
+          17,
+          16,
+          15,
+          18,
+          19,
+          20
+        ],
+        "source_event_index": 150,
+        "source_proof": {
+          "type": "learn",
+          "id": 109,
+          "clause": [
+            1,
+            3,
+            4
+          ],
+          "start": 104,
+          "chain": [
+            [
+              13,
+              40
+            ],
+            [
+              7,
+              99
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 120,
+        "orbit_event_index": 168,
+        "image": [
+          1,
+          15
+        ],
+        "source_clause_id": 118,
+        "source": [
+          1,
+          3
+        ],
+        "perm_id": 3,
+        "permutation": [
+          1,
+          5,
+          15,
+          12,
+          2,
+          6,
+          7,
+          8,
+          9,
+          19,
+          11,
+          4,
+          13,
+          14,
+          3,
+          16,
+          17,
+          18,
+          10,
+          20
+        ],
+        "source_event_index": 166,
+        "source_proof": {
+          "type": "learn",
+          "id": 118,
+          "clause": [
+            1,
+            3
+          ],
+          "start": 112,
+          "chain": [
+            [
+              11,
+              15
+            ],
+            [
+              4,
+              109
+            ]
+          ]
+        }
+      },
+      {
+        "orbit_clause_id": 125,
+        "orbit_event_index": 177,
+        "image": [
+          2
+        ],
+        "source_clause_id": 124,
+        "source": [
+          1
+        ],
+        "perm_id": 1,
+        "permutation": [
+          2,
+          1,
+          14,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          20,
+          13,
+          3,
+          15,
+          19,
+          17,
+          18,
+          16,
+          12
+        ],
+        "source_event_index": 176,
+        "source_proof": {
+          "type": "learn",
+          "id": 124,
+          "clause": [
+            1
+          ],
+          "start": 120,
+          "chain": [
+            [
+              15,
+              9
+            ],
+            [
+              3,
+              118
+            ]
+          ]
+        }
+      }
+    ],
+    "orbit_propagations": 3,
+    "orbit_conflicts": 7,
+    "trail_orbit_clause_ids": [
+      50,
+      53,
+      56,
+      67,
+      80,
+      94,
+      104,
+      112,
+      120,
+      125
+    ],
+    "final_dag_nodes": 47,
+    "final_dag_originals": 27,
+    "final_dag_learned": 11,
+    "final_dag_orbits": 9,
+    "final_dag_orbit_ids": [
+      50,
+      53,
+      67,
+      80,
+      94,
+      104,
+      112,
+      120,
+      125
+    ]
+  },
+  "work": {
+    "recognition": 43576,
+    "to_first_candidate_verified": 11423,
+    "to_used_candidate_verified": 25923,
+    "to_used_admission": 60156,
+    "admission": 32737,
+    "solver_to_first_orbit": 165930,
+    "solver_to_used_image": 166530,
+    "solver_to_first_direct": 176995,
+    "solver_to_verdict": 647933,
+    "total_to_first_direct": 253308
+  },
+  "recognizer_verified_offsets": [
+    11423,
+    14323,
+    17223,
+    20123,
+    23023,
+    25923,
+    28823,
+    31953,
+    34853,
+    37753,
+    40653,
+    43553
+  ],
+  "admission_offsets": [
+    3120,
+    5812,
+    8504,
+    11196,
+    13888,
+    16580,
+    19272,
+    21964,
+    24656,
+    27348,
+    30040,
+    32732
+  ],
+  "solver_event_offsets": [
+    49702,
+    60203,
+    70297,
+    79993,
+    89283,
+    98270,
+    106937,
+    115275,
+    123285,
+    127319,
+    129173,
+    132414,
+    134478,
+    138606,
+    145510,
+    147678,
+    151090,
+    153995,
+    156754,
+    160062,
+    163130,
+    165510,
+    165930,
+    166130,
+    166330,
+    166530,
+    166730,
+    167503,
+    172222,
+    176995,
+    185086,
+    189158,
+    191230,
+    194631,
+    196905,
+    199279,
+    203157,
+    205379,
+    205692,
+    205892,
+    206092,
+    206292,
+    207247,
+    212166,
+    216429,
+    219343,
+    221875,
+    222454,
+    222725,
+    222996,
+    223418,
+    224337,
+    230616,
+    236849,
+    240752,
+    244766,
+    247529,
+    250904,
+    255341,
+    258838,
+    261526,
+    261779,
+    262026,
+    262273,
+    262520,
+    262767,
+    263150,
+    263397,
+    263644,
+    263891,
+    264138,
+    264454,
+    272727,
+    276107,
+    280058,
+    285830,
+    290397,
+    294490,
+    298574,
+    301332,
+    301561,
+    301784,
+    302007,
+    302230,
+    302453,
+    302676,
+    302899,
+    303122,
+    303345,
+    303568,
+    303791,
+    304014,
+    304174,
+    315102,
+    319757,
+    325097,
+    330326,
+    335890,
+    341494,
+    347279,
+    352965,
+    355583,
+    355788,
+    355987,
+    356186,
+    356385,
+    356584,
+    356783,
+    356982,
+    357181,
+    357380,
+    357579,
+    357778,
+    357977,
+    358135,
+    371094,
+    375244,
+    381503,
+    388160,
+    398299,
+    403414,
+    408838,
+    414365,
+    419104,
+    424586,
+    429076,
+    433440,
+    438922,
+    444531,
+    450127,
+    455748,
+    458748,
+    464258,
+    464439,
+    464705,
+    464971,
+    465146,
+    465321,
+    465587,
+    465762,
+    465937,
+    466112,
+    466340,
+    481683,
+    486598,
+    491638,
+    497351,
+    504233,
+    514318,
+    515552,
+    515709,
+    515936,
+    516163,
+    516314,
+    516617,
+    516768,
+    516919,
+    517070,
+    517188,
+    534255,
+    539427,
+    544771,
+    550350,
+    555979,
+    569501,
+    570602,
+    570735,
+    570923,
+    571050,
+    571421,
+    571548,
+    571777,
+    590146,
+    595612,
+    602140,
+    602990,
+    603099,
+    603202,
+    603535,
+    603638,
+    603845,
+    622635,
+    627389,
+    633859,
+    640384,
+    647140,
+    647886
+  ]
+}

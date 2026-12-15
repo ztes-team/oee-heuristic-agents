@@ -1,0 +1,71 @@
+{
+  "body": {
+    "op": "all",
+    "tests": [
+      "slack>0",
+      "incoming>outgoing"
+    ]
+  },
+  "cited_events": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "U1",
+    "U2"
+  ],
+  "total_gain": 51,
+  "parent_gain": 46,
+  "candidate_count": 83,
+  "tied_best": 1,
+  "development_gain": 51,
+  "parent_development_gain": 46,
+  "full_replay_errors": [],
+  "scope": "Native paired-observation checks, visible packet construction, rule synthesis and development scoring. Promotion and held-out tour scoring are separate.",
+  "packet_sha256": "97fb23c2c4e52683dc6f71bb497a3e80b41f7e6caa9b6e161257a09a1a149579",
+  "kernel_python_sources_sha256": "a901b7a204eeef2be28e2202705d57b407b6e86572a775e2522837307ff34204",
+  "event_count": 15,
+  "final_event_sha256": "0f3159dc36a0689e7c6e5edac6b869dcbaa520e9f06cd0451f6e5354d977fae1",
+  "occurrences": [
+    {
+      "id": 7,
+      "abstraction": "paired-observation",
+      "event_sha256": "454ba5f8237f8a95173a6cb5fa882ee61bbe673c84c2dba093263f1b05a3c7f6"
+    },
+    {
+      "id": 8,
+      "abstraction": "paired-observation",
+      "event_sha256": "18644996ed0b3fe9619ecebf96fe8960f984f8463096337e12ff1b7e6baaa2be"
+    },
+    {
+      "id": 9,
+      "abstraction": "paired-observation",
+      "event_sha256": "26bc63dd2cf8d5145d3ec1c6167df107ae979436f8f16fa7b5f9cd5abefef882"
+    },
+    {
+      "id": 10,
+      "abstraction": "paired-observation",
+      "event_sha256": "3a869d6aa043150bb37b39ac884b2290b08d6b1573aa1c599baf739d63c16c2e"
+    },
+    {
+      "id": 11,
+      "abstraction": "paired-observation",
+      "event_sha256": "5e94c603608ae7612e98657e1683674eb40af7b91fbb7f25d3e4609a6295b9ae"
+    },
+    {
+      "id": 12,
+      "abstraction": "paired-observation",
+      "event_sha256": "4c192f76a2d41365044780e652df28769ddb6b2dbade5218c1e55132d6fc5d45"
+    },
+    {
+      "id": 13,
+      "abstraction": "revision-packet",
+      "event_sha256": "26fd7225df87ba21f2e320d46b77d1ee9a9bb6c37a06cd2a78445d1be1ba02c4"
+    },
+    {
+      "id": 14,
+      "abstraction": "revision-synthesis",
+      "event_sha256": "0f3159dc36a0689e7c6e5edac6b869dcbaa520e9f06cd0451f6e5354d977fae1"
+    }
+  ]
+}

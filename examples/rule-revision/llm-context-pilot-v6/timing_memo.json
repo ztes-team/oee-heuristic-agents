@@ -1,0 +1,1252 @@
+{
+  "scope": "Ten supplied starts per matrix, in alphabetical order, 12 reinsertion trials per start under the previous fixed SHA priority. Fresh per-batch memo and witness validation. Both certificate implementations derive retained sets independently inside the checker. Includes scope creation/validation, key construction, lookup on hit and miss, record construction/insertion, witness selection/test and complete repairs. No file access, input packet/priority preparation, analyst checks or audit serialization in timed work.",
+  "python": "3.12.16",
+  "platform": "Windows 11",
+  "architecture": "AMD64",
+  "gc_disabled_in_all_arms": true,
+  "seed": 20261208,
+  "rounds": 15,
+  "batches_per_cell": 256,
+  "warmup_batches_per_cell": 12,
+  "clock_resolution_seconds": {
+    "cpu": 1e-07,
+    "wall": 1e-07
+  },
+  "fixed_order_verification": {
+    "base": {
+      "mean_length": {
+        "wide": 9.2,
+        "certificate": 9.2,
+        "memo": 9.2
+      },
+      "cold_cache_consultations": [
+        {
+          "start": "BACD",
+          "key": "CD",
+          "source": "BACD",
+          "hit": false,
+          "bound": 7,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "BADC",
+          "key": "DC",
+          "source": "BADC",
+          "hit": false,
+          "bound": 15,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": true
+        },
+        {
+          "start": "BCAD",
+          "key": "BD",
+          "source": "BCAD",
+          "hit": false,
+          "bound": 7,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "BDAC",
+          "key": "BC",
+          "source": "BDAC",
+          "hit": false,
+          "bound": 9,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "CBAD",
+          "key": "CD",
+          "source": "BACD",
+          "hit": true,
+          "bound": 7,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "DBAC",
+          "key": "DC",
+          "source": "BADC",
+          "hit": true,
+          "bound": 15,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": true
+        }
+      ]
+    },
+    "db8": {
+      "mean_length": {
+        "wide": 9.2,
+        "certificate": 9.2,
+        "memo": 9.2
+      },
+      "cold_cache_consultations": [
+        {
+          "start": "BACD",
+          "key": "CD",
+          "source": "BACD",
+          "hit": false,
+          "bound": 7,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "BADC",
+          "key": "DC",
+          "source": "BADC",
+          "hit": false,
+          "bound": 15,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": true
+        },
+        {
+          "start": "BCAD",
+          "key": "BD",
+          "source": "BCAD",
+          "hit": false,
+          "bound": 7,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "BDAC",
+          "key": "BC",
+          "source": "BDAC",
+          "hit": false,
+          "bound": 9,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "CBAD",
+          "key": "CD",
+          "source": "BACD",
+          "hit": true,
+          "bound": 7,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": false
+        },
+        {
+          "start": "DBAC",
+          "key": "DC",
+          "source": "BADC",
+          "hit": true,
+          "bound": 15,
+          "witness": [
+            10,
+            "BACD"
+          ],
+          "widen": true
+        }
+      ]
+    }
+  },
+  "summary": {
+    "base": {
+      "cpu": {
+        "us_per_ten_starts": {
+          "wide": {
+            "median": 976.5625,
+            "q1": 549.31640625,
+            "q3": 1342.7734375
+          },
+          "certificate": {
+            "median": 1281.73828125,
+            "q1": 1098.6328125,
+            "q3": 1831.0546875
+          },
+          "memo": {
+            "median": 1220.703125,
+            "q1": 854.4921875,
+            "q3": 1647.94921875
+          }
+        },
+        "memo_vs": {
+          "wide": {
+            "ratio": {
+              "median": 1.4285714285714286,
+              "q1": 1.0,
+              "q3": 1.94
+            },
+            "extra_us_per_ten_starts": {
+              "median": 366.2109375,
+              "q1": 0.0,
+              "q3": 885.009765625
+            }
+          },
+          "certificate": {
+            "ratio": {
+              "median": 0.9090909090909091,
+              "q1": 0.7083333333333333,
+              "q3": 1.3452380952380953
+            },
+            "extra_us_per_ten_starts": {
+              "median": -122.0703125,
+              "q1": -396.728515625,
+              "q3": 427.24609375
+            }
+          }
+        }
+      },
+      "wall": {
+        "us_per_ten_starts": {
+          "wide": {
+            "median": 1743.615625,
+            "q1": 1466.3566406250002,
+            "q3": 2105.3892578125
+          },
+          "certificate": {
+            "median": 2628.425390625,
+            "q1": 2506.8181640625,
+            "q3": 3462.794921875
+          },
+          "memo": {
+            "median": 2595.513671875,
+            "q1": 2257.1720703125,
+            "q3": 3225.56484375
+          }
+        },
+        "memo_vs": {
+          "wide": {
+            "ratio": {
+              "median": 1.4975945727000468,
+              "q1": 1.391219488299869,
+              "q3": 1.622868550079399
+            },
+            "extra_us_per_ten_starts": {
+              "median": 867.6136718749999,
+              "q1": 672.5544921874999,
+              "q3": 1115.1271484375
+            }
+          },
+          "certificate": {
+            "ratio": {
+              "median": 0.9661109667010823,
+              "q1": 0.8831803157110449,
+              "q3": 1.0263672996674713
+            },
+            "extra_us_per_ten_starts": {
+              "median": -127.21601562499973,
+              "q1": -278.6011718750001,
+              "q3": 72.11582031250009
+            }
+          }
+        }
+      }
+    },
+    "db8": {
+      "cpu": {
+        "us_per_ten_starts": {
+          "wide": {
+            "median": 854.4921875,
+            "q1": 671.38671875,
+            "q3": 976.5625
+          },
+          "certificate": {
+            "median": 1281.73828125,
+            "q1": 1220.703125,
+            "q3": 2014.16015625
+          },
+          "memo": {
+            "median": 1037.59765625,
+            "q1": 854.4921875,
+            "q3": 1647.94921875
+          }
+        },
+        "memo_vs": {
+          "wide": {
+            "ratio": {
+              "median": 1.25,
+              "q1": 0.9615384615384616,
+              "q3": 1.5833333333333335
+            },
+            "extra_us_per_ten_starts": {
+              "median": 183.10546875,
+              "q1": -61.03515625,
+              "q3": 549.31640625
+            }
+          },
+          "certificate": {
+            "ratio": {
+              "median": 0.6956521739130435,
+              "q1": 0.5941176470588235,
+              "q3": 0.9619047619047619
+            },
+            "extra_us_per_ten_starts": {
+              "median": -427.24609375,
+              "q1": -640.869140625,
+              "q3": 0.0
+            }
+          }
+        }
+      },
+      "wall": {
+        "us_per_ten_starts": {
+          "wide": {
+            "median": 1618.9125,
+            "q1": 1467.6,
+            "q3": 1910.153515625
+          },
+          "certificate": {
+            "median": 2662.705078125,
+            "q1": 2498.716796875,
+            "q3": 3239.9482421875
+          },
+          "memo": {
+            "median": 2408.481640625,
+            "q1": 2247.6373046874996,
+            "q3": 3222.507421875
+          }
+        },
+        "memo_vs": {
+          "wide": {
+            "ratio": {
+              "median": 1.5360891067254279,
+              "q1": 1.4653879980521278,
+              "q3": 1.6687990822690035
+            },
+            "extra_us_per_ten_starts": {
+              "median": 816.893359375,
+              "q1": 745.8234374999998,
+              "q3": 1115.5203124999998
+            }
+          },
+          "certificate": {
+            "ratio": {
+              "median": 0.8959843171997556,
+              "q1": 0.8343348443316287,
+              "q3": 1.0082880268218735
+            },
+            "extra_us_per_ten_starts": {
+              "median": -325.4945312499999,
+              "q1": -444.5978515625002,
+              "q3": 26.195507812499727
+            }
+          }
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "round": 1,
+      "schedule": [
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "memo": {
+            "cpu": 140625000,
+            "wall": 524413900
+          },
+          "wide": {
+            "cpu": 421875000,
+            "wall": 370619900
+          },
+          "certificate": {
+            "cpu": 421875000,
+            "wall": 609117800
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 218750000,
+            "wall": 371491600
+          },
+          "memo": {
+            "cpu": 265625000,
+            "wall": 570644200
+          },
+          "certificate": {
+            "cpu": 328125000,
+            "wall": 578038400
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "schedule": [
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "memo"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 328125000,
+            "wall": 644435100
+          },
+          "wide": {
+            "cpu": 281250000,
+            "wall": 483701000
+          },
+          "memo": {
+            "cpu": 281250000,
+            "wall": 664451500
+          }
+        },
+        "db8": {
+          "memo": {
+            "cpu": 234375000,
+            "wall": 594256900
+          },
+          "certificate": {
+            "cpu": 328125000,
+            "wall": 629542000
+          },
+          "wide": {
+            "cpu": 234375000,
+            "wall": 393941600
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "schedule": [
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "memo": {
+            "cpu": 218750000,
+            "wall": 602826500
+          },
+          "wide": {
+            "cpu": 109375000,
+            "wall": 336876900
+          },
+          "certificate": {
+            "cpu": 328125000,
+            "wall": 609574300
+          }
+        },
+        "db8": {
+          "memo": {
+            "cpu": 312500000,
+            "wall": 553383000
+          },
+          "wide": {
+            "cpu": 187500000,
+            "wall": 379063200
+          },
+          "certificate": {
+            "cpu": 484375000,
+            "wall": 673123100
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "schedule": [
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "memo": {
+            "cpu": 78125000,
+            "wall": 617063300
+          },
+          "certificate": {
+            "cpu": 312500000,
+            "wall": 672876900
+          },
+          "wide": {
+            "cpu": 78125000,
+            "wall": 380154700
+          }
+        },
+        "db8": {
+          "memo": {
+            "cpu": 609375000,
+            "wall": 823337300
+          },
+          "wide": {
+            "cpu": 234375000,
+            "wall": 414441600
+          },
+          "certificate": {
+            "cpu": 312500000,
+            "wall": 681652500
+          }
+        }
+      }
+    },
+    {
+      "round": 5,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "memo"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 515625000,
+            "wall": 780046600
+          },
+          "wide": {
+            "cpu": 343750000,
+            "wall": 640133800
+          },
+          "memo": {
+            "cpu": 421875000,
+            "wall": 796953500
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 218750000,
+            "wall": 478732700
+          },
+          "certificate": {
+            "cpu": 578125000,
+            "wall": 845206200
+          },
+          "memo": {
+            "cpu": 187500000,
+            "wall": 757291500
+          }
+        }
+      }
+    },
+    {
+      "round": 6,
+      "schedule": [
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 343750000,
+            "wall": 583208400
+          },
+          "certificate": {
+            "cpu": 781250000,
+            "wall": 918358200
+          },
+          "memo": {
+            "cpu": 906250000,
+            "wall": 904820500
+          }
+        },
+        "db8": {
+          "memo": {
+            "cpu": 562500000,
+            "wall": 876465300
+          },
+          "certificate": {
+            "cpu": 390625000,
+            "wall": 813647300
+          },
+          "wide": {
+            "cpu": 609375000,
+            "wall": 643385800
+          }
+        }
+      }
+    },
+    {
+      "round": 7,
+      "schedule": [
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "memo": {
+            "cpu": 734375000,
+            "wall": 928430900
+          },
+          "certificate": {
+            "cpu": 375000000,
+            "wall": 960998200
+          },
+          "wide": {
+            "cpu": 390625000,
+            "wall": 623435400
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 796875000,
+            "wall": 1033469000
+          },
+          "wide": {
+            "cpu": 406250000,
+            "wall": 561957400
+          },
+          "memo": {
+            "cpu": 296875000,
+            "wall": 826586500
+          }
+        }
+      }
+    },
+    {
+      "round": 8,
+      "schedule": [
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "memo": {
+            "cpu": 406250000,
+            "wall": 854535700
+          },
+          "wide": {
+            "cpu": 78125000,
+            "wall": 466189400
+          },
+          "certificate": {
+            "cpu": 265625000,
+            "wall": 802709300
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 93750000,
+            "wall": 490438100
+          },
+          "certificate": {
+            "cpu": 625000000,
+            "wall": 993510600
+          },
+          "memo": {
+            "cpu": 375000000,
+            "wall": 885877400
+          }
+        }
+      }
+    },
+    {
+      "round": 9,
+      "schedule": [
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "base",
+          "memo"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 250000000,
+            "wall": 494750900
+          },
+          "certificate": {
+            "cpu": 656250000,
+            "wall": 854592800
+          },
+          "memo": {
+            "cpu": 890625000,
+            "wall": 958274500
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 234375000,
+            "wall": 487560500
+          },
+          "memo": {
+            "cpu": 234375000,
+            "wall": 616571300
+          },
+          "certificate": {
+            "cpu": 312500000,
+            "wall": 743201000
+          }
+        }
+      }
+    },
+    {
+      "round": 10,
+      "schedule": [
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 531250000,
+            "wall": 619129500
+          },
+          "certificate": {
+            "cpu": 1000000000,
+            "wall": 1255154900
+          },
+          "memo": {
+            "cpu": 421875000,
+            "wall": 796767500
+          }
+        },
+        "db8": {
+          "memo": {
+            "cpu": 609375000,
+            "wall": 926696000
+          },
+          "certificate": {
+            "cpu": 546875000,
+            "wall": 900257300
+          },
+          "wide": {
+            "cpu": 93750000,
+            "wall": 508892600
+          }
+        }
+      }
+    },
+    {
+      "round": 11,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 281250000,
+            "wall": 924350700
+          },
+          "wide": {
+            "cpu": 156250000,
+            "wall": 407846300
+          },
+          "memo": {
+            "cpu": 281250000,
+            "wall": 574556200
+          }
+        },
+        "db8": {
+          "memo": {
+            "cpu": 140625000,
+            "wall": 695992200
+          },
+          "certificate": {
+            "cpu": 296875000,
+            "wall": 675185900
+          },
+          "wide": {
+            "cpu": 265625000,
+            "wall": 403404600
+          }
+        }
+      }
+    },
+    {
+      "round": 12,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "memo"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 156250000,
+            "wall": 665885500
+          },
+          "wide": {
+            "cpu": 234375000,
+            "wall": 415884900
+          },
+          "memo": {
+            "cpu": 218750000,
+            "wall": 559467300
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 312500000,
+            "wall": 453044000
+          },
+          "certificate": {
+            "cpu": 234375000,
+            "wall": 628693800
+          },
+          "memo": {
+            "cpu": 468750000,
+            "wall": 600785500
+          }
+        }
+      }
+    },
+    {
+      "round": 13,
+      "schedule": [
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "memo"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "memo": {
+            "cpu": 375000000,
+            "wall": 668474700
+          },
+          "wide": {
+            "cpu": 265625000,
+            "wall": 446365600
+          },
+          "certificate": {
+            "cpu": 281250000,
+            "wall": 647924800
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 359375000,
+            "wall": 691428900
+          },
+          "wide": {
+            "cpu": 187500000,
+            "wall": 372348000
+          },
+          "memo": {
+            "cpu": 250000000,
+            "wall": 580146100
+          }
+        }
+      }
+    },
+    {
+      "round": 14,
+      "schedule": [
+        [
+          "base",
+          "memo"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "memo": {
+            "cpu": 312500000,
+            "wall": 581115900
+          },
+          "wide": {
+            "cpu": 218750000,
+            "wall": 358150400
+          },
+          "certificate": {
+            "cpu": 343750000,
+            "wall": 639055800
+          }
+        },
+        "db8": {
+          "memo": {
+            "cpu": 203125000,
+            "wall": 529002200
+          },
+          "certificate": {
+            "cpu": 312500000,
+            "wall": 645353500
+          },
+          "wide": {
+            "cpu": 156250000,
+            "wall": 346293200
+          }
+        }
+      }
+    },
+    {
+      "round": 15,
+      "schedule": [
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "memo"
+        ],
+        [
+          "base",
+          "memo"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 125000000,
+            "wall": 355314200
+          },
+          "certificate": {
+            "cpu": 250000000,
+            "wall": 590673000
+          },
+          "memo": {
+            "cpu": 187500000,
+            "wall": 534807500
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 265625000,
+            "wall": 633989500
+          },
+          "wide": {
+            "cpu": 125000000,
+            "wall": 341538200
+          },
+          "memo": {
+            "cpu": 156250000,
+            "wall": 550662900
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+Druga revizija paterna za pet gradova
+Ogled od 8. decembra 2026.
+
+Na osnovu četiri prethodna događaja i oba ishoda primene, nativni ZTES i svih pet svežih LLM poziva izabrali su istu izmenu. Za grad sa najmanjom vremenskom rezervom predlažu zamenu udesno samo kada je rezerva pozitivna i cena ulazne grane veća od cene izlazne. U svim ostalim slučajevima predlažu zamenu ulevo. P1 je neposredni roditelj koji je birao udesno kad je ulazna grana skuplja. P2 označava predloženu reviziju.
+
+Informacija dostupna pre odluke
+
+Na EBCAD i CADBE troškovi ulazne i izlazne grane iznose 9 i 4. Raspoloživa vremenska rezerva je 5 na EBCAD i 0 na CADBE. Na prvoj turi P2 zadržava dobru odluku P1 i skraćuje put sa 32 na 22. Na drugoj menja smer, daje CABDE dužine 27 i ispravlja propušteno skraćenje od 5. Oba izvora dobila su cele podatke o pokušajima u oba smera, uz četiri ranija događaja. Pet zasebnih sesija modela gpt-6.2-sol dobilo je isti paket bez sugestije, bez istorije razgovora i bez rezultata na novim turama. Svih pet predloga navodi svih šest događaja.
+
+U prethodnom jeziku pravilo je moglo da poredi samo dva polja. Za ovaj ogled svim trima poljima unapred je omogućeno poređenje s nulom, a svaka dva različita testa mogla su se spojiti operatorom I ili ILI. Nijedno polje ili kombinacija nisu bili posebno preporučeni. U proširenom jeziku postoje 83 tela. Sa starim četvorodogađajnim zapisom i istim redom razrešavanja jednakih rezultata deterministička sinteza i dalje izabira P1, uz četiri pravila sa maksimalnim zbirom 36. Sa šest događaja P2 postaje jedini maksimizator, sa 51. Najveći zbir u prethodnom jeziku, kao i u proširenom jeziku kad pravilo nema pristup rezervi, ostaje 46. To pripisuje izbor vremenske rezerve izmenjenom iskustvu za ovaj deterministički postupak unutar datog jezika. Unutrašnji postupak pojedinačnog LLM poziva nije dostupan iz njegovog odgovora.
+
+Rezultati sa po jednim pokušajem zamene po pravilu i turi
+
+Skup                                  Ture     Skraćenje P1   Skraćenje P2    Bolji / isto / lošiji P2
+Razvoj T1–T4, U1–U2                      6              46             51             1 /  5 / 0
+Ranija validacija W1, W2                 2              10             10             0 /  2 / 0
+Nova validacija                         10              51             51             0 / 10 / 0
+Izdvojeni test                          30              56             61             1 / 29 / 0
+Sve preostale ture (validacija + test)  40             107            112             1 / 39 / 0
+Test bez ijednog ranije prikazanog
+  niza gradova                          27              46             51             1 / 26 / 0
+
+Svih 120 permutacija je pregledano. Rokove zadovoljava 75. U 27 grad sa najmanjom rezervom stoji na kraju ili početku reda. Na njima po izvornom opsegu oba pravila zadržavaju turu bez pokušaja. Od 48 dopustivih sa unutrašnjim gradom osam su ranije korišćene početne ture. Od preostalih 40, deset je izabrano za validaciju po zamrznutom redosledu zasnovanom na SHA-256 oznake i niza gradova; ostalih 30 služi za odvojeni test. Konačni zbir dužina na svih 40 polazi od 1 227, sa P1 pada na 1 120, sa P2 na 1 115. U testu su tri niza ranije bila vidljiva kao pokušane ili rezultujuće ture; izvlačenjem ta tri slučaja dobitak P2 ostaje +5.
+
+Promenjena odluka, ostvareni ishod i aktivacija
+
+U samo tri od 40 novih polaznih stanja P2 menja smer u odnosu na P1. U sva tri slučaja rezerva je nula, P1 pokušava udesno i krši rok, a levi potez P2 zadovoljava rokove. Na validacionoj EADBC i testnoj DAEBC nastala tura iste je dužine, pa izvršilac zadržava polaznu. Na testnoj DACBE, gde su cene grana 5 i 4, P2 menja mesta B i C i dobija DABCE dužine 27 umesto 32. Među preostalih 40 broj pokušaja koji krše rok pada sa 8 na 5, a broj prihvaćenih skraćenja raste sa 14 na 15.
+
+Kriterijum aktivacije zamrznut pre poziva traži strogo veći zbir skraćenja od P1 i na razvoju i na novoj validaciji. Validacioni rezultat je 51 prema 51. Zato u svim slučajevima ostaje aktivan P1. Njegov ostvarivi zbir skraćenja na izdvojenom testu je 56. Broj 61 označava zasebnu proveru predloženog P2 na istim turama, bez povratnog uticaja na aktivaciju. Smanjenje broja nedopustivih pokušaja je dodatni opis ponašanja. Objavljeni kriterijum bira prema skraćenju. Podaci pokrivaju celu preostalu populaciju ove instance u datom opsegu; pet modelskih ponavljanja pripada istom slučaju.
+
+Poreklo i trošak
+
+Nativni ZTES ponovo je proverio šest parova ishoda, rekonstruisao paket, ocenio svih 83 tela i reprodukovao svih 15 događaja. Nativni deo obuhvata sintezu. Zasebni fiksni ocenjivač primenjuje uslove aktivacije i proverava preostale ture. Pet modelskih poziva je izvršeno preko postojeće ChatGPT prijave sa nivoom rezonovanja low. Servis je za pet poziva ukupno prijavio 43 640 ulaznih (od toga 11 136 keširanih) i 629 izlaznih tokena. Medijana trajanja procesa je 6,328 sekundi. Svaki predlagač ima jedno mesto za predlog po pokušaju i jedan potez po turi. Pozivi nisu imali pristup ocenjivaču ili dodatnim pokušajima. Trošak sinteze nije normiran brojem tokena ili jedinica procesorskog rada između izvora.
+
+Ponovljiva provera
+
+U direktorijumu five-city-revision raspakovanog paketa:
+  python -B verify_calls.py
+  python -B native.py --output-dir ponovljeni-ztes
+  python -B evaluate.py --output ponovljeni-rezultati.json
+
+Prva komanda proverava integritet zamrznutih datoteka, jedinstvenost sesija i izvorne odgovore. Druga ponavlja nativnu sintezu sa priloženim kernelom. Treća iznova ocenjuje predloge i sve ture koristeći sačuvane odgovore, bez poziva modelu. Pune odluke, uključujući neprihvaćene pokušaje, nalaze se u results.json. TURE.txt daje pregled svih 40 novih polaznih stanja.

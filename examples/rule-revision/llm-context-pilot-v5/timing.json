@@ -1,0 +1,1104 @@
+{
+  "method": "fixed-12 complete 10-start batch; fresh gated witnesses checked once, original v4 certificate called on six distinct choices, all negative checks included. Common K1 inputs and SHA priority sequences provided. Includes rule selection, compatibility filtering, 120 feasibility/length checks, incumbent updates. Excludes packet/priority preparation, imports, archive I/O and tracing.",
+  "matrix_labels": [
+    "base",
+    "db8"
+  ],
+  "rounds": 15,
+  "batches_per_cell": 256,
+  "warmup_batches_per_cell": 12,
+  "seed": 20261208,
+  "python": "3.12.16",
+  "platform": "Windows 11",
+  "architecture": "AMD64",
+  "gc_disabled_in_all_arms": true,
+  "clock_resolution_seconds": {
+    "cpu": 1e-07,
+    "wall": 1e-07
+  },
+  "fixed_hash_order_mean_length_for_verification": {
+    "base": {
+      "narrow": 12.4,
+      "wide": 9.2,
+      "certificate": 9.2
+    },
+    "db8": {
+      "narrow": 12.4,
+      "wide": 9.2,
+      "certificate": 9.2
+    }
+  },
+  "summary": {
+    "base": {
+      "cpu": {
+        "us_per_ten_starts": {
+          "narrow": {
+            "median": 1159.66796875,
+            "q1": 854.4921875,
+            "q3": 1647.94921875
+          },
+          "wide": {
+            "median": 854.4921875,
+            "q1": 579.833984375,
+            "q3": 1403.80859375
+          },
+          "certificate": {
+            "median": 1220.703125,
+            "q1": 915.52734375,
+            "q3": 1708.984375
+          }
+        },
+        "certificate_vs_baseline": {
+          "narrow": {
+            "ratio": {
+              "median": 1.12,
+              "q1": 0.7513061650992685,
+              "q3": 1.5491228070175438
+            },
+            "extra_us_per_ten_starts": {
+              "median": 183.10546875,
+              "q1": -335.693359375,
+              "q3": 549.31640625
+            }
+          },
+          "wide": {
+            "ratio": {
+              "median": 1.7037037037037037,
+              "q1": 0.9449404761904762,
+              "q3": 2.0928571428571425
+            },
+            "extra_us_per_ten_starts": {
+              "median": 488.28125,
+              "q1": -61.03515625,
+              "q3": 762.939453125
+            }
+          }
+        }
+      },
+      "wall": {
+        "us_per_ten_starts": {
+          "narrow": {
+            "median": 1823.336328125,
+            "q1": 1417.52890625,
+            "q3": 2019.446875
+          },
+          "wide": {
+            "median": 1579.952734375,
+            "q1": 1434.269921875,
+            "q3": 1728.4734375
+          },
+          "certificate": {
+            "median": 2471.337109375,
+            "q1": 2240.6482421875,
+            "q3": 2972.4533203125
+          }
+        },
+        "certificate_vs_baseline": {
+          "narrow": {
+            "ratio": {
+              "median": 1.6000112605119439,
+              "q1": 1.3568758840618622,
+              "q3": 1.7331197895755126
+            },
+            "extra_us_per_ten_starts": {
+              "median": 896.684375,
+              "q1": 733.06875,
+              "q3": 1081.7416015625001
+            }
+          },
+          "wide": {
+            "ratio": {
+              "median": 1.665454669193705,
+              "q1": 1.402220078753595,
+              "q3": 1.9396565361923899
+            },
+            "extra_us_per_ten_starts": {
+              "median": 1084.7433593750002,
+              "q1": 701.6484375000001,
+              "q3": 1346.2060546875
+            }
+          }
+        }
+      }
+    },
+    "db8": {
+      "cpu": {
+        "us_per_ten_starts": {
+          "narrow": {
+            "median": 671.38671875,
+            "q1": 518.798828125,
+            "q3": 854.4921875
+          },
+          "wide": {
+            "median": 915.52734375,
+            "q1": 610.3515625,
+            "q3": 1220.703125
+          },
+          "certificate": {
+            "median": 1586.9140625,
+            "q1": 1251.220703125,
+            "q3": 2075.1953125
+          }
+        },
+        "certificate_vs_baseline": {
+          "narrow": {
+            "ratio": {
+              "median": 2.4444444444444446,
+              "q1": 1.5844155844155843,
+              "q3": 5.35
+            },
+            "extra_us_per_ten_starts": {
+              "median": 793.45703125,
+              "q1": 518.798828125,
+              "q3": 1434.326171875
+            }
+          },
+          "wide": {
+            "ratio": {
+              "median": 1.8333333333333333,
+              "q1": 1.3916666666666666,
+              "q3": 2.694736842105263
+            },
+            "extra_us_per_ten_starts": {
+              "median": 671.38671875,
+              "q1": 488.28125,
+              "q3": 1159.66796875
+            }
+          }
+        }
+      },
+      "wall": {
+        "us_per_ten_starts": {
+          "narrow": {
+            "median": 1552.04296875,
+            "q1": 1404.8724609375,
+            "q3": 1698.5146484375
+          },
+          "wide": {
+            "median": 1576.52109375,
+            "q1": 1377.8857421875,
+            "q3": 1722.2330078125
+          },
+          "certificate": {
+            "median": 2728.781640625,
+            "q1": 2383.390625,
+            "q3": 2935.7052734375
+          }
+        },
+        "certificate_vs_baseline": {
+          "narrow": {
+            "ratio": {
+              "median": 1.664423363642209,
+              "q1": 1.4894673905789975,
+              "q3": 1.8388026216025235
+            },
+            "extra_us_per_ten_starts": {
+              "median": 1185.755078125,
+              "q1": 824.8939453124999,
+              "q3": 1340.9664062499999
+            }
+          },
+          "wide": {
+            "ratio": {
+              "median": 1.6020485794293684,
+              "q1": 1.5683792535342138,
+              "q3": 1.9952957985807802
+            },
+            "extra_us_per_ten_starts": {
+              "median": 1029.7429687499998,
+              "q1": 874.44765625,
+              "q3": 1451.796484375
+            }
+          }
+        }
+      }
+    }
+  },
+  "samples": [
+    {
+      "round": 1,
+      "schedule": [
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 718750000,
+            "wall": 1039619300
+          },
+          "narrow": {
+            "cpu": 515625000,
+            "wall": 522314100
+          },
+          "wide": {
+            "cpu": 421875000,
+            "wall": 496741800
+          }
+        },
+        "db8": {
+          "narrow": {
+            "cpu": 140625000,
+            "wall": 350294600
+          },
+          "certificate": {
+            "cpu": 796875000,
+            "wall": 1034311800
+          },
+          "wide": {
+            "cpu": 312500000,
+            "wall": 480635200
+          }
+        }
+      }
+    },
+    {
+      "round": 2,
+      "schedule": [
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 312500000,
+            "wall": 439642500
+          },
+          "narrow": {
+            "cpu": 218750000,
+            "wall": 488432500
+          },
+          "certificate": {
+            "cpu": 562500000,
+            "wall": 781497500
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 578125000,
+            "wall": 885272500
+          },
+          "wide": {
+            "cpu": 468750000,
+            "wall": 552587800
+          },
+          "narrow": {
+            "cpu": 437500000,
+            "wall": 531879400
+          }
+        }
+      }
+    },
+    {
+      "round": 3,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "db8",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 187500000,
+            "wall": 594678800
+          },
+          "narrow": {
+            "cpu": 312500000,
+            "wall": 367132900
+          },
+          "wide": {
+            "cpu": 218750000,
+            "wall": 441595200
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 421875000,
+            "wall": 717439000
+          },
+          "narrow": {
+            "cpu": 171875000,
+            "wall": 408650200
+          },
+          "wide": {
+            "cpu": 109375000,
+            "wall": 344621200
+          }
+        }
+      }
+    },
+    {
+      "round": 4,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "narrow"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 406250000,
+            "wall": 623931900
+          },
+          "wide": {
+            "cpu": 390625000,
+            "wall": 443383200
+          },
+          "narrow": {
+            "cpu": 453125000,
+            "wall": 534996600
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 484375000,
+            "wall": 701570700
+          },
+          "narrow": {
+            "cpu": 78125000,
+            "wall": 397323000
+          },
+          "wide": {
+            "cpu": 312500000,
+            "wall": 437956500
+          }
+        }
+      }
+    },
+    {
+      "round": 5,
+      "schedule": [
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 156250000,
+            "wall": 404467900
+          },
+          "narrow": {
+            "cpu": 125000000,
+            "wall": 335584800
+          },
+          "certificate": {
+            "cpu": 296875000,
+            "wall": 565136000
+          }
+        },
+        "db8": {
+          "narrow": {
+            "cpu": 171875000,
+            "wall": 363538900
+          },
+          "wide": {
+            "cpu": 234375000,
+            "wall": 367359500
+          },
+          "certificate": {
+            "cpu": 250000000,
+            "wall": 573652600
+          }
+        }
+      }
+    },
+    {
+      "round": 6,
+      "schedule": [
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "narrow"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "narrow": {
+            "cpu": 453125000,
+            "wall": 472475600
+          },
+          "wide": {
+            "cpu": 109375000,
+            "wall": 385859800
+          },
+          "certificate": {
+            "cpu": 250000000,
+            "wall": 733262300
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 265625000,
+            "wall": 645405900
+          },
+          "wide": {
+            "cpu": 343750000,
+            "wall": 403589400
+          },
+          "narrow": {
+            "cpu": 140625000,
+            "wall": 433173900
+          }
+        }
+      }
+    },
+    {
+      "round": 7,
+      "schedule": [
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "narrow"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 234375000,
+            "wall": 575201300
+          },
+          "wide": {
+            "cpu": 250000000,
+            "wall": 359977400
+          },
+          "narrow": {
+            "cpu": 125000000,
+            "wall": 371888000
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 140625000,
+            "wall": 379419500
+          },
+          "narrow": {
+            "cpu": 78125000,
+            "wall": 355755800
+          },
+          "certificate": {
+            "cpu": 406250000,
+            "wall": 593131800
+          }
+        }
+      }
+    },
+    {
+      "round": 8,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 343750000,
+            "wall": 530968400
+          },
+          "narrow": {
+            "cpu": 234375000,
+            "wall": 718006200
+          },
+          "wide": {
+            "cpu": 218750000,
+            "wall": 390024000
+          }
+        },
+        "db8": {
+          "narrow": {
+            "cpu": 250000000,
+            "wall": 436465600
+          },
+          "wide": {
+            "cpu": 156250000,
+            "wall": 415887300
+          },
+          "certificate": {
+            "cpu": 296875000,
+            "wall": 649892200
+          }
+        }
+      }
+    },
+    {
+      "round": 9,
+      "schedule": [
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "narrow": {
+            "cpu": 156250000,
+            "wall": 323370900
+          },
+          "wide": {
+            "cpu": 46875000,
+            "wall": 288163500
+          },
+          "certificate": {
+            "cpu": 171875000,
+            "wall": 572010600
+          }
+        },
+        "db8": {
+          "narrow": {
+            "cpu": 140625000,
+            "wall": 381453300
+          },
+          "certificate": {
+            "cpu": 343750000,
+            "wall": 567806400
+          },
+          "wide": {
+            "cpu": 187500000,
+            "wall": 360856300
+          }
+        }
+      }
+    },
+    {
+      "round": 10,
+      "schedule": [
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "narrow"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "narrow": {
+            "cpu": 515625000,
+            "wall": 511642700
+          },
+          "wide": {
+            "cpu": 328125000,
+            "wall": 417300100
+          },
+          "certificate": {
+            "cpu": 312500000,
+            "wall": 694994400
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 796875000,
+            "wall": 771892200
+          },
+          "wide": {
+            "cpu": 453125000,
+            "wall": 456911400
+          },
+          "narrow": {
+            "cpu": 125000000,
+            "wall": 349930000
+          }
+        }
+      }
+    },
+    {
+      "round": 11,
+      "schedule": [
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "narrow"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 125000000,
+            "wall": 330117000
+          },
+          "narrow": {
+            "cpu": 218750000,
+            "wall": 334372400
+          },
+          "certificate": {
+            "cpu": 234375000,
+            "wall": 567543700
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 406250000,
+            "wall": 570319300
+          },
+          "wide": {
+            "cpu": 156250000,
+            "wall": 332341000
+          },
+          "narrow": {
+            "cpu": 203125000,
+            "wall": 440776900
+          }
+        }
+      }
+    },
+    {
+      "round": 12,
+      "schedule": [
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "wide": {
+            "cpu": 437500000,
+            "wall": 453967000
+          },
+          "narrow": {
+            "cpu": 250000000,
+            "wall": 466774100
+          },
+          "certificate": {
+            "cpu": 78125000,
+            "wall": 632662300
+          }
+        },
+        "db8": {
+          "narrow": {
+            "cpu": 218750000,
+            "wall": 424892300
+          },
+          "wide": {
+            "cpu": 281250000,
+            "wall": 443826800
+          },
+          "certificate": {
+            "cpu": 218750000,
+            "wall": 627164200
+          }
+        }
+      }
+    },
+    {
+      "round": 13,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 437500000,
+            "wall": 808692900
+          },
+          "narrow": {
+            "cpu": 390625000,
+            "wall": 452340300
+          },
+          "wide": {
+            "cpu": 546875000,
+            "wall": 492380700
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 296875000,
+            "wall": 419568600
+          },
+          "narrow": {
+            "cpu": 265625000,
+            "wall": 497307700
+          },
+          "certificate": {
+            "cpu": 828125000,
+            "wall": 800861000
+          }
+        }
+      }
+    },
+    {
+      "round": 14,
+      "schedule": [
+        [
+          "base",
+          "certificate"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "narrow"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "certificate": {
+            "cpu": 437500000,
+            "wall": 740398600
+          },
+          "narrow": {
+            "cpu": 390625000,
+            "wall": 548419100
+          },
+          "wide": {
+            "cpu": 156250000,
+            "wall": 374131500
+          }
+        },
+        "db8": {
+          "certificate": {
+            "cpu": 343750000,
+            "wall": 731188900
+          },
+          "wide": {
+            "cpu": 62500000,
+            "wall": 335075400
+          },
+          "narrow": {
+            "cpu": 62500000,
+            "wall": 353250000
+          }
+        }
+      }
+    },
+    {
+      "round": 15,
+      "schedule": [
+        [
+          "base",
+          "narrow"
+        ],
+        [
+          "db8",
+          "wide"
+        ],
+        [
+          "db8",
+          "narrow"
+        ],
+        [
+          "base",
+          "wide"
+        ],
+        [
+          "db8",
+          "certificate"
+        ],
+        [
+          "base",
+          "certificate"
+        ]
+      ],
+      "total_ns": {
+        "base": {
+          "narrow": {
+            "cpu": 296875000,
+            "wall": 358641900
+          },
+          "wide": {
+            "cpu": 140625000,
+            "wall": 360214700
+          },
+          "certificate": {
+            "cpu": 484375000,
+            "wall": 811480800
+          }
+        },
+        "db8": {
+          "wide": {
+            "cpu": 218750000,
+            "wall": 328066100
+          },
+          "narrow": {
+            "cpu": 218750000,
+            "wall": 365386400
+          },
+          "certificate": {
+            "cpu": 375000000,
+            "wall": 698568100
+          }
+        }
+      }
+    }
+  ]
+}

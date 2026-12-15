@@ -1,0 +1,45 @@
+{
+  "id": "b01-history",
+  "arm": "history",
+  "block": 1,
+  "utc_start": "2026-12-08T15:44:05.775970+00:00",
+  "prompt_sha256": "0e29609ce57f47f45dd54928951097f90bdd5cf05cdf8e9628dee22299035a8c",
+  "prompt_bytes": 6610,
+  "attempt": 1,
+  "cli": "codex exec",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "exit_code": 0,
+  "event_types": [
+    "thread.started",
+    "item.completed",
+    "item.completed",
+    "turn.started",
+    "item.completed",
+    "turn.completed"
+  ],
+  "item_types": [
+    "error",
+    "error",
+    "agent_message"
+  ],
+  "thread_ids": [
+    "public-llm-context-pilot-v1-b01-history"
+  ],
+  "usage": [
+    {
+      "input_tokens": 6300,
+      "cached_input_tokens": 2688,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 117,
+      "reasoning_output_tokens": 66
+    }
+  ],
+  "message_count": 1,
+  "error_events": [],
+  "status": "completed",
+  "utc_end": "2026-12-08T15:44:13.088348+00:00",
+  "seconds": 7.312,
+  "audit_note": "Recovered the original completed turn after classifying two CLI startup notifications; no new model call.",
+  "answer_sha256": "6ad991dbf81d7a6243c4193a1760e4709b44b3857e8617c5d47b2d63338625eb"
+}

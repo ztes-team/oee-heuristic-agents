@@ -1,0 +1,3003 @@
+{
+  "population": {
+    "permutations": 120,
+    "feasible": 75,
+    "in_scope": 48,
+    "previous_starts": 8,
+    "remaining": 40,
+    "outside_scope_feasible": 27,
+    "infeasible": 45
+  },
+  "scope": "Internal least-slack anchor on a feasible initial tour; otherwise no proposed swap in this charter.",
+  "split": {
+    "hash_input_prefix_ascii": "ztes-five-city-r2-v1|",
+    "fresh_validation": "First ceil(N/4) of remaining applicable starts sorted by SHA-256",
+    "groups": {
+      "development": [
+        "ABECD",
+        "CBEAD",
+        "ABDCE",
+        "CAEBD",
+        "EBCAD",
+        "CADBE"
+      ],
+      "new_feedback": [
+        "EBCAD",
+        "CADBE"
+      ],
+      "archived_validation": [
+        "ADBCE",
+        "BADCE"
+      ],
+      "fresh_validation": [
+        "ACBDE",
+        "DEABC",
+        "ABCDE",
+        "CDBAE",
+        "CBADE",
+        "AECBD",
+        "ECABD",
+        "EADBC",
+        "CABED",
+        "CBAED"
+      ],
+      "test": [
+        "EACBD",
+        "EBACD",
+        "ACEBD",
+        "ACBED",
+        "BACDE",
+        "CABDE",
+        "CDABE",
+        "CEBAD",
+        "DACBE",
+        "DCABE",
+        "ACDBE",
+        "DCBAE",
+        "ADCBE",
+        "BCADE",
+        "BDACE",
+        "BCAED",
+        "ADEBC",
+        "ECBAD",
+        "EABCD",
+        "BCDAE",
+        "AEDBC",
+        "ABCED",
+        "DAEBC",
+        "DABCE",
+        "BACED",
+        "CEABD",
+        "EDABC",
+        "BEACD",
+        "AEBCD",
+        "CBDAE"
+      ],
+      "all_remaining": [
+        "ACBDE",
+        "DEABC",
+        "ABCDE",
+        "CDBAE",
+        "CBADE",
+        "AECBD",
+        "ECABD",
+        "EADBC",
+        "CABED",
+        "CBAED",
+        "EACBD",
+        "EBACD",
+        "ACEBD",
+        "ACBED",
+        "BACDE",
+        "CABDE",
+        "CDABE",
+        "CEBAD",
+        "DACBE",
+        "DCABE",
+        "ACDBE",
+        "DCBAE",
+        "ADCBE",
+        "BCADE",
+        "BDACE",
+        "BCAED",
+        "ADEBC",
+        "ECBAD",
+        "EABCD",
+        "BCDAE",
+        "AEDBC",
+        "ABCED",
+        "DAEBC",
+        "DABCE",
+        "BACED",
+        "CEABD",
+        "EDABC",
+        "BEACD",
+        "AEBCD",
+        "CBDAE"
+      ],
+      "test_no_visible_tour_string": [
+        "EACBD",
+        "ACEBD",
+        "ACBED",
+        "BACDE",
+        "CDABE",
+        "CEBAD",
+        "DACBE",
+        "DCABE",
+        "ACDBE",
+        "DCBAE",
+        "ADCBE",
+        "BCADE",
+        "BDACE",
+        "BCAED",
+        "ADEBC",
+        "ECBAD",
+        "EABCD",
+        "BCDAE",
+        "AEDBC",
+        "DAEBC",
+        "DABCE",
+        "BACED",
+        "CEABD",
+        "EDABC",
+        "BEACD",
+        "AEBCD",
+        "CBDAE"
+      ]
+    },
+    "before_candidate_or_accepted_tour_strings_visible": [
+      "ABCDE",
+      "ABCED",
+      "ABDCE",
+      "ABDEC",
+      "ABECD",
+      "ABEDC",
+      "CABDE",
+      "CABED",
+      "CADBE",
+      "CADEB",
+      "CAEBD",
+      "CAEDB",
+      "CBAED",
+      "CBEAD",
+      "CBEDA",
+      "EBACD",
+      "EBCAD",
+      "EBCDA"
+    ]
+  },
+  "gate": "Valid rule and strictly greater summed checked decrease than immediate P1 separately on development and fresh validation. Otherwise deploy P1.",
+  "test_scope": "The test excludes both current development and fresh validation. All remaining is descriptive and includes fresh validation. Archived W1/W2 are reported separately.",
+  "units": "One swap selected per eligible state by each policy, no second choice. The evaluator reconstructs both moves for comparisons. Positive net gain is shorter than P1.",
+  "eligible_tours": {
+    "ABCDE": {
+      "id": "ABCDE",
+      "features": {
+        "slack": 22,
+        "incoming": 2,
+        "outgoing": 2
+      },
+      "initial_length": 12,
+      "anchor": "B",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BACDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ACBDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 0
+        }
+      }
+    },
+    "ABCED": {
+      "id": "ABCED",
+      "features": {
+        "slack": 22,
+        "incoming": 2,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BACED",
+          "candidate_length": 42,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCED",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ACBED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABCED",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "ABDCE": {
+      "id": "T3",
+      "features": {
+        "slack": 12,
+        "incoming": 5,
+        "outgoing": 8
+      },
+      "initial_length": 27,
+      "anchor": "C",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ABCDE",
+          "candidate_length": 12,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 15
+        },
+        "RIGHT": {
+          "candidate": "ABDEC",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABDCE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "ABECD": {
+      "id": "T1",
+      "features": {
+        "slack": 12,
+        "incoming": 9,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "C",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ABCED",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ABECD",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ABEDC",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABEDC",
+          "after_length": 22,
+          "gain": 5
+        }
+      }
+    },
+    "ACBDE": {
+      "id": "ACBDE",
+      "features": {
+        "slack": 11,
+        "incoming": 5,
+        "outgoing": 8
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ABCDE",
+          "candidate_length": 12,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCDE",
+          "after_length": 12,
+          "gain": 15
+        },
+        "RIGHT": {
+          "candidate": "ACDBE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ACBDE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "ACBED": {
+      "id": "ACBED",
+      "features": {
+        "slack": 11,
+        "incoming": 5,
+        "outgoing": 4
+      },
+      "initial_length": 32,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ABCED",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ABCED",
+          "after_length": 27,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "ACEBD",
+          "candidate_length": 38,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ACBED",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "ACDBE": {
+      "id": "ACDBE",
+      "features": {
+        "slack": 5,
+        "incoming": 9,
+        "outgoing": 4
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ACBDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ACDBE",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ACDEB",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ACDBE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "ACEBD": {
+      "id": "ACEBD",
+      "features": {
+        "slack": 4,
+        "incoming": 4,
+        "outgoing": 8
+      },
+      "initial_length": 38,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ACBED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ACBED",
+          "after_length": 32,
+          "gain": 6
+        },
+        "RIGHT": {
+          "candidate": "ACEDB",
+          "candidate_length": 41,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "ACEBD",
+          "after_length": 38,
+          "gain": 0
+        }
+      }
+    },
+    "ADBCE": {
+      "id": "W1",
+      "features": {
+        "slack": 11,
+        "incoming": 9,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ABDCE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADBCE",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ADCBE",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ADCBE",
+          "after_length": 22,
+          "gain": 5
+        }
+      }
+    },
+    "ADCBE": {
+      "id": "ADCBE",
+      "features": {
+        "slack": 10,
+        "incoming": 5,
+        "outgoing": 4
+      },
+      "initial_length": 22,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ADBCE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADCBE",
+          "after_length": 22,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ADCEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADCBE",
+          "after_length": 22,
+          "gain": 0
+        }
+      }
+    },
+    "ADEBC": {
+      "id": "ADEBC",
+      "features": {
+        "slack": 14,
+        "incoming": 4,
+        "outgoing": 2
+      },
+      "initial_length": 18,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ADBEC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADEBC",
+          "after_length": 18,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ADECB",
+          "candidate_length": 31,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ADEBC",
+          "after_length": 18,
+          "gain": 0
+        }
+      }
+    },
+    "AEBCD": {
+      "id": "AEBCD",
+      "features": {
+        "slack": 11,
+        "incoming": 4,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ABECD",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "AEBCD",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "AECBD",
+          "candidate_length": 41,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "AEBCD",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "AECBD": {
+      "id": "AECBD",
+      "features": {
+        "slack": 1,
+        "incoming": 5,
+        "outgoing": 8
+      },
+      "initial_length": 41,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "AEBCD",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "AEBCD",
+          "after_length": 27,
+          "gain": 14
+        },
+        "RIGHT": {
+          "candidate": "AECDB",
+          "candidate_length": 40,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "AECBD",
+          "after_length": 41,
+          "gain": 0
+        }
+      }
+    },
+    "AEDBC": {
+      "id": "AEDBC",
+      "features": {
+        "slack": 1,
+        "incoming": 9,
+        "outgoing": 2
+      },
+      "initial_length": 31,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "AEBDC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "AEDBC",
+          "after_length": 31,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "AEDCB",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "AEDBC",
+          "after_length": 31,
+          "gain": 0
+        }
+      }
+    },
+    "BACDE": {
+      "id": "BACDE",
+      "features": {
+        "slack": 8,
+        "incoming": 8,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "C",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BCADE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BACDE",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "BADCE",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BACDE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "BACED": {
+      "id": "BACED",
+      "features": {
+        "slack": 8,
+        "incoming": 8,
+        "outgoing": 8
+      },
+      "initial_length": 42,
+      "anchor": "C",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BCAED",
+          "candidate_length": 41,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BCAED",
+          "after_length": 41,
+          "gain": 1
+        },
+        "RIGHT": {
+          "candidate": "BAECD",
+          "candidate_length": 41,
+          "feasible": false,
+          "violated_windows": [
+            "C"
+          ],
+          "accepted": false,
+          "after": "BACED",
+          "after_length": 42,
+          "gain": 0
+        }
+      }
+    },
+    "BADCE": {
+      "id": "W2",
+      "features": {
+        "slack": 7,
+        "incoming": 5,
+        "outgoing": 8
+      },
+      "initial_length": 32,
+      "anchor": "C",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BACDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BACDE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "BADEC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BADCE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "BCADE": {
+      "id": "BCADE",
+      "features": {
+        "slack": 6,
+        "incoming": 9,
+        "outgoing": 4
+      },
+      "initial_length": 27,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BACDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BCADE",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "BCDAE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BCADE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "BCAED": {
+      "id": "BCAED",
+      "features": {
+        "slack": 6,
+        "incoming": 9,
+        "outgoing": 9
+      },
+      "initial_length": 41,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BACED",
+          "candidate_length": 42,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BCAED",
+          "after_length": 41,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "BCEAD",
+          "candidate_length": 38,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "BCAED",
+          "after_length": 41,
+          "gain": 0
+        }
+      }
+    },
+    "BCDAE": {
+      "id": "BCDAE",
+      "features": {
+        "slack": 9,
+        "incoming": 4,
+        "outgoing": 9
+      },
+      "initial_length": 27,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BCADE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BCDAE",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "BCDEA",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "BCDAE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "BDACE": {
+      "id": "BDACE",
+      "features": {
+        "slack": 1,
+        "incoming": 8,
+        "outgoing": 8
+      },
+      "initial_length": 38,
+      "anchor": "C",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BDCAE",
+          "candidate_length": 41,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "BDACE",
+          "after_length": 38,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "BDAEC",
+          "candidate_length": 42,
+          "feasible": false,
+          "violated_windows": [
+            "C"
+          ],
+          "accepted": false,
+          "after": "BDACE",
+          "after_length": 38,
+          "gain": 0
+        }
+      }
+    },
+    "BEACD": {
+      "id": "BEACD",
+      "features": {
+        "slack": 1,
+        "incoming": 8,
+        "outgoing": 2
+      },
+      "initial_length": 38,
+      "anchor": "C",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "BECAD",
+          "candidate_length": 42,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "BEACD",
+          "after_length": 38,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "BEADC",
+          "candidate_length": 33,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "BEADC",
+          "after_length": 33,
+          "gain": 5
+        }
+      }
+    },
+    "CABDE": {
+      "id": "CABDE",
+      "features": {
+        "slack": 11,
+        "incoming": 2,
+        "outgoing": 8
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CBADE",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CBADE",
+          "after_length": 22,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "CADBE",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CABDE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "CABED": {
+      "id": "CABED",
+      "features": {
+        "slack": 11,
+        "incoming": 2,
+        "outgoing": 4
+      },
+      "initial_length": 32,
+      "anchor": "B",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CBAED",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "CAEBD",
+          "candidate_length": 42,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "CADBE": {
+      "id": "U2",
+      "features": {
+        "slack": 0,
+        "incoming": 9,
+        "outgoing": 4
+      },
+      "initial_length": 32,
+      "anchor": "B",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CABDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABDE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "CADEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CADBE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "CAEBD": {
+      "id": "T4",
+      "features": {
+        "slack": 0,
+        "incoming": 4,
+        "outgoing": 8
+      },
+      "initial_length": 42,
+      "anchor": "B",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CABED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 10
+        },
+        "RIGHT": {
+          "candidate": "CAEDB",
+          "candidate_length": 45,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "CAEBD",
+          "after_length": 42,
+          "gain": 0
+        }
+      }
+    },
+    "CBADE": {
+      "id": "CBADE",
+      "features": {
+        "slack": 11,
+        "incoming": 5,
+        "outgoing": 4
+      },
+      "initial_length": 22,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CABDE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBADE",
+          "after_length": 22,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "CBDAE",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBADE",
+          "after_length": 22,
+          "gain": 0
+        }
+      }
+    },
+    "CBAED": {
+      "id": "CBAED",
+      "features": {
+        "slack": 11,
+        "incoming": 5,
+        "outgoing": 9
+      },
+      "initial_length": 36,
+      "anchor": "A",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CABED",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CABED",
+          "after_length": 32,
+          "gain": 4
+        },
+        "RIGHT": {
+          "candidate": "CBEAD",
+          "candidate_length": 33,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CBEAD",
+          "after_length": 33,
+          "gain": 3
+        }
+      }
+    },
+    "CBDAE": {
+      "id": "CBDAE",
+      "features": {
+        "slack": 4,
+        "incoming": 4,
+        "outgoing": 9
+      },
+      "initial_length": 32,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CBADE",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CBADE",
+          "after_length": 22,
+          "gain": 10
+        },
+        "RIGHT": {
+          "candidate": "CBDEA",
+          "candidate_length": 32,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "CBDAE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "CBEAD": {
+      "id": "T2",
+      "features": {
+        "slack": 4,
+        "incoming": 8,
+        "outgoing": 4
+      },
+      "initial_length": 33,
+      "anchor": "A",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CBAED",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CBEAD",
+          "after_length": 33,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "CBEDA",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CBEDA",
+          "after_length": 27,
+          "gain": 6
+        }
+      }
+    },
+    "CDABE": {
+      "id": "CDABE",
+      "features": {
+        "slack": 14,
+        "incoming": 2,
+        "outgoing": 4
+      },
+      "initial_length": 18,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CDBAE",
+          "candidate_length": 31,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CDABE",
+          "after_length": 18,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "CDAEB",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CDABE",
+          "after_length": 18,
+          "gain": 0
+        }
+      }
+    },
+    "CDBAE": {
+      "id": "CDBAE",
+      "features": {
+        "slack": 5,
+        "incoming": 5,
+        "outgoing": 9
+      },
+      "initial_length": 31,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CDABE",
+          "candidate_length": 18,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CDABE",
+          "after_length": 18,
+          "gain": 13
+        },
+        "RIGHT": {
+          "candidate": "CDBEA",
+          "candidate_length": 32,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "CDBAE",
+          "after_length": 31,
+          "gain": 0
+        }
+      }
+    },
+    "CEABD": {
+      "id": "CEABD",
+      "features": {
+        "slack": 4,
+        "incoming": 2,
+        "outgoing": 8
+      },
+      "initial_length": 38,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CEBAD",
+          "candidate_length": 33,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "CEBAD",
+          "after_length": 33,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "CEADB",
+          "candidate_length": 42,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "CEABD",
+          "after_length": 38,
+          "gain": 0
+        }
+      }
+    },
+    "CEBAD": {
+      "id": "CEBAD",
+      "features": {
+        "slack": 4,
+        "incoming": 5,
+        "outgoing": 4
+      },
+      "initial_length": 33,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "CEABD",
+          "candidate_length": 38,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "CEBAD",
+          "after_length": 33,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "CEBDA",
+          "candidate_length": 33,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "CEBAD",
+          "after_length": 33,
+          "gain": 0
+        }
+      }
+    },
+    "DABCE": {
+      "id": "DABCE",
+      "features": {
+        "slack": 11,
+        "incoming": 2,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "DBACE",
+          "candidate_length": 41,
+          "feasible": false,
+          "violated_windows": [
+            "C"
+          ],
+          "accepted": false,
+          "after": "DABCE",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "DACBE",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "DABCE",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "DACBE": {
+      "id": "DACBE",
+      "features": {
+        "slack": 0,
+        "incoming": 5,
+        "outgoing": 4
+      },
+      "initial_length": 32,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "DABCE",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "DABCE",
+          "after_length": 27,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "DACEB",
+          "candidate_length": 42,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "DACBE",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "DAEBC": {
+      "id": "DAEBC",
+      "features": {
+        "slack": 0,
+        "incoming": 4,
+        "outgoing": 2
+      },
+      "initial_length": 32,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "DABEC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "DAEBC",
+          "after_length": 32,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "DAECB",
+          "candidate_length": 45,
+          "feasible": false,
+          "violated_windows": [
+            "C",
+            "B"
+          ],
+          "accepted": false,
+          "after": "DAEBC",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "DCABE": {
+      "id": "DCABE",
+      "features": {
+        "slack": 1,
+        "incoming": 2,
+        "outgoing": 4
+      },
+      "initial_length": 31,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "DCBAE",
+          "candidate_length": 35,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "DCABE",
+          "after_length": 31,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "DCAEB",
+          "candidate_length": 45,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "DCABE",
+          "after_length": 31,
+          "gain": 0
+        }
+      }
+    },
+    "DCBAE": {
+      "id": "DCBAE",
+      "features": {
+        "slack": 1,
+        "incoming": 5,
+        "outgoing": 9
+      },
+      "initial_length": 35,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "DCABE",
+          "candidate_length": 31,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "DCABE",
+          "after_length": 31,
+          "gain": 4
+        },
+        "RIGHT": {
+          "candidate": "DCBEA",
+          "candidate_length": 36,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "DCBAE",
+          "after_length": 35,
+          "gain": 0
+        }
+      }
+    },
+    "DEABC": {
+      "id": "DEABC",
+      "features": {
+        "slack": 5,
+        "incoming": 2,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "DEBAC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "DEABC",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "DEACB",
+          "candidate_length": 41,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "DEABC",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "EABCD": {
+      "id": "EABCD",
+      "features": {
+        "slack": 11,
+        "incoming": 2,
+        "outgoing": 2
+      },
+      "initial_length": 27,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "EBACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EABCD",
+          "after_length": 27,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "EACBD",
+          "candidate_length": 42,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EABCD",
+          "after_length": 27,
+          "gain": 0
+        }
+      }
+    },
+    "EACBD": {
+      "id": "EACBD",
+      "features": {
+        "slack": 0,
+        "incoming": 5,
+        "outgoing": 8
+      },
+      "initial_length": 42,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "EABCD",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EABCD",
+          "after_length": 27,
+          "gain": 15
+        },
+        "RIGHT": {
+          "candidate": "EACDB",
+          "candidate_length": 41,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "EACBD",
+          "after_length": 42,
+          "gain": 0
+        }
+      }
+    },
+    "EADBC": {
+      "id": "EADBC",
+      "features": {
+        "slack": 0,
+        "incoming": 9,
+        "outgoing": 2
+      },
+      "initial_length": 32,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "EABDC",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EADBC",
+          "after_length": 32,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "EADCB",
+          "candidate_length": 36,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "EADBC",
+          "after_length": 32,
+          "gain": 0
+        }
+      }
+    },
+    "EBACD": {
+      "id": "EBACD",
+      "features": {
+        "slack": 7,
+        "incoming": 8,
+        "outgoing": 2
+      },
+      "initial_length": 32,
+      "anchor": "C",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "EBCAD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EBACD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "EBADC",
+          "candidate_length": 27,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBADC",
+          "after_length": 27,
+          "gain": 5
+        }
+      }
+    },
+    "EBCAD": {
+      "id": "U1",
+      "features": {
+        "slack": 5,
+        "incoming": 9,
+        "outgoing": 4
+      },
+      "initial_length": 32,
+      "anchor": "A",
+      "string_in_visible_evidence": true,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "EBACD",
+          "candidate_length": 32,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "EBCAD",
+          "after_length": 32,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "EBCDA",
+          "candidate_length": 22,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "EBCDA",
+          "after_length": 22,
+          "gain": 10
+        }
+      }
+    },
+    "ECABD": {
+      "id": "ECABD",
+      "features": {
+        "slack": 1,
+        "incoming": 2,
+        "outgoing": 8
+      },
+      "initial_length": 41,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ECBAD",
+          "candidate_length": 36,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": true,
+          "after": "ECBAD",
+          "after_length": 36,
+          "gain": 5
+        },
+        "RIGHT": {
+          "candidate": "ECADB",
+          "candidate_length": 45,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "ECABD",
+          "after_length": 41,
+          "gain": 0
+        }
+      }
+    },
+    "ECBAD": {
+      "id": "ECBAD",
+      "features": {
+        "slack": 1,
+        "incoming": 5,
+        "outgoing": 4
+      },
+      "initial_length": 36,
+      "anchor": "A",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "ECABD",
+          "candidate_length": 41,
+          "feasible": true,
+          "violated_windows": [],
+          "accepted": false,
+          "after": "ECBAD",
+          "after_length": 36,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "ECBDA",
+          "candidate_length": 36,
+          "feasible": false,
+          "violated_windows": [
+            "A"
+          ],
+          "accepted": false,
+          "after": "ECBAD",
+          "after_length": 36,
+          "gain": 0
+        }
+      }
+    },
+    "EDABC": {
+      "id": "EDABC",
+      "features": {
+        "slack": 10,
+        "incoming": 2,
+        "outgoing": 2
+      },
+      "initial_length": 22,
+      "anchor": "B",
+      "string_in_visible_evidence": false,
+      "checked_trials": {
+        "LEFT": {
+          "candidate": "EDBAC",
+          "candidate_length": 36,
+          "feasible": false,
+          "violated_windows": [
+            "C"
+          ],
+          "accepted": false,
+          "after": "EDABC",
+          "after_length": 22,
+          "gain": 0
+        },
+        "RIGHT": {
+          "candidate": "EDACB",
+          "candidate_length": 36,
+          "feasible": false,
+          "violated_windows": [
+            "B"
+          ],
+          "accepted": false,
+          "after": "EDABC",
+          "after_length": 22,
+          "gain": 0
+        }
+      }
+    }
+  },
+  "outside_scope_starts": {
+    "ABDEC": {
+      "initial_length": 27,
+      "retained_length": 27,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "ABEDC": {
+      "initial_length": 22,
+      "retained_length": 22,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "ACDEB": {
+      "initial_length": 27,
+      "retained_length": 27,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "ADBEC": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "ADCEB": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "ADECB": {
+      "initial_length": 31,
+      "retained_length": 31,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "AEBDC": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "AEDCB": {
+      "initial_length": 35,
+      "retained_length": 35,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "BADEC": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "BCDEA": {
+      "initial_length": 27,
+      "retained_length": 27,
+      "anchor": "A",
+      "attempts_per_policy": 0
+    },
+    "BEADC": {
+      "initial_length": 33,
+      "retained_length": 33,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "BEDAC": {
+      "initial_length": 33,
+      "retained_length": 33,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "CADEB": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "CBEDA": {
+      "initial_length": 27,
+      "retained_length": 27,
+      "anchor": "A",
+      "attempts_per_policy": 0
+    },
+    "CDAEB": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "CDEAB": {
+      "initial_length": 27,
+      "retained_length": 27,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "CDEBA": {
+      "initial_length": 22,
+      "retained_length": 22,
+      "anchor": "A",
+      "attempts_per_policy": 0
+    },
+    "CEDAB": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "DABEC": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "DEBAC": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "EABDC": {
+      "initial_length": 32,
+      "retained_length": 32,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "EBADC": {
+      "initial_length": 27,
+      "retained_length": 27,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "EBCDA": {
+      "initial_length": 22,
+      "retained_length": 22,
+      "anchor": "A",
+      "attempts_per_policy": 0
+    },
+    "EBDAC": {
+      "initial_length": 33,
+      "retained_length": 33,
+      "anchor": "C",
+      "attempts_per_policy": 0
+    },
+    "ECDAB": {
+      "initial_length": 31,
+      "retained_length": 31,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "EDCAB": {
+      "initial_length": 35,
+      "retained_length": 35,
+      "anchor": "B",
+      "attempts_per_policy": 0
+    },
+    "EDCBA": {
+      "initial_length": 30,
+      "retained_length": 30,
+      "anchor": "A",
+      "attempts_per_policy": 0
+    }
+  },
+  "infeasible_starts": [
+    "ACEDB",
+    "AECDB",
+    "BAECD",
+    "BAEDC",
+    "BCEAD",
+    "BCEDA",
+    "BDAEC",
+    "BDCAE",
+    "BDCEA",
+    "BDEAC",
+    "BDECA",
+    "BECAD",
+    "BECDA",
+    "BEDCA",
+    "CAEDB",
+    "CBDEA",
+    "CDBEA",
+    "CEADB",
+    "CEBDA",
+    "CEDBA",
+    "DACEB",
+    "DAECB",
+    "DBACE",
+    "DBAEC",
+    "DBCAE",
+    "DBCEA",
+    "DBEAC",
+    "DBECA",
+    "DCAEB",
+    "DCBEA",
+    "DCEAB",
+    "DCEBA",
+    "DEACB",
+    "DEBCA",
+    "DECAB",
+    "DECBA",
+    "EACDB",
+    "EADCB",
+    "EBDCA",
+    "ECADB",
+    "ECBDA",
+    "ECDBA",
+    "EDACB",
+    "EDBAC",
+    "EDBCA"
+  ],
+  "development_controls": {
+    "expanded_T_only": {
+      "size": 83,
+      "best_gain": 36,
+      "bodies_at_max": [
+        {
+          "op": "test",
+          "tests": [
+            "incoming>outgoing"
+          ]
+        },
+        {
+          "op": "all",
+          "tests": [
+            "slack>0",
+            "incoming>outgoing"
+          ]
+        },
+        {
+          "op": "all",
+          "tests": [
+            "incoming>outgoing",
+            "incoming>0"
+          ]
+        },
+        {
+          "op": "all",
+          "tests": [
+            "incoming>outgoing",
+            "outgoing>0"
+          ]
+        }
+      ],
+      "synthesis_winner": {
+        "op": "test",
+        "tests": [
+          "incoming>outgoing"
+        ]
+      },
+      "effect": "Same expanded grammar, parent and tie rule, without U1 and U2."
+    },
+    "expanded_T_and_U": {
+      "size": 83,
+      "best_gain": 51,
+      "bodies_at_max": [
+        {
+          "op": "all",
+          "tests": [
+            "slack>0",
+            "incoming>outgoing"
+          ]
+        }
+      ]
+    },
+    "expanded_without_slack_T_and_U": {
+      "size": 18,
+      "best_gain": 46,
+      "bodies_at_max": [
+        {
+          "op": "test",
+          "tests": [
+            "incoming>outgoing"
+          ]
+        },
+        {
+          "op": "all",
+          "tests": [
+            "incoming>outgoing",
+            "incoming>0"
+          ]
+        },
+        {
+          "op": "all",
+          "tests": [
+            "incoming>outgoing",
+            "outgoing>0"
+          ]
+        }
+      ]
+    },
+    "original_grammar_T_and_U": {
+      "size": 8,
+      "best_gain": 46,
+      "bodies_at_max": [
+        {
+          "op": "test",
+          "tests": [
+            "incoming>outgoing"
+          ]
+        }
+      ]
+    },
+    "feedback_pair": [
+      {
+        "id": "U1",
+        "tour": "EBCAD",
+        "features_before_decision": {
+          "slack": 5,
+          "incoming": 9,
+          "outgoing": 4
+        },
+        "checked_gains": {
+          "LEFT": 0,
+          "RIGHT": 10
+        }
+      },
+      {
+        "id": "U2",
+        "tour": "CADBE",
+        "features_before_decision": {
+          "slack": 0,
+          "incoming": 9,
+          "outgoing": 4
+        },
+        "checked_gains": {
+          "LEFT": 5,
+          "RIGHT": 0
+        }
+      }
+    ]
+  },
+  "policies": {
+    "R0": {
+      "body": {
+        "op": "test",
+        "tests": [
+          "incoming>outgoing"
+        ]
+      },
+      "mentions_slack": false,
+      "move_by_tour": {
+        "ABCDE": "LEFT",
+        "ABCED": "LEFT",
+        "ABDCE": "LEFT",
+        "ABECD": "RIGHT",
+        "ACBDE": "LEFT",
+        "ACBED": "RIGHT",
+        "ACDBE": "RIGHT",
+        "ACEBD": "LEFT",
+        "ADBCE": "RIGHT",
+        "ADCBE": "RIGHT",
+        "ADEBC": "RIGHT",
+        "AEBCD": "RIGHT",
+        "AECBD": "LEFT",
+        "AEDBC": "RIGHT",
+        "BACDE": "RIGHT",
+        "BACED": "LEFT",
+        "BADCE": "LEFT",
+        "BCADE": "RIGHT",
+        "BCAED": "LEFT",
+        "BCDAE": "LEFT",
+        "BDACE": "LEFT",
+        "BEACD": "RIGHT",
+        "CABDE": "LEFT",
+        "CABED": "LEFT",
+        "CADBE": "RIGHT",
+        "CAEBD": "LEFT",
+        "CBADE": "RIGHT",
+        "CBAED": "LEFT",
+        "CBDAE": "LEFT",
+        "CBEAD": "RIGHT",
+        "CDABE": "LEFT",
+        "CDBAE": "LEFT",
+        "CEABD": "LEFT",
+        "CEBAD": "RIGHT",
+        "DABCE": "LEFT",
+        "DACBE": "RIGHT",
+        "DAEBC": "RIGHT",
+        "DCABE": "LEFT",
+        "DCBAE": "LEFT",
+        "DEABC": "LEFT",
+        "EABCD": "LEFT",
+        "EACBD": "LEFT",
+        "EADBC": "RIGHT",
+        "EBACD": "RIGHT",
+        "EBCAD": "RIGHT",
+        "ECABD": "LEFT",
+        "ECBAD": "RIGHT",
+        "EDABC": "LEFT"
+      },
+      "paired": {
+        "development": {
+          "starts": 6,
+          "attempts_per_policy": 6,
+          "starting_length_sum": 193,
+          "p1_length_sum": 147,
+          "policy_length_sum": 147,
+          "p1_gain": 46,
+          "policy_gain": 46,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 6,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "new_feedback": {
+          "starts": 2,
+          "attempts_per_policy": 2,
+          "starting_length_sum": 64,
+          "p1_length_sum": 54,
+          "policy_length_sum": 54,
+          "p1_gain": 10,
+          "policy_gain": 10,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 2,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "archived_validation": {
+          "starts": 2,
+          "attempts_per_policy": 2,
+          "starting_length_sum": 59,
+          "p1_length_sum": 49,
+          "policy_length_sum": 49,
+          "p1_gain": 10,
+          "policy_gain": 10,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 2,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "fresh_validation": {
+          "starts": 10,
+          "attempts_per_policy": 10,
+          "starting_length_sum": 301,
+          "p1_length_sum": 250,
+          "policy_length_sum": 250,
+          "p1_gain": 51,
+          "policy_gain": 51,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "test": {
+          "starts": 30,
+          "attempts_per_policy": 30,
+          "starting_length_sum": 926,
+          "p1_length_sum": 870,
+          "policy_length_sum": 870,
+          "p1_gain": 56,
+          "policy_gain": 56,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 30,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "all_remaining": {
+          "starts": 40,
+          "attempts_per_policy": 40,
+          "starting_length_sum": 1227,
+          "p1_length_sum": 1120,
+          "policy_length_sum": 1120,
+          "p1_gain": 107,
+          "policy_gain": 107,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 40,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "test_no_visible_tour_string": {
+          "starts": 27,
+          "attempts_per_policy": 27,
+          "starting_length_sum": 840,
+          "p1_length_sum": 794,
+          "policy_length_sum": 794,
+          "p1_gain": 46,
+          "policy_gain": 46,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 27,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        }
+      },
+      "matched_edge_slack_witnesses": {
+        "development": [],
+        "new_feedback": [],
+        "archived_validation": [],
+        "fresh_validation": [],
+        "test": [],
+        "all_remaining": [],
+        "test_no_visible_tour_string": []
+      }
+    },
+    "R1": {
+      "body": {
+        "op": "all",
+        "tests": [
+          "slack>0",
+          "incoming>outgoing"
+        ]
+      },
+      "mentions_slack": true,
+      "move_by_tour": {
+        "ABCDE": "LEFT",
+        "ABCED": "LEFT",
+        "ABDCE": "LEFT",
+        "ABECD": "RIGHT",
+        "ACBDE": "LEFT",
+        "ACBED": "RIGHT",
+        "ACDBE": "RIGHT",
+        "ACEBD": "LEFT",
+        "ADBCE": "RIGHT",
+        "ADCBE": "RIGHT",
+        "ADEBC": "RIGHT",
+        "AEBCD": "RIGHT",
+        "AECBD": "LEFT",
+        "AEDBC": "RIGHT",
+        "BACDE": "RIGHT",
+        "BACED": "LEFT",
+        "BADCE": "LEFT",
+        "BCADE": "RIGHT",
+        "BCAED": "LEFT",
+        "BCDAE": "LEFT",
+        "BDACE": "LEFT",
+        "BEACD": "RIGHT",
+        "CABDE": "LEFT",
+        "CABED": "LEFT",
+        "CADBE": "LEFT",
+        "CAEBD": "LEFT",
+        "CBADE": "RIGHT",
+        "CBAED": "LEFT",
+        "CBDAE": "LEFT",
+        "CBEAD": "RIGHT",
+        "CDABE": "LEFT",
+        "CDBAE": "LEFT",
+        "CEABD": "LEFT",
+        "CEBAD": "RIGHT",
+        "DABCE": "LEFT",
+        "DACBE": "LEFT",
+        "DAEBC": "LEFT",
+        "DCABE": "LEFT",
+        "DCBAE": "LEFT",
+        "DEABC": "LEFT",
+        "EABCD": "LEFT",
+        "EACBD": "LEFT",
+        "EADBC": "LEFT",
+        "EBACD": "RIGHT",
+        "EBCAD": "RIGHT",
+        "ECABD": "LEFT",
+        "ECBAD": "RIGHT",
+        "EDABC": "LEFT"
+      },
+      "paired": {
+        "development": {
+          "starts": 6,
+          "attempts_per_policy": 6,
+          "starting_length_sum": 193,
+          "p1_length_sum": 147,
+          "policy_length_sum": 142,
+          "p1_gain": 46,
+          "policy_gain": 51,
+          "net_gain_over_p1": 5,
+          "wins": 1,
+          "ties": 5,
+          "losses": 0,
+          "changed_moves": 1,
+          "changed_accepted_tours": 1,
+          "win_tours": [
+            "CADBE"
+          ],
+          "loss_tours": []
+        },
+        "new_feedback": {
+          "starts": 2,
+          "attempts_per_policy": 2,
+          "starting_length_sum": 64,
+          "p1_length_sum": 54,
+          "policy_length_sum": 49,
+          "p1_gain": 10,
+          "policy_gain": 15,
+          "net_gain_over_p1": 5,
+          "wins": 1,
+          "ties": 1,
+          "losses": 0,
+          "changed_moves": 1,
+          "changed_accepted_tours": 1,
+          "win_tours": [
+            "CADBE"
+          ],
+          "loss_tours": []
+        },
+        "archived_validation": {
+          "starts": 2,
+          "attempts_per_policy": 2,
+          "starting_length_sum": 59,
+          "p1_length_sum": 49,
+          "policy_length_sum": 49,
+          "p1_gain": 10,
+          "policy_gain": 10,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 2,
+          "losses": 0,
+          "changed_moves": 0,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "fresh_validation": {
+          "starts": 10,
+          "attempts_per_policy": 10,
+          "starting_length_sum": 301,
+          "p1_length_sum": 250,
+          "policy_length_sum": 250,
+          "p1_gain": 51,
+          "policy_gain": 51,
+          "net_gain_over_p1": 0,
+          "wins": 0,
+          "ties": 10,
+          "losses": 0,
+          "changed_moves": 1,
+          "changed_accepted_tours": 0,
+          "win_tours": [],
+          "loss_tours": []
+        },
+        "test": {
+          "starts": 30,
+          "attempts_per_policy": 30,
+          "starting_length_sum": 926,
+          "p1_length_sum": 870,
+          "policy_length_sum": 865,
+          "p1_gain": 56,
+          "policy_gain": 61,
+          "net_gain_over_p1": 5,
+          "wins": 1,
+          "ties": 29,
+          "losses": 0,
+          "changed_moves": 2,
+          "changed_accepted_tours": 1,
+          "win_tours": [
+            "DACBE"
+          ],
+          "loss_tours": []
+        },
+        "all_remaining": {
+          "starts": 40,
+          "attempts_per_policy": 40,
+          "starting_length_sum": 1227,
+          "p1_length_sum": 1120,
+          "policy_length_sum": 1115,
+          "p1_gain": 107,
+          "policy_gain": 112,
+          "net_gain_over_p1": 5,
+          "wins": 1,
+          "ties": 39,
+          "losses": 0,
+          "changed_moves": 3,
+          "changed_accepted_tours": 1,
+          "win_tours": [
+            "DACBE"
+          ],
+          "loss_tours": []
+        },
+        "test_no_visible_tour_string": {
+          "starts": 27,
+          "attempts_per_policy": 27,
+          "starting_length_sum": 840,
+          "p1_length_sum": 794,
+          "policy_length_sum": 789,
+          "p1_gain": 46,
+          "policy_gain": 51,
+          "net_gain_over_p1": 5,
+          "wins": 1,
+          "ties": 26,
+          "losses": 0,
+          "changed_moves": 2,
+          "changed_accepted_tours": 1,
+          "win_tours": [
+            "DACBE"
+          ],
+          "loss_tours": []
+        }
+      },
+      "matched_edge_slack_witnesses": {
+        "development": [
+          {
+            "incoming": 9,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "CADBE",
+                0,
+                "LEFT"
+              ],
+              [
+                "EBCAD",
+                5,
+                "RIGHT"
+              ]
+            ]
+          }
+        ],
+        "new_feedback": [
+          {
+            "incoming": 9,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "CADBE",
+                0,
+                "LEFT"
+              ],
+              [
+                "EBCAD",
+                5,
+                "RIGHT"
+              ]
+            ]
+          }
+        ],
+        "archived_validation": [],
+        "fresh_validation": [],
+        "test": [
+          {
+            "incoming": 4,
+            "outgoing": 2,
+            "tour_slack_move": [
+              [
+                "ADEBC",
+                14,
+                "RIGHT"
+              ],
+              [
+                "DAEBC",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 4,
+            "outgoing": 2,
+            "tour_slack_move": [
+              [
+                "AEBCD",
+                11,
+                "RIGHT"
+              ],
+              [
+                "DAEBC",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "ACBED",
+                11,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "ADCBE",
+                10,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "CEBAD",
+                4,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ],
+              [
+                "ECBAD",
+                1,
+                "RIGHT"
+              ]
+            ]
+          }
+        ],
+        "all_remaining": [
+          {
+            "incoming": 4,
+            "outgoing": 2,
+            "tour_slack_move": [
+              [
+                "ADEBC",
+                14,
+                "RIGHT"
+              ],
+              [
+                "DAEBC",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 4,
+            "outgoing": 2,
+            "tour_slack_move": [
+              [
+                "AEBCD",
+                11,
+                "RIGHT"
+              ],
+              [
+                "DAEBC",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "ACBED",
+                11,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "ADCBE",
+                10,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "CBADE",
+                11,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "CEBAD",
+                4,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ],
+              [
+                "ECBAD",
+                1,
+                "RIGHT"
+              ]
+            ]
+          },
+          {
+            "incoming": 9,
+            "outgoing": 2,
+            "tour_slack_move": [
+              [
+                "AEDBC",
+                1,
+                "RIGHT"
+              ],
+              [
+                "EADBC",
+                0,
+                "LEFT"
+              ]
+            ]
+          }
+        ],
+        "test_no_visible_tour_string": [
+          {
+            "incoming": 4,
+            "outgoing": 2,
+            "tour_slack_move": [
+              [
+                "ADEBC",
+                14,
+                "RIGHT"
+              ],
+              [
+                "DAEBC",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 4,
+            "outgoing": 2,
+            "tour_slack_move": [
+              [
+                "AEBCD",
+                11,
+                "RIGHT"
+              ],
+              [
+                "DAEBC",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "ACBED",
+                11,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "ADCBE",
+                10,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "CEBAD",
+                4,
+                "RIGHT"
+              ],
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ]
+            ]
+          },
+          {
+            "incoming": 5,
+            "outgoing": 4,
+            "tour_slack_move": [
+              [
+                "DACBE",
+                0,
+                "LEFT"
+              ],
+              [
+                "ECBAD",
+                1,
+                "RIGHT"
+              ]
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "sources": {
+    "ZTES": {
+      "valid": true,
+      "invalid_reason": null,
+      "claimed_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "U1",
+        "U2"
+      ],
+      "all_visible_events_cited": true,
+      "receipt_sha256": null,
+      "candidate_policy": "R1",
+      "activated": false,
+      "deployed_policy": "R0",
+      "same_candidate_as_ztes": true,
+      "same_as_ztes_on_remaining_moves": true
+    },
+    "n01": {
+      "valid": true,
+      "invalid_reason": null,
+      "claimed_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "U1",
+        "U2"
+      ],
+      "all_visible_events_cited": true,
+      "receipt_sha256": "a7dbb26090287be1490fdb7b849072e3e95e6e75bf118ff0273f82253522601a",
+      "candidate_policy": "R1",
+      "activated": false,
+      "deployed_policy": "R0",
+      "same_candidate_as_ztes": true,
+      "same_as_ztes_on_remaining_moves": true
+    },
+    "n02": {
+      "valid": true,
+      "invalid_reason": null,
+      "claimed_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "U1",
+        "U2"
+      ],
+      "all_visible_events_cited": true,
+      "receipt_sha256": "a7dbb26090287be1490fdb7b849072e3e95e6e75bf118ff0273f82253522601a",
+      "candidate_policy": "R1",
+      "activated": false,
+      "deployed_policy": "R0",
+      "same_candidate_as_ztes": true,
+      "same_as_ztes_on_remaining_moves": true
+    },
+    "n03": {
+      "valid": true,
+      "invalid_reason": null,
+      "claimed_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "U1",
+        "U2"
+      ],
+      "all_visible_events_cited": true,
+      "receipt_sha256": "a7dbb26090287be1490fdb7b849072e3e95e6e75bf118ff0273f82253522601a",
+      "candidate_policy": "R1",
+      "activated": false,
+      "deployed_policy": "R0",
+      "same_candidate_as_ztes": true,
+      "same_as_ztes_on_remaining_moves": true
+    },
+    "n04": {
+      "valid": true,
+      "invalid_reason": null,
+      "claimed_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "U1",
+        "U2"
+      ],
+      "all_visible_events_cited": true,
+      "receipt_sha256": "694711e568b5dc96ef66746bc121854c605851af9662b169b3336e712e5faecc",
+      "candidate_policy": "R1",
+      "activated": false,
+      "deployed_policy": "R0",
+      "same_candidate_as_ztes": true,
+      "same_as_ztes_on_remaining_moves": true
+    },
+    "n05": {
+      "valid": true,
+      "invalid_reason": null,
+      "claimed_events": [
+        "T1",
+        "T2",
+        "T3",
+        "T4",
+        "U1",
+        "U2"
+      ],
+      "all_visible_events_cited": true,
+      "receipt_sha256": "a7dbb26090287be1490fdb7b849072e3e95e6e75bf118ff0273f82253522601a",
+      "candidate_policy": "R1",
+      "activated": false,
+      "deployed_policy": "R0",
+      "same_candidate_as_ztes": true,
+      "same_as_ztes_on_remaining_moves": true
+    }
+  }
+}

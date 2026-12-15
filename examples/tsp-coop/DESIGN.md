@@ -102,3 +102,55 @@ its ZTES degree is open (C8).
 | HC1 | not decidable at this rate (gate not met): 234 joint changes in 3,800,000 openings, 0.062 per 1,000 (exact 95 % upper bound 0.070), among 225,808 decisions with two fresh reports; described pairs 19 / 14 / 5, p = 0.49 |
 | first improvement, PR against RR | no reliable difference at this budget: 24 / 13 / 1, p (Holm) = 0.20 |
 | final tour, PR against RR | no reliable difference at this budget: 23 / 14 / 1, p (Holm) = 0.20 |
+
+### Correction to the native analysis of fresh reports (8 December 2026)
+
+The 234 originally reported openings and the pilot, pair counts and secondary results above were
+known when this correction was made. The first implementation identified fresh city reports, but
+its intervention then hid every visible contribution from either selected city. This could remove
+earlier knowledge from the constructor's context. In the correction, a publication is identified by
+its city and admission opening. Masking a publication restores the static defaults only for entries
+from that publication. Every pair of qualifying publications from two distinct cities is examined.
+An opening counts once if any such pair meets the original four-choice rule in §4.
+
+The original and corrected interventions were evaluated on the same native decision, with the same
+prefix, incumbent, active units and draw. We matched events by arm, seed and opening, kept every
+opening positive under either intervention, and repeated the separate six-run gate. The matrix,
+window and precedence data, initial tour, restart rules, 38 seed pairs and 50,000-opening budget
+come from the frozen main-run setup (`b808697`). The historical results above and the frozen
+`tsp-anomaly` analysis remain available for comparison.
+
+| Series | Historical positive openings | Retained | Lost | Newly detected | Corrected positives |
+|---|---:|---:|---:|---:|---:|
+| Second pilot (six runs) | 21 | 20 | 1 | 0 | 20 |
+| Main RR (38 runs) | 108 | 91 | 17 | 1 | 92 |
+| Main PR (38 runs) | 126 | 110 | 16 | 0 | 110 |
+| Main combined | 234 | 201 | 33 | 1 | 202 |
+
+The corrected main count gives 0.05316 joint changes per 1,000 openings across 3,800,000 openings.
+The upper endpoint of the protocol's two-sided 95% Poisson interval is 0.06102 per 1,000. Among
+the 225,808 openings with qualifying publications from at least two cities, 0.08946% changed
+jointly. RR had 92/101,289 such openings (0.09083%) and PR had 110/124,519 (0.08834%).
+Across the 38 paired seeds PR had more joint changes on 20, RR on 13, and five tied.
+The corrected second pilot had median 3 per run against the gate of 5 (RR: 5, 2, 3; PR: 4, 3, 3),
+so these arm comparisons are descriptive. The same native runs reproduced the published secondary
+paired outcomes and all 91,341,540 successful exclusion checks. This count covers checked
+exclusions, including the terms used for a G7 exclusion. It does not count an independent check
+on each city publication at the time of publication.
+
+Two main-run decisions make the distinction concrete (RR, seed 1, incumbent 3,786). At opening 458,
+the bounds already known from opening 146 excluded city 3. The new reports related to candidate 10.
+Retaining the earlier evidence gives choices 10, 10, 10, 10. At opening 1,851, fresh reports from
+cities 18 and 25 gave bounds of 3,577, 3,743, 3,623 and 3,789 for candidate 27, in the order neither,
+only 18, only 25, both. The corresponding choices were 27, 27, 27 and 18.
+[The individual witnesses](fresh_mask_witnesses.jsonl) include prefixes, publication times,
+candidate sets, draws and bounds. The second-pilot decision RR/905/13,194 is included there too.
+The one newly detected main opening, RR/28/40,954, also appears in the witness file. With earlier
+reports preserved, the same draw gives 27, 27, 27 and 18. The earlier mask gave 18 in all four worlds.
+
+To reproduce the native comparison from the repository root, run
+`python examples/tsp-coop/recount.py --out fresh-runs.jsonl`, then
+`python examples/tsp-coop/summarize_recount.py --runs fresh-runs.jsonl`.
+The [per-run records](fresh_mask_runs.jsonl) and [validated summary](fresh_mask_summary.json)
+report the event overlap. The summary also checks individual pilot records, historical aggregate
+results and secondary paired outcomes. Event-by-event equivalence with ZTES remains open.

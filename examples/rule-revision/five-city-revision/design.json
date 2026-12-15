@@ -1,0 +1,40 @@
+{
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "low",
+  "jobs": [
+    {
+      "id": "n01",
+      "arm": "no-hint",
+      "block": 1,
+      "prompt": "prompts/no-hint.txt"
+    },
+    {
+      "id": "n02",
+      "arm": "no-hint",
+      "block": 1,
+      "prompt": "prompts/no-hint.txt"
+    },
+    {
+      "id": "n03",
+      "arm": "no-hint",
+      "block": 1,
+      "prompt": "prompts/no-hint.txt"
+    },
+    {
+      "id": "n04",
+      "arm": "no-hint",
+      "block": 2,
+      "prompt": "prompts/no-hint.txt"
+    },
+    {
+      "id": "n05",
+      "arm": "no-hint",
+      "block": 2,
+      "prompt": "prompts/no-hint.txt"
+    }
+  ],
+  "protocol": "protocol.txt",
+  "account": "Existing ChatGPT sign-in",
+  "slots": "Five fresh one-turn ephemeral CLI sessions, dispatched in waves of three and two; one proposal per slot. No campaign-level resampling or output repair.",
+  "proposer_input": "Fixed neutral instruction and packet.json byte-for-byte, same for every slot. No tools, other responses or evaluation queries."
+}

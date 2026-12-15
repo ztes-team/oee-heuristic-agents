@@ -1,0 +1,11 @@
+{
+  "utc": "2026-12-08T15:42:55.887594+00:00",
+  "sha256": {
+    "design.json": "a30445ec242d0c8d4a5624f8bd42e544a0c0b4c8311581a024cbe2d3cccd4cab",
+    "build_design.py": "da397b40278bfee297c3c6efad62244cb10b47b0c8b90f380221fda6bea5be13",
+    "score.py": "af9345a044ac5573c81a7296f746ead0e67742d22cca4cdce236745eb800e13c",
+    "prompts/aggregate.txt": "003a1d28cfa522531503b61399e73cdd574b6101188485215249127dc6d2c6ad",
+    "prompts/linked.txt": "0679e3232a01fd9357ef502f42bfec52142ef075c4a6cc143a4e056dd6eec1d5",
+    "prompts/history.txt": "0e29609ce57f47f45dd54928951097f90bdd5cf05cdf8e9628dee22299035a8c"
+  }
+}

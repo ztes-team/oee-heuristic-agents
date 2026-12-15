@@ -1,0 +1,102 @@
+{
+  "selected": {
+    "index": 13,
+    "feasible": 72,
+    "eligible": 49,
+    "different_proposed_directions": 4,
+    "new_cost_present": true
+  },
+  "earlier_structural_counts": [
+    {
+      "index": 0,
+      "feasible": 64,
+      "eligible": 32,
+      "different_proposed_directions": 0,
+      "new_cost_present": true
+    },
+    {
+      "index": 1,
+      "feasible": 80,
+      "eligible": 46,
+      "different_proposed_directions": 1,
+      "new_cost_present": true
+    },
+    {
+      "index": 2,
+      "feasible": 99,
+      "eligible": 43,
+      "different_proposed_directions": 0,
+      "new_cost_present": true
+    },
+    {
+      "index": 3,
+      "feasible": 68,
+      "eligible": 40,
+      "different_proposed_directions": 4,
+      "new_cost_present": true
+    },
+    {
+      "index": 4,
+      "feasible": 81,
+      "eligible": 51,
+      "different_proposed_directions": 0,
+      "new_cost_present": true
+    },
+    {
+      "index": 5,
+      "feasible": 107,
+      "eligible": 60,
+      "different_proposed_directions": 1,
+      "new_cost_present": true
+    },
+    {
+      "index": 6,
+      "feasible": 93,
+      "eligible": 55,
+      "different_proposed_directions": 1,
+      "new_cost_present": true
+    },
+    {
+      "index": 7,
+      "feasible": 78,
+      "eligible": 42,
+      "different_proposed_directions": 1,
+      "new_cost_present": true
+    },
+    {
+      "index": 8,
+      "feasible": 73,
+      "eligible": 46,
+      "different_proposed_directions": 1,
+      "new_cost_present": true
+    },
+    {
+      "index": 9,
+      "feasible": 78,
+      "eligible": 44,
+      "different_proposed_directions": 0,
+      "new_cost_present": true
+    },
+    {
+      "index": 10,
+      "feasible": 85,
+      "eligible": 44,
+      "different_proposed_directions": 3,
+      "new_cost_present": true
+    },
+    {
+      "index": 11,
+      "feasible": 86,
+      "eligible": 44,
+      "different_proposed_directions": 0,
+      "new_cost_present": true
+    },
+    {
+      "index": 12,
+      "feasible": 99,
+      "eligible": 44,
+      "different_proposed_directions": 0,
+      "new_cost_present": true
+    }
+  ]
+}

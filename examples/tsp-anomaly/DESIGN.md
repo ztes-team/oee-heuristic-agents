@@ -170,6 +170,7 @@ Every number is native; its ZTES degree is open (C8).
    A dominance may exclude one optimal tour for another at least as good (protocol, C3), and §6 refutes H1
    only by an invalid certificate, of which there are 0 in 1.17 × 10^11. H1 is therefore judged
    **supported** as §6 states it, and the count of the script is reported beside it.
+   The [two archive checks](h1-audit/README.md) reproduce the count and verify G6 dominance for the eight distinct cases.
 3. *Exact values.* HiGHS proved the optimum of 48 instances before the freeze; for the two instances without
    windows of window seeds 101 and 103 the computation of 24 h of Amendment 1 (change 5) has not been run,
    and their gaps are against the best tour known (any run), as change 5 provides.

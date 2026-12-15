@@ -1,0 +1,157 @@
+{
+  "source": "h3-s2",
+  "target": "h4-s2",
+  "target_sha256": "7976d6b7a72999ab95b0ab9e3254ccee4d26c4145a90a3743c17a3664eb466d6",
+  "schema_sha256": "2c53f6cfc719dbd2a033ce45282e616327efe765f3d98a108f7f6bd31a1dcd5d",
+  "source_address": "d100425a111a8503167d7713c42b26d77fa4474e4a223c689d8c3fefdf591e18",
+  "maps": 12,
+  "replay": {
+    "replay_errors": [],
+    "maps": 12,
+    "record_events": 10,
+    "target_address": "8c679a3cc754313286f7ca32357cd216721f7e7ccaf200da6b844c976b73b4d8",
+    "source_address": "d100425a111a8503167d7713c42b26d77fa4474e4a223c689d8c3fefdf591e18"
+  },
+  "first_direct": {
+    "orbit_clause_id": 50,
+    "orbit_event_index": 26,
+    "image": [
+      1,
+      2,
+      3,
+      -11,
+      14
+    ],
+    "source_clause_id": 46,
+    "source": [
+      1,
+      2,
+      3,
+      -13,
+      14
+    ],
+    "perm_id": 6,
+    "permutation": [
+      1,
+      2,
+      3,
+      10,
+      5,
+      6,
+      8,
+      7,
+      9,
+      4,
+      13,
+      19,
+      11,
+      14,
+      15,
+      20,
+      17,
+      18,
+      12,
+      16
+    ],
+    "source_event_index": 22,
+    "source_proof": {
+      "type": "learn",
+      "id": 46,
+      "clause": [
+        -13,
+        1,
+        2,
+        3,
+        14
+      ],
+      "start": 38,
+      "chain": [
+        [
+          16,
+          35
+        ],
+        [
+          20,
+          20
+        ],
+        [
+          12,
+          23
+        ],
+        [
+          19,
+          34
+        ]
+      ]
+    },
+    "event_index": 30,
+    "event_type": "propagate",
+    "use": "trail",
+    "event": {
+      "type": "propagate",
+      "lit": -11,
+      "clause": 50
+    },
+    "without_image": {
+      "type": "decision available"
+    },
+    "action_type_or_literal_changed": true,
+    "in_final_proof": true
+  },
+  "ztes_use_verified": true,
+  "controls": {
+    "schema_structure": {
+      "layout": "product",
+      "channels": [
+        {
+          "sign": 1,
+          "subset": "whole"
+        },
+        {
+          "sign": -1,
+          "subset": 2
+        }
+      ],
+      "only_portable_fields": true
+    },
+    "damaged_formula": {
+      "removed_input_clause_id": 1,
+      "removed_clause": [
+        -15,
+        -18
+      ],
+      "emitted_maps": 0,
+      "stop_reason": "schema_mismatch"
+    },
+    "withheld_schema": {
+      "emitted_maps": 0,
+      "stop_reason": "schema_mismatch",
+      "status": "UNSAT",
+      "events_checked": 406,
+      "empty_clause_id": 72,
+      "orbit_clauses": 0,
+      "first_direct": null
+    }
+  },
+  "work": {
+    "prepare": 1292103,
+    "source_execution": 18091,
+    "D": 1310194,
+    "native_learn": 6015,
+    "native_check": 6059,
+    "native_D": 12074,
+    "target_prepare": 1584801,
+    "target_execution": 83381,
+    "admission": 32737,
+    "solver_to_first_direct": 176995,
+    "solver_to_verdict": 647933,
+    "admission_and_solver_to_first_direct": 209732,
+    "T": 1877914,
+    "D_plus_T": 3188108,
+    "native_apply": 45049,
+    "native_T": 254781,
+    "native_D_plus_T": 266855,
+    "archived_native_R": 3428476,
+    "archived_native_S": 253308
+  }
+}

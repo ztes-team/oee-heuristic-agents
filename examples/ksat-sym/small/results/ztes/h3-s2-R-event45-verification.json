@@ -1,0 +1,30 @@
+{
+  "ztes_pinned_commit": "dc2e6e058575aef7392612a7d8803b57402155ca",
+  "ztes_package_sha256": "b0d94e4fc74023219e6bbbbd15e24dd0c98809b57360c90a40257ea1d30441bc",
+  "scope": "Checked supplied native prefix to its selected direct orbit use; native search was external.",
+  "maps_admitted": 12,
+  "native_steps_admitted": 45,
+  "record_events": 65,
+  "full_replay_errors": [],
+  "use": {
+    "native_event_index": 44,
+    "kind": "propagate",
+    "literal": -9,
+    "orbit_id": 37,
+    "source_id": 36,
+    "perm_id": 2,
+    "clause": [
+      -9
+    ],
+    "decision_level": 0,
+    "trail": [
+      -11
+    ]
+  },
+  "execution_wall_s": 0.11206620000302792,
+  "replay_wall_s": 0.0768841999815777,
+  "native_run": "h3-s2-R",
+  "native_result_sha256": "670984a6b6ecc23c300a45b9c0a43c35990a3eded5358d16dc5ad36df6e5a293",
+  "cnf_sha256": "dc901d8c85537add9aff3206e3f98626908c54016f6a4b419579d650aba05197",
+  "record_canonical_sha256": "b9d3feb597ac02c44e32108581ec8829c9c4b88a83532616058f9a43fb62217b"
+}
