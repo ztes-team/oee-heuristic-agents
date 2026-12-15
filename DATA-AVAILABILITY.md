@@ -39,7 +39,8 @@ costs and probes later shortened from the paper, is archived in
 ## Limitations
 
 * `main_runs.jsonl` is not in the Git history because of its size; it is published as an asset of
-  release `v1.1.0` and in a Zenodo dataset. The checks that read the original rows need it;
+  release `v1.1.0` on GitHub; the Zenodo archive of that release holds the repository only. The checks
+  that read the original rows need it;
   all other checks run from a checkout.
 * The tsp-zero records are native run summaries. The event-by-event ZTES check planned for its
   seeds 1–3 was not made, and the 314 reruns stand in for records that were not preserved.

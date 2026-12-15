@@ -8,6 +8,8 @@ paper, *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge i
 
 * Version 1.1.0 is archived on Zenodo as 10.5281/zenodo.25255924; ZTES Minimal 0.1.4, which contains the
   pinned revision db8926c, as 10.5281/zenodo.25256193 (`CITATION.cff`, `DATA-AVAILABILITY.md`, README).
+* `DATA-AVAILABILITY.md`: `main_runs.jsonl` is an asset of the GitHub release `v1.1.0` only; the Zenodo
+  archive of the release holds the repository, and no separate Zenodo dataset was made.
 
 ## 1.1.0 (2026-12-15)
 
