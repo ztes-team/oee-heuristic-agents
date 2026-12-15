@@ -7,6 +7,8 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `docs/parameters.md`: every setting of tsp-anomaly, tsp-coop and the small ksat-sym study, where it
+  is fixed and how it was chosen, and the counter-based draws; linked from the README.
 * Release `jair-v10.62` (patch of the co-authors): the small `ksat-sym` study (schema, language and
   metarule transfer, recognizer comparison, complete proof), `rule-revision` (four- and five-city
   studies, language-model context pilots, the ZTES replay lab), the H1 audit of `tsp-anomaly`, and the

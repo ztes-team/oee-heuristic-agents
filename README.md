@@ -28,7 +28,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | Look up a general unit that the agents start from | [Library G1–G15](library/README.md) |
 | Check a result of a paper | [Commands, expected results and tests](REPRODUCING.md) |
 | Run the examples | [Running](#running) |
-| See what a test shows, or what changed | [Tests](docs/tests.md) · [Changelog](CHANGELOG.md) |
+| See what a test shows, or what changed | [Tests](docs/tests.md) · [Parameters](docs/parameters.md) · [Changelog](CHANGELOG.md) |
 | Learn the calculus first | ZTES Minimal: [guided tour](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md) · [glossary](https://github.com/ztes-team/ztes-minimal/blob/main/docs/glossary.md) · [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md) |
 
 ## The examples
