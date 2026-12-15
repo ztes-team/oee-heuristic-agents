@@ -38,7 +38,9 @@ Not preregistered: arms and controls were added as results came in, and the pape
 
 Besides these, the authors made development tests of the code, before ZTES reached its present
 scope, and repeated runs after a fault was found and corrected; a repetition is reported where the
-design requires it (for example, change 8 of Amendment 1 of tsp-anomaly). The authors know of no
+design requires it (for example, change 8 of Amendment 1 of tsp-anomaly). For tsp-zero, 314 jobs
+whose records were not preserved were run again natively with the unchanged drivers; the
+[deposit](../results/tsp-zero/README.md) keeps them apart from the 346 preserved rows. The authors know of no
 other runs of these studies.
 
 ## Laboratories
