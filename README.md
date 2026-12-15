@@ -18,6 +18,20 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 > and runs on ZTES Minimal installed as a package at the revision pinned in `requirements.txt`.
 > Read the theory there; run the heuristics here.
 
+## Three ways in
+
+* **You are reading the paper.** [The two papers](#the-two-papers) says what each paper takes from
+  here; the [glossary](docs/glossary.md) gives the terms of the companion paper (warrant,
+  certificate, fresh report, the arms Z0–Z5); [laboratories in brief](docs/laboratories.md) gives
+  each laboratory in a paragraph.
+* **You want to run or write a system.** Read the ZTES Minimal
+  [guided tour](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md), then run
+  [`vns`](examples/vns/DESIGN.md), the smallest laboratory (`python -m ztes run examples/vns`), and
+  follow [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md).
+* **You want to check a number.** The [evidence index](docs/evidence-index.md) gives, for each main
+  result, the data, the command and the expected output; [REPRODUCING.md](REPRODUCING.md) does the
+  same for every result of both papers.
+
 ## Start here
 
 | What would you like to do? | Where to start |
@@ -27,7 +41,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | See the study with a language model as proposer | [`llm-repair`](examples/llm-repair/DESIGN.md) · [log of the rounds](examples/llm-repair/LOG.md) |
 | Follow a repair rule from a missed move to a checked revision | [Four- and five-city evidence, native traces and offline checks](examples/rule-revision/README.md) |
 | Look up a general unit that the agents start from | [Library G1–G15](library/README.md) |
-| Check a result of a paper | [Commands, expected results and tests](REPRODUCING.md) · for the companion paper: [evidence index](docs/Evidence-index-v10_62.md) (data, command and expected output of each main result) |
+| Check a result of a paper | [Commands, expected results and tests](REPRODUCING.md) · for the companion paper: [evidence index](docs/evidence-index.md) (data, command and expected output of each main result) |
 | Run the examples | [Running](#running) |
 | See what a test shows, or what changed | [Tests](docs/tests.md) · [Parameters](docs/parameters.md) · [Changelog](CHANGELOG.md) |
 | Read the experiments as patterns, analogies and adaptive changes | [The experiments in the terms of the ZTES language](docs/adaptive-constructs.md) |
@@ -115,7 +129,7 @@ that of ZTES. If the calculus is new to you, read first, in ztes-minimal:
 * [`docs/writing-a-system.md`](https://github.com/ztes-team/ztes-minimal/blob/db8926cf5f105823a6933811b73055a5a445cb97/docs/writing-a-system.md):
   the files of an abstraction, which every example here follows.
 
-Eight terms are enough to read this page:
+Eight terms are enough to read this page; the [glossary](docs/glossary.md) has the rest:
 
 | Term | Meaning |
 |---|---|
@@ -188,6 +202,8 @@ protocol/                 the common protocol of the preregistered experiments
 scripts/                  the measurements: profiles, sweeps, trials, timings, benchmarks, ksat_system
 results/                  pilot data of the experiments, as their designs name it
 tests/                    the checks of every example and of the scripts (docs/tests.md)
+docs/glossary.md          the terms of the companion paper and of this repository
+docs/evidence-index.md    each main result of the companion paper: data, command, expected output
 docs/laboratories.md      each laboratory in a paragraph
 docs/tests.md             what each test shows
 REPRODUCING.md            every result of both papers: command, output, test

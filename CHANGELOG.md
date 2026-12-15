@@ -7,6 +7,12 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* `docs/glossary.md`: the terms of the companion paper and of this repository (where a result was
+  computed, outcomes of an invocation, units and their warrant, anomaly, cooperation, the arms and
+  the SAT study), linked to the glossary of ZTES Minimal for the calculus.
+* The evidence index is `docs/evidence-index.md`; `docs/Evidence-index-v10_62.md` points to it.
+* README: three ways in (reading the paper, running a system, checking a number).
+
 * Tests: every run by workers waits up to 300 s, as the ksat tests already did. Under parallel load
   the default 60 s of `workers.run` expired in two VNS tests that pass when run alone.
 
