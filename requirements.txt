@@ -1,5 +1,5 @@
-# ZTES, the substrate that executes the examples: ztes-minimal at revision db8926c (after release
-# v0.1.2, https://doi.org/10.5281/zenodo.24608321), with the external services, the language
+# ZTES, the substrate that executes the examples: ztes-minimal at revision db8926c (contained in release
+# v0.1.4, https://doi.org/10.5281/zenodo.25256193), with the external services, the language
 # reference and the replay checks that hold under python -O; every example and test here was
 # checked with it. The ksat-sym witness records need
 # v0.1.2 itself: examples/ksat-sym/small/requirements-witness.txt.

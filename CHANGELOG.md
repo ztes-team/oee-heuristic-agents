@@ -4,6 +4,11 @@ Section, table and theorem numbers refer to version 6 of the base paper, *A Calc
 for Interacting Binary Relations* (https://doi.org/10.5281/zenodo.24665076). The companion
 paper, *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*, is in preparation and is named by its title only.
 
+## Unreleased
+
+* Version 1.1.0 is archived on Zenodo as 10.5281/zenodo.25255924; ZTES Minimal 0.1.4, which contains the
+  pinned revision db8926c, as 10.5281/zenodo.25256193 (`CITATION.cff`, `DATA-AVAILABILITY.md`, README).
+
 ## 1.1.0 (2026-12-15)
 
 * Version 1.1.0 archives the revision cited by the companion paper. The metadata name the paper by its

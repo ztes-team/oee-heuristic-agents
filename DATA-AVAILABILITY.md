@@ -12,8 +12,8 @@ lists every study and run set.
 
 | Repository | Zenodo (all versions) | Revision cited in the paper | Holds |
 |---|---|---|---|
-| [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents) | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) | release `v1.1.0`; frozen analyses at `d9512216` | the laboratories, the preregistered experiments, the exploratory studies of rule revision and language-model repair, their records and analyses |
-| [ZTES Minimal](https://github.com/ztes-team/ztes-minimal) | [10.5281/zenodo.24416119](https://doi.org/10.5281/zenodo.24416119) | `db8926cf` (pinned in [requirements.txt](requirements.txt)) | the substrate, the language reference, the external-service examples (language models, quantum processors, GPU routing) and their records |
+| [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents) | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) | release `v1.1.0` ([10.5281/zenodo.25255924](https://doi.org/10.5281/zenodo.25255924)); frozen analyses at `d9512216` | the laboratories, the preregistered experiments, the exploratory studies of rule revision and language-model repair, their records and analyses |
+| [ZTES Minimal](https://github.com/ztes-team/ztes-minimal) | [10.5281/zenodo.24416119](https://doi.org/10.5281/zenodo.24416119) | `db8926cf` (pinned in [requirements.txt](requirements.txt)), contained in version 0.1.4 ([10.5281/zenodo.25256193](https://doi.org/10.5281/zenodo.25256193)) | the substrate, the language reference, the external-service examples (language models, quantum processors, GPU routing) and their records |
 
 Version 1.1.0 of this repository and version 0.1.4 of ZTES Minimal archive these revisions on
 Zenodo; the earlier versions (1.0.3 of this repository, 0.1.2 and 0.1.3 of ZTES Minimal) predate them.

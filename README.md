@@ -238,8 +238,8 @@ result of the papers.
 2. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *Observable, Governable, Cooperative:
    A Taxonomy of Heuristic Knowledge in the OEE Calculus*. In preparation.
 3. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *ZTES: a minimal Zero Tier Execution
-   Substrate for the OEE calculus*, software, version 0.1.2, Zenodo, 2026. https://doi.org/10.5281/zenodo.24608321;
-   used here at revision db8926c
+   Substrate for the OEE calculus*, software, version 0.1.4, Zenodo, 2026. https://doi.org/10.5281/zenodo.25256193;
+   used here at revision db8926c, which that version contains
 4. Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. Zero Tier Execution
    Substrate for Evolutionary Software Systems. *Systems* **2026**, 14, 547.
    https://doi.org/10.3390/systems14050547

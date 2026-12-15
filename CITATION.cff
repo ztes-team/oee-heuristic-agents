@@ -21,6 +21,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.24608970"
     description: "Version 1.0.3"
+  - type: doi
+    value: "10.5281/zenodo.25255924"
+    description: "Version 1.1.0"
 license:
   - MIT
   - CC-BY-4.0
@@ -59,9 +62,10 @@ references:
       - {family-names: "Labus", given-names: "Aleksandra"}
       - {family-names: "Radenković", given-names: "Božidar"}
     doi: "10.5281/zenodo.24416119"
+    version: "0.1.4"
     commit: "db8926cf5f105823a6933811b73055a5a445cb97"
     repository-code: "https://github.com/ztes-team/ztes-minimal"
-    notes: "The substrate on which every example of this repository runs; the two repositories form one supplement."
+    notes: "The substrate on which every example of this repository runs, pinned at revision db8926cf, which version 0.1.4 (https://doi.org/10.5281/zenodo.25256193) contains; the two repositories form one supplement."
   - type: generic
     title: "A Calculus of Execution for Interacting Binary Relations"
     authors:
