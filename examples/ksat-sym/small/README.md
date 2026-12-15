@@ -50,9 +50,10 @@ python -B examples/ksat-sym/small/recognizer-comparison/verify_results.py
 ```
 
 For ZTES replay and fresh experiments, use the package pinned in
-[requirements.txt](../../../requirements.txt). It specifies [ZTES Minimal v0.1.2
-at the study commit](https://github.com/ztes-team/ztes-minimal/tree/dc2e6e058575aef7392612a7d8803b57402155ca).
-Install it in a virtual environment with `python -m pip install -r requirements.txt`.
+[requirements-witness.txt](requirements-witness.txt): [ZTES Minimal v0.1.2
+at the study commit](https://github.com/ztes-team/ztes-minimal/tree/dc2e6e058575aef7392612a7d8803b57402155ca),
+which `ztes_witness.py` checks by its SHA-256. Install it in a separate virtual environment with
+`python -m pip install -r examples/ksat-sym/small/requirements-witness.txt`.
 The frozen runs used 64-bit Windows CPython 3.12.16 with assertions enabled
 and `PYTHONHASHSEED=0`. The two later study drivers check the complete interpreter
 build string in their freeze files. A matching installation of ZTES can also be

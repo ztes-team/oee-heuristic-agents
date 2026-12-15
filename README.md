@@ -26,10 +26,9 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | See the study with a language model as proposer | [`llm-repair`](examples/llm-repair/DESIGN.md) · [log of the rounds](examples/llm-repair/LOG.md) |
 | Follow a repair rule from a missed move to a checked revision | [Four- and five-city evidence, native traces and offline checks](examples/rule-revision/README.md) |
 | Look up a general unit that the agents start from | [Library G1–G15](library/README.md) |
-| Check a result of a paper | [Commands, expected results and tests](REPRODUCING.md) |
+| Check a result of a paper | [Commands, expected results and tests](REPRODUCING.md) · for the companion paper: [evidence index](docs/Evidence-index-v10_62.md) (data, command and expected output of each main result) |
 | Run the examples | [Running](#running) |
 | See what a test shows, or what changed | [Tests](docs/tests.md) · [Parameters](docs/parameters.md) · [Changelog](CHANGELOG.md) |
-| Check a result of the companion paper | [Evidence index](docs/Evidence-index-v10_62.md): data, command and expected output for each main result |
 | Read the experiments as patterns, analogies and adaptive changes | [The experiments in the terms of the ZTES language](docs/adaptive-constructs.md) |
 | Learn the calculus first | ZTES Minimal: [guided tour](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md) · [glossary](https://github.com/ztes-team/ztes-minimal/blob/main/docs/glossary.md) · [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md) |
 
@@ -74,8 +73,8 @@ The agents start from the [library of general units G1–G15](library/README.md)
 | [`llm-repair`](examples/llm-repair/DESIGN.md) | a language model proposes where to repair a stuck tour, against random sets through the same machinery | not preregistered; run and analysed (192 runs) | §6.6, Table 11 |
 | [`llm-mfe`](examples/llm-mfe/DESIGN.md) | Map–Filter–Emit over the record, with a language model as one cheap mapper | design | §7.2 |
 
-`llm-repair` runs the example `llm-organize` of ZTES Minimal, which needs its external services
-(branch `external-services`, to be released as 0.2.0); the other examples run on ZTES v0.1.2.
+`llm-repair` runs the example `llm-organize` of ZTES Minimal with its external services. All
+examples run on ZTES Minimal at revision 0c29c17, pinned in `requirements.txt`.
 
 ## The two papers
 
@@ -108,11 +107,11 @@ repository, the command that produces it and the test that checks it.
 The examples are systems for [ZTES](https://github.com/ztes-team/ztes-minimal), and their output is
 that of ZTES. If the calculus is new to you, read first, in ztes-minimal:
 
-* [`docs/tour.md`](https://github.com/ztes-team/ztes-minimal/blob/v0.1.2/docs/tour.md): one invocation
+* [`docs/tour.md`](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/docs/tour.md): one invocation
   from start to finish, the base paper mapped to the code;
-* [`docs/glossary.md`](https://github.com/ztes-team/ztes-minimal/blob/v0.1.2/docs/glossary.md): the
+* [`docs/glossary.md`](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/docs/glossary.md): the
   terms of the papers next to those of the output;
-* [`docs/writing-a-system.md`](https://github.com/ztes-team/ztes-minimal/blob/v0.1.2/docs/writing-a-system.md):
+* [`docs/writing-a-system.md`](https://github.com/ztes-team/ztes-minimal/blob/0c29c17f919d524f96de2eaf290eb407fa0c156e/docs/writing-a-system.md):
   the files of an abstraction, which every example here follows.
 
 Eight terms are enough to read this page:
@@ -133,7 +132,7 @@ Eight terms are enough to read this page:
 Python 3.12 or later.
 
 ```
-pip install -r requirements.txt               # ZTES v0.1.2 from GitHub, the release the examples were checked with
+pip install -r requirements.txt               # ZTES Minimal at 0c29c17 from GitHub, the revision the examples were checked with
 python -m ztes run examples/vns               # under the agenda: the report, R2 and the expected end
 python -m ztes run examples/vns --workers     # phase 3 by one worker per abstraction
 python -m ztes run examples/vns --record DIR  # keep the record; then: python -m ztes explain DIR 220
@@ -192,7 +191,7 @@ docs/laboratories.md      each laboratory in a paragraph
 docs/tests.md             what each test shows
 REPRODUCING.md            every result of both papers: command, output, test
 CHANGELOG.md              what changed between versions
-requirements.txt          ZTES v0.1.2, the release the examples were checked with
+requirements.txt          ZTES Minimal at 0c29c17, the revision the examples were checked with
 ```
 
 ## Tests
@@ -213,7 +212,8 @@ result of the papers.
 2. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *Observable, Governable, Cooperative:
    Execution Analytics and Adaptive Heuristic Agents in the OEE Calculus*. In preparation.
 3. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *ZTES: a minimal Zero Tier Execution
-   Substrate for the OEE calculus*, software, version 0.1.2, Zenodo, 2026. https://doi.org/10.5281/zenodo.24608321
+   Substrate for the OEE calculus*, software, version 0.1.2, Zenodo, 2026. https://doi.org/10.5281/zenodo.24608321;
+   used here at revision 0c29c17
 4. Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. Zero Tier Execution
    Substrate for Evolutionary Software Systems. *Systems* **2026**, 14, 547.
    https://doi.org/10.3390/systems14050547

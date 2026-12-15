@@ -7,6 +7,10 @@ OEE Calculus*, is in preparation and is named by its title only.
 
 ## Unreleased
 
+* ZTES Minimal pinned at revision 0c29c17 instead of v0.1.2: one version of the substrate for every
+  example, with the external services and the language reference (all tests pass on it). The ksat-sym
+  witness records keep v0.1.2 through their own `requirements-witness.txt`. README, REPRODUCING and
+  the evidence index follow; key files are ignored; current GitHub actions.
 * `docs/Evidence-index-v10_62.md`: for each main result of the companion paper, the data, the command
   that checks it and the expected output, each run on 15 December 2026.
 * `docs/adaptive-constructs.md`: the experiments in the terms of Part II of the ZTES language reference

@@ -1,3 +1,5 @@
-# ZTES, the substrate that executes the examples: release v0.1.2 (https://doi.org/10.5281/zenodo.24608321),
-# the version these examples were checked with, pinned by the commit of its tag.
-ztes[test] @ git+https://github.com/ztes-team/ztes-minimal@dc2e6e058575aef7392612a7d8803b57402155ca
+# ZTES, the substrate that executes the examples: ztes-minimal at revision 0c29c17 (after release
+# v0.1.2, https://doi.org/10.5281/zenodo.24608321), with the external services and the language
+# reference; every example and test here was checked with it. The ksat-sym witness records need
+# v0.1.2 itself: examples/ksat-sym/small/requirements-witness.txt.
+ztes[test] @ git+https://github.com/ztes-team/ztes-minimal@0c29c17f919d524f96de2eaf290eb407fa0c156e

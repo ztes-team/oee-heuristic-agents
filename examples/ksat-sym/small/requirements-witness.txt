@@ -1,0 +1,3 @@
+# ZTES Minimal v0.1.2 at the study commit: ztes_witness.py checks this exact package (its SHA-256)
+# before it replays a witness record. Install it in a separate virtual environment.
+ztes[test] @ git+https://github.com/ztes-team/ztes-minimal@dc2e6e058575aef7392612a7d8803b57402155ca
