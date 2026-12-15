@@ -59,9 +59,10 @@ references:
       - {family-names: "Prokhorov", given-names: "Sergei"}
       - {family-names: "Labus", given-names: "Aleksandra"}
       - {family-names: "Radenković", given-names: "Božidar"}
-    version: 0.1.2
-    doi: "10.5281/zenodo.24608321"
+    doi: "10.5281/zenodo.24416119"
+    commit: "db8926cf5f105823a6933811b73055a5a445cb97"
     repository-code: "https://github.com/ztes-team/ztes-minimal"
+    notes: "The substrate on which every example of this repository runs; the two repositories form one supplement."
   - type: generic
     title: "A Calculus of Execution for Interacting Binary Relations"
     authors:

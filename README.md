@@ -11,11 +11,12 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
    certificates, learned units and their warrant · changes of strategy (R1) · use of another agent's units
 ```
 
-> **Runs on [ZTES Minimal](https://github.com/ztes-team/ztes-minimal)**, the minimal zero-tier
-> execution substrate of the OEE calculus (Axiom 0, the one record, R1, R2, workers, external
-> services), installed as a package. Its repository has the substrate, a guided tour, a glossary, a
-> guide to writing a system and the examples of the base paper; this one has the heuristic systems
-> and the experiments of the companion paper.
+> **One work in two repositories.** [ZTES Minimal](https://github.com/ztes-team/ztes-minimal) is
+> the substrate that executes the OEE calculus (Axiom 0, the one record, R1, R2, workers, external
+> services), with a guided tour, a glossary, the language reference and the examples of the base
+> paper. **This repository** holds the heuristic systems and the experiments of the companion paper,
+> and runs on ZTES Minimal installed as a package at the revision pinned in `requirements.txt`.
+> Read the theory there; run the heuristics here.
 
 ## Start here
 
@@ -52,8 +53,8 @@ Each laboratory in a paragraph, with its main numbers: [docs/laboratories.md](do
 ### Preregistered experiments
 
 Committed before any run ([common protocol](protocol/PROTOCOL-COMMON.md); each design keeps its
-amendments, dated, in its own file). Section numbers are those of version 10_21 of the companion
-paper and may still change.
+amendments, dated, in its own file). Section and table numbers are those of manuscript v10.72 of
+the companion paper. The designs keep the numbering of the version they were written for.
 
 | Example | Question | Status | Companion paper |
 |---|---|---|---|
@@ -64,13 +65,13 @@ paper and may still change.
 | [`tsp-repr`](examples/tsp-repr/DESIGN.md) | does recognition give back what an encoding hides? (eil51) | not run | §7.2 |
 | [`llm-propose`](examples/llm-propose/DESIGN.md) | may a language model's exclusions prune under the warrant rule? | not run | §3.4, §7.2 |
 
-The agents start from the [library of general units G1–G15](library/README.md) (§4.5, Table 6).
+The agents start from the [library of general units G1–G15](library/README.md) (§4.5, Table 7).
 
 ### Exploratory studies and designs
 
 | Example | What it is | Status | Companion paper |
 |---|---|---|---|
-| [`llm-repair`](examples/llm-repair/DESIGN.md) | a language model proposes where to repair a stuck tour, against random sets through the same machinery | not preregistered; run and analysed (192 runs) | §6.6, Table 11 |
+| [`llm-repair`](examples/llm-repair/DESIGN.md) | a language model proposes where to repair a stuck tour, against random sets through the same machinery | not preregistered; run and analysed (192 runs) | Appendix A.1, Table 12 |
 | [`llm-mfe`](examples/llm-mfe/DESIGN.md) | Map–Filter–Emit over the record, with a language model as one cheap mapper | design | §7.2 |
 
 `llm-repair` runs the example `llm-organize` of ZTES Minimal with its external services. All

@@ -39,6 +39,9 @@ The public summary checks below run without this file.
 
 ### Interpreting the historical analyses
 
+The frozen reports print `ZTES check: open`, as they stood when the analysis was run. The
+bounded ZTES check was made afterwards; see [Decision replay](#decision-replay-section-56-table-10).
+
 The two frozen reports use the original classification. Updating the reference tour costs in
 `analysis-exact-complete` leaves that classification in place. Read the results separately.
 

@@ -1,8 +1,8 @@
 # llm-repair: a language model proposes where to repair a stuck tour (exploratory study)
 
-*Companion paper: Observable, Governable, Cooperative, §6.6 and Table 11. Runs the example
-[`llm-organize`](https://github.com/ztes-team/ztes-minimal/tree/external-services/examples/llm-organize)
-of ZTES Minimal (external services, development branch, to be released as 0.2.0). Status:
+*Companion paper: Observable, Governable, Cooperative, Appendix A.1 and Table 12 (v10.72; §6.6 and Table 11 when written). Runs the example
+[`llm-organize`](https://github.com/ztes-team/ztes-minimal/tree/db8926cf5f105823a6933811b73055a5a445cb97/examples/llm-organize)
+of ZTES Minimal (external services; developed on a branch since merged into `main`). Status:
 **exploratory, not preregistered.** The arms were added as the runs showed what to ask next, and
 the control after the first comparisons; the experiment log is [LOG.md](LOG.md). The preregistered
 experiment with a language model as proposer is a different one: [`llm-propose`](../llm-propose/DESIGN.md).*
@@ -112,7 +112,7 @@ mapper among others): [`llm-mfe`](../llm-mfe/DESIGN.md).
 
 ## 6. Reproducing
 
-With a checkout of ZTES Minimal (branch `external-services`) in `$ZTES` and this repository in `$STUDY`:
+With a checkout of ZTES Minimal (the revision pinned in `requirements.txt`) in `$ZTES` and this repository in `$STUDY`:
 
 - one run: `python $ZTES/examples/llm-organize/live.py ARM --keys FILE --out DIR --instance FILE --provider P`
   (keys never written; `--provider random` runs the control without a key);
