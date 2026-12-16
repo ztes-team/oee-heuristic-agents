@@ -6,6 +6,7 @@ paper, [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge 
 
 ## Unreleased
 
+* README reference 5 (Facta Universitatis) links the article page; its DOI does not resolve yet.
 * The 20 keywords in `CITATION.cff` and `.zenodo.json` lead with ZTES, the OEE calculus, evolutive systems,
   adaptive agents and deterministic replay. Acronyms are added (VNS, TSP, TSPTW, SAT, CDCL), and
   explainable AI is added beside counterfactual analysis.

@@ -250,7 +250,7 @@ result of the papers.
 5. Radenković, M.; Radosavljević, N.; Labus, A.; Prokhorov, S.; Radenković, B. Evolutive consensus
    for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe
    evolutive agents. *Facta Universitatis, Series: Electronics and Energetics* **2026**, 39(4),
-   723–765. https://doi.org/10.2298/FUEE2604723R
+   723–765. https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966
 6. Mladenović, N.; Hansen, P. Variable neighborhood search. *Computers & Operations Research*
    **1997**, 24(11), 1097–1100.
 7. Reinelt, G. TSPLIB—A traveling salesman problem library. *ORSA Journal on Computing* **1991**,
