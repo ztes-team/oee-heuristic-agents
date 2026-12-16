@@ -5,7 +5,7 @@
 **What this example adds.** A measure of what the one-dimensional representation erases and of what recognition gives back. The same Euclidean instance is given in five ways: as points, as a distance matrix, as a matrix with the general pattern "the distances come from points in the plane", and as two matrices that carry no planar anomaly. In the plane an optimal tour does not cross itself (Flood 1956). A pair of edges whose two reconnections are both shorter never appears in an optimal tour, whatever the distances (G9). The arms differ in how the agent finds candidate pairs, not in how a pair is checked: every exclusion is checked in the instance's own distances. Two arms are controls in which the thesis predicts no gain. A gain there would count against it.
 
 
-**Notation (4 December 2026, before any run of this example).** The arms were called R1–R5 and the hypotheses H-R1–H-R4 when this design was tagged; they are now T1–T5 and H-T1–H-T4, so that they are not read as the rules R1 and R2 of the calculus, and the recognizer of Definition 5 is written ρ. Nothing else changed.
+**Notation (4 December 2026, before any run of this example).** The arms were called R1–R5 and the hypotheses H-R1–H-R4 when this design was tagged; they are now T1–T5 and H-T1–H-T4, so that they are not read as the rules R1 and R2 of the calculus, and the recognizer of Definition 4.7 is written ρ. Nothing else changed.
 
 ## 1. Instances
 
@@ -49,7 +49,7 @@ The abstractions of `tsp-zero` without the windows: `draw`, `construct_1 … con
 - **H-T3.** No exclusion in any arm removes the optimal tour. *Against:* any such exclusion. It is an error of the implementation, handled as in H1 of `tsp-zero`.
 - **H-T4.** In T4 and T5 `embed` is refused, or admitted with a residual above its threshold; the yield of the planar anomaly is zero or negative; correctness is kept. *Against:* `embed` admitted below its threshold on T4 or T5 for any seed, or a median yield above zero whose bootstrap 95 % interval excludes zero.
 
-**Yield of the planar anomaly** (Definition 5 of the paper): W is the evaluations of T2 to a gap of 1 %, W(x | g, w) those of T3, and W_ρ the invocations of `embed` plus the iterations its ontology reports with its candidate (recorded and checked for consistency at replay). The yield is (W − W(x | g, w) − W_ρ) / W. In T4 and T5, when `embed` is refused nothing is built upon it, so the run without `embed` is the same run less its invocations. If `embed` is admitted there, the seed is run once more without it to give W. A run that does not reach the target within the budget counts the budget, and it is reported as censored.
+**Yield of the planar anomaly** (Definition 4.7 of the paper): W is the evaluations of T2 to a gap of 1 %, W(x | g, w) those of T3, and W_ρ the invocations of `embed` plus the iterations its ontology reports with its candidate (recorded and checked for consistency at replay). The yield is (W − W(x | g, w) − W_ρ) / W. In T4 and T5, when `embed` is refused nothing is built upon it, so the run without `embed` is the same run less its invocations. If `embed` is admitted there, the seed is run once more without it to give W. A run that does not reach the target within the budget counts the budget, and it is reported as censored.
 
 ## 5. Measures
 

@@ -1,4 +1,4 @@
-Four-city example: every admissible start and the decision before repair (Appendix B.3)
+Four-city example: every admissible start and the decision before repair (four-city-study.txt, B.3)
 
 All three earlier phases, response bytes, and fixture are included under their original names. This release adds an exhaustive local audit of the two fixed least-slack rules on each of the two existing matrices. No external model calls or new instances are involved. protocol.txt specifies the two decision rules after the earlier BACD/DBAC evidence was known and before the complete tour-by-tour scoring was inspected. This analysis is exploratory. A repeated order under the single-arc perturbation is not an independent new instance.
 

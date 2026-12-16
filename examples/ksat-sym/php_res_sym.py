@@ -1,5 +1,5 @@
 """A refutation of PHP(n+1, n) in resolution with the global rule of symmetry, written and checked
-step by step (Proposition 3(b) of the paper, v10_6). Not executed by ZTES.
+step by step (Proposition 4.8(b) of the companion paper). Not executed by ZTES.
 
 The clause set is that of Table 7: the pigeon clauses p(i,1) | ... | p(i,n), i = 1..n+1, and the hole
 clauses -p(i,j) | -p(k,j), i < k. The global rule: from a clause C derived from F and a permutation s

@@ -1,9 +1,8 @@
 # Evidence index for *Observable, Governable, Cooperative*
 
-For each main result of the companion paper (manuscript v10.62 and later; section and table numbers
-of v10.90): the data it rests on, the command that checks it and the expected output. Terms are
-explained in the [glossary](glossary.md). The index was earlier
-[`Evidence-index-v10_62.md`](Evidence-index-v10_62.md). Run the commands with
+For each main result of the companion paper (section and table numbers of manuscript v10.90): the
+data it rests on, the command that checks it and the expected output. Terms are explained in the
+[glossary](glossary.md). Run the commands with
 Python 3.12 or later from the root of a checkout of the revision the paper cites for this repository (Radenković, Prokhorov, et al. 2026a).
 The original `main_runs.jsonl` is not part of the checkout; it is an asset of release `v1.1.0` of that
 revision. Use the checks that read original rows only with a copy matching the byte count and

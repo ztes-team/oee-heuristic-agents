@@ -61,7 +61,7 @@ The constants of the empirical units and of the agent are those of tsp-zero. Tho
 - **Targets:** operations to the first feasible tour, to a gap of 10 % and of 5 %, and to the optimum; a run that misses a target counts B and is marked censored, with Kaplan–Meier medians.
 - **Hardness before the first incumbent:** operations and attempts of Z1 to the first feasible tour.
 - **Structural yield of the windows, Y_s:** on the sampled decisions of each run of Z1 (C6), the share of candidates that the units of the windows exclude and no other unit does.
-- **Operational yield, Y_o** (Definition 5 of the paper): (W − W_g − W_ρ) / W, with W the operations of Z1−W to the first tour, W_g those of Z1, and W_ρ the operations spent recognizing G3–G5; described, with its censoring.
+- **Operational yield, Y_o** (Definition 4.7 of the paper): (W − W_g − W_ρ) / W, with W the operations of Z1−W to the first tour, W_g those of Z1, and W_ρ the operations spent recognizing G3–G5; described, with its censoring.
 - **Units:** for every unit, exclusions as the first that excludes and, on the sample, as any that applies; the library by cell over the run (a snapshot every 10^5 operations) with the time of every publication, activation, retirement and governing event.
 - **Change of a decision by class** on the sampled decisions (C6, C7), with its classes marked active or not applicable per arm.
 - **Status** of every number (C8).

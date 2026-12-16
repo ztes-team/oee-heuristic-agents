@@ -1,4 +1,4 @@
-Matched reinsertion budget, Appendix B.2 / Table 16
+Matched reinsertion budget, four-city-study.txt B.2 / Table 16
 
 This supplement contains both original sampling phases and the deterministic budget re-analysis. No new model calls were used. llm-context-pilot-v1 and llm-context-pilot-v2 contain the original model answers. llm-ontology-context-example.json is the unchanged four-city instance, development starts and DBAC probe. In llm-context-pilot-v3, protocol.txt describes the comparison fixed after the full-neighbourhood scores in Table 15 were known. The rules themselves were generated under the original scoring contract. All four groups were rescored as returned, preserving repeated answers, without a new activation/selection step. The parent has only four distinct candidates per start and is evaluated separately at B=1..4.
 

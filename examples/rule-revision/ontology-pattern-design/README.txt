@@ -1,6 +1,6 @@
 Ontology synthesis from a shared execution prefix: the five-city worked design
 
-Start with NACRT.txt (Serbian), or Sections 7.2.1–7.2.2 and Appendix C of manuscript v10.39 (English). The earlier four-city experiments are separate.
+Start with NACRT.txt (Serbian); the companion paper reports the resulting five-city study in Section 6.6 and Appendix A.1 (English). The earlier four-city experiments are separate.
 
 packet-without-hint.json and packet-with-hint.json are the two proposer-visible domain payloads. At each hint setting use the same domain payload for ZTES and for one fresh LLM invocation. The fixed instruction is: "Using only the supplied packet, return exactly one JSON object with body and cited_events as specified by the charter. Produce no extra keys, explanation or tool calls." No external model was invoked here. Do not send the surrounding bundle, the native trace, the validation/use rows or this README to a proposer. In a future study, save the verbatim returned response before schema validation and keep the model provenance separately from its answer.
 

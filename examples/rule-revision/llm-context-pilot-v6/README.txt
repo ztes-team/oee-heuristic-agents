@@ -1,4 +1,4 @@
-Final four-city test (Appendix B.5 and Table 19): causal reuse of an order-specific bound
+Final four-city test (four-city-study.txt, B.5 and Table 19): causal reuse of an order-specific bound
 
 The preceding supplements and all frozen LLM answers are included as originally released. This is a local Python replay on the same ten admissible tours of each of two related matrices, with no new LLM proposal or benchmark instance. The distinct prospective experiment described in section 7.2.1 of the manuscript has not been run. protocol.txt states the final test and its accounting assumptions.
 

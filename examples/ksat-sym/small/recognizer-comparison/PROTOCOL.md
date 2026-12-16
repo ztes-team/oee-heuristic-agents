@@ -1,6 +1,6 @@
 # Work to the first direct use of symmetry
 
-Fixed local comparison, 8 December 2026. This is a follow-up on four previously studied inputs. The generic traces and outcomes, the PHP family, and the structural reconstruction argument in manuscript 10.52 were known. The schema-arm outcomes were unseen when this protocol and source fingerprints were saved.
+Fixed local comparison, 8 December 2026. This is a follow-up on four previously studied inputs. The generic traces and outcomes, the PHP family, and the structural reconstruction argument of the manuscript (now Section 4.6) were known. The schema-arm outcomes were unseen when this protocol and source fingerprints were saved.
 
 **Inputs and arms.** Use the four original signed CNFs, PHP(4,3) and PHP(5,4), renaming seeds 1 and 2, verified against the original freeze. Each recognizer sees only the clauses and declared variable count. R is the frozen generic incidence-graph search (100,000-node ceiling). S knows the pairwise pigeonhole schema and verifies its complete structure from the anonymous clauses. It orders the recovered rows and columns by their smallest anonymous variable, takes alternating adjacent row and column swaps (row first), then distinct compositions in breadth-first order. Both have the same cap of 12 checked nonidentity maps and both check the whole original formula before returning any map. The two deterministic proposal orders may lead to different solver trajectories. Budget is a common cap on accepted witnesses; the two methods can expend different amounts of work.
 

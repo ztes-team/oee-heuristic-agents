@@ -1,5 +1,4 @@
-"""Proposition 4.8(b) of the companion paper (Proposition 3(b) up to manuscript v10.79):
-PHP(n+1, n) has a refutation in resolution with the global rule of symmetry with n(n+1)(n+2)/3
+"""Proposition 4.8(b) of the companion paper: PHP(n+1, n) has a refutation in resolution with the global rule of symmetry with n(n+1)(n+2)/3
 resolution steps and n(n+1)/2 symmetry steps, each a transposition of two pigeons.
 examples/ksat-sym/php_res_sym.py writes the refutation and checks every step; this test runs it
 for n = 1 to 10 and compares the counts with the formula.

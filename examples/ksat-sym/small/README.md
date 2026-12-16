@@ -128,7 +128,7 @@ Regenerate the tables from the supplied records using
 Before the runs, the protocol, code and inputs were frozen in the local Git commit
 `f67c75ab24def87cc8629e244c384d55260c9a46` on the base revision
 `d951221690f371c56143ec69ab7ba37366499ae7`. That commit is not in the public history: the
-study reached the repository as one patch (`jair-v10.62`). The freeze is checked by
+study reached the repository as one patch (commit b091ffe). The freeze is checked by
 [FREEZE.json](FREEZE.json), which records the SHA-256 of every frozen file; the files in this
 directory match it.
 

@@ -1,6 +1,6 @@
 Four-city feedback, repair and memoization studies
 
-Archival text of Appendix B, working manuscript v10.39. Headings, table numbers 14-19 and internal references follow that version. Table columns are separated by a vertical bar.
+Full text of the four-city studies, written as Appendix B of the manuscript of 8 December 2026. Its labels B.1–B.5 and Tables 14–19 are internal to this text, and its references to Sections 6.6 and 7.2.1 are to that manuscript. The companion paper reports the five-city study in Section 6.6 and Appendix A.1. Table columns are separated by a vertical bar.
 
 Appendix B. What the external proposer sees when it revises a rule
 

@@ -1,6 +1,6 @@
 # llm-repair: a language model proposes where to repair a stuck tour (exploratory study)
 
-*Companion paper: Observable, Governable, Cooperative, Appendix A.1 and Table 12 (v10.72; §6.6 and Table 11 when written). Runs the example
+*Companion paper: Observable, Governable, Cooperative, Appendix A.1 and Table 12. Runs the example
 [`llm-organize`](https://github.com/ztes-team/ztes-minimal/tree/db8926cf5f105823a6933811b73055a5a445cb97/examples/llm-organize)
 of ZTES Minimal (external services; developed on a branch since merged into `main`). Status:
 **exploratory, not preregistered.** The arms were added as the runs showed what to ask next, and

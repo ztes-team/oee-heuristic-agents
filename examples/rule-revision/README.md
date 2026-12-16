@@ -1,6 +1,6 @@
 # Learning a routing rule from checked moves
 
-This is the executable supplement to the repair-rule example in §6.6 of *Observable, Governable, Cooperative*. A proposer can suggest a rule for the next move. A checker measures its effects and a separate criterion decides whether to replace the current rule. The examples retain the original proposals, the evidence available at each decision and the outcomes of the attempted moves.
+This is the executable supplement to the repair-rule example in Section 6.6 and Appendix A.1 of *Observable, Governable, Cooperative*. A proposer can suggest a rule for the next move. A checker measures its effects and a separate criterion decides whether to replace the current rule. The examples retain the original proposals, the evidence available at each decision and the outcomes of the attempted moves.
 
 ## What changed on one tour?
 
@@ -12,7 +12,7 @@ After seeing this and five other pairs of checked moves, the deterministic ZTES 
 
 | Stage | Evidence and result |
 |---|---|
-| Four-city context study | Fifteen fresh model calls compared three views of the same history. A further five calls saw the parent and the tour without a score or history. The subsequent budget, certificate and memoization studies reused the recorded rules. [Four-city study and tables](four-city-appendix-v10_39.txt) |
+| Four-city context study | Fifteen fresh model calls compared three views of the same history. A further five calls saw the parent and the tour without a score or history. The subsequent budget, certificate and memoization studies reused the recorded rules. [Four-city study and tables](four-city-study.txt) |
 | First five-city instance, initial rule | Ten fresh calls, five with and five without an unordered feature-pair hint, all returned P1. The hint did not change the selected rule in these calls. [Prompts](five-city-llm-run/prompts) · [Scores](five-city-llm-run/scores.json) |
 | Same instance, revised rule | One native ZTES synthesis and five new calls without a hint returned P2. On six development starts the total shortening was 51 for P2 and 46 for P1. On ten validation starts both shortened by 51, so the original strict criterion retained P1. [Individual proposals](five-city-revision/runs) · [Evaluation](five-city-revision/results.json) |
 | Retrospective change of activation criterion | A tie on validation shortening was resolved in favor of fewer attempts that missed a deadline. This would have activated P2 and increased total shortening from 56 to 61 on the 30 previously scored test starts. [Counterfactual decision](five-city-revision-tiebreak/gate-results.json) |

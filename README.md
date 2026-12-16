@@ -73,10 +73,9 @@ Each laboratory in a paragraph, with its main numbers: [docs/laboratories.md](do
 ### Preregistered experiments
 
 Committed before any run ([common protocol](protocol/PROTOCOL-COMMON.md); each design keeps its
-amendments, dated, in its own file). Section and table numbers are those of manuscript v10.90 of
-the companion paper. The designs keep the numbering of the version they were written for; the
-[glossary](docs/glossary.md#numbering-in-earlier-manuscripts) gives the current numbers of the
-definitions and propositions they cite.
+amendments, dated, in its own file). Section, table, definition and proposition numbers are those
+of manuscript v10.90 of the companion paper. Four files frozen by their SHA-256 before the runs keep
+the numbers of their time; the [glossary](docs/glossary.md#numbering-in-frozen-files) maps them.
 
 | Example | Question | Status | Executed | Companion paper |
 |---|---|---|---|---|

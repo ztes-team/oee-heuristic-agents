@@ -5,7 +5,7 @@ calculus itself (record, event, abstraction, ontology ω, criterion τ, Axiom 0,
 R1, replay R2, workers) are in the
 [glossary of ZTES Minimal](https://github.com/ztes-team/ztes-minimal/blob/main/docs/glossary.md).
 Section, table, definition and proposition numbers are those of manuscript v10.90 of the companion
-paper; [earlier numbers](#numbering-in-earlier-manuscripts) are listed at the end.
+paper. Files frozen before the runs keep [earlier numbers](#numbering-in-frozen-files).
 
 ## Where a result was computed
 
@@ -75,23 +75,23 @@ paper; [earlier numbers](#numbering-in-earlier-manuscripts) are listed at the en
 | **M0, M1, M2** | the masking levels of a formula: as generated, renamed and shuffled, and with part of its symmetry broken |
 | **first use** | the first event at which a transferred clause image forces a literal or takes part in a conflict |
 
-## Numbering in earlier manuscripts
+## Numbering in frozen files
 
-From manuscript v10.89 the companion paper numbers definitions, propositions and theorems within
-their sections. Manuscripts v10.72 to v10.79 numbered them consecutively; the designs, protocols
-and frozen files of this repository keep the numbers of the version they were written for.
+Four files were frozen by their SHA-256 before the runs they govern and still match the digests
+recorded in `examples/tsp-anomaly/h1-audit/frozen-manifest.json`, `results/tsp-zero/manifest.json`
+and `examples/ksat-sym/small/FREEZE.json`: [`examples/tsp-zero/DESIGN.md`](../examples/tsp-zero/DESIGN.md),
+[`library/README.md`](../library/README.md), [`protocol/PROTOCOL-COMMON.md`](../protocol/PROTOCOL-COMMON.md)
+and [`examples/ksat-sym/small/PROTOCOL.md`](../examples/ksat-sym/small/PROTOCOL.md). They keep the
+numbers of the manuscript they were written for. Their definitions and propositions correspond to
+those of v10.90 as follows; their section, table and figure numbers refer to that earlier manuscript.
 
-| v10.72–v10.79 | From v10.89 |
+| In the frozen files | In manuscript v10.90 |
 |---|---|
-| Definition 1 (pattern) | Definition 4.1 |
-| Definition 2 (anti-pattern) | Definition 4.2 |
-| Definition 3 (recognition) | Definition 4.5 |
-| Definition 4 (anomaly relative to a library) | Definition 4.6 |
 | Definition 5 (masking depth and yield) | Definition 4.7 |
-| Definition 6 (cooperative use and joint derivation) | Definition 4.9 |
 | Proposition 1 (the warrant rule) | Proposition 4.3 |
 | Proposition 2 (certified exclusions keep an optimum) | Proposition 4.4 |
 | Proposition 3 (the pigeonhole formulas) | Proposition 4.8 |
+| §§2.8–2.9 of the paper (the taxonomy) | Sections 4.2–4.5 |
 
 Theorem 2.1 of the companion paper restates Theorem K of the base paper; this repository cites it
 as Theorem K.

@@ -1,4 +1,4 @@
-Archival text of Appendix A, working manuscript v10.75 (15 December 2026), before it was shortened in v10.76. Headings, table numbers 12-14 and internal references follow that version. Citations are author-year as in the manuscript.
+Extended version of Appendix A of the companion paper (15 December 2026), with the service costs and additional tests that the paper leaves out. Section and table numbers (A.1, A.2, Tables 12–14) are those of the paper; some headings are worded differently. Citations are author-year as in the paper.
 
 # Appendix A. Exploratory Studies of External Proposals
 

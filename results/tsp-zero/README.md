@@ -1,6 +1,6 @@
 # tsp-zero pilot records
 
-This deposit supports the pilot discussed in Sections 5.3 and 6.2 of the companion paper.
+This deposit supports the pilot discussed in Sections 5.6 and 6.2 of the companion paper.
 It covers all 660 job keys in the native drivers. **346 rows were supplied by the authors.
 The other 314 are new native reruns for missing keys.** A row summarizes a run.
 The 660 jobs include repeated settings for comparison and tracing.

@@ -1,5 +1,5 @@
 Ko je izgradio isti patern na primeru sa pet gradova?
-Ogled od 8. decembra 2026. — rezultati uz Dodatak C, rukopis v10.39
+Ogled od 8. decembra 2026. — rezultati uz Prilog A.1 rada
 
 Deset zasebnih odgovora modela GPT-6.2-sol, po pet za svaki uslov, dalo je isto izvršivo pravilo kao ZTES. Ako je cena grane koja ulazi u grad sa najmanjom vremenskom rezervom veća od cene grane koja iz njega izlazi, pravilo zamenjuje taj grad sa sledbenikom. Inače ga zamenjuje sa prethodnikom. U svih deset odgovora model je naveo T1–T4. Navođenje događaja predstavlja prijavljeno poreklo. Zapis ne otkriva unutrašnji postupak kojim je model došao do pravila.
 

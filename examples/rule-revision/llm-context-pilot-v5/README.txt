@@ -1,4 +1,4 @@
-Appendix B.4, ten feasible four-city starts: charge the cost of acting on a certificate
+four-city-study.txt B.4, ten feasible four-city starts: charge the cost of acting on a certificate
 
 This archive includes the earlier four-city supplements and the new, retrospective cost comparison. The v4 policy was motivated by outcomes on the same ten starts. We use the two existing matrices, one with D-to-B reduced by one. No new LLM calls or model changes. Policy 'certificate' runs one repair, defaulting to narrow, and widens before the first attempt only if the same fixed v4 witness-and-bound certificate is positive. It skips a check only where the two selectors coincide. Raw outcomes and timings are separate.
 
