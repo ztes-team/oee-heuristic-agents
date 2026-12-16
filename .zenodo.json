@@ -5,9 +5,11 @@
   "version": "1.1.0",
   "description": "Heuristic agents lifted into the OEE calculus of execution and run on ZTES, the minimal zero-tier execution substrate: every step of a method is a candidate proposed by an ontology, admitted by a criterion and appended to one record, and every run replays. The repository holds the laboratories (cooperative variable neighborhood search on fri26 and ftv38 with Held-Karp bounds and an adaptive agent, a causal parity-threshold lock, clause learning as evolutive consensus), the native studies of the travelling salesman problem with time windows (tsp-anomaly, tsp-coop) with their frozen protocols, analyses and H1 audit, the tsp-zero pilot records, the ksat-sym study of symmetry recognition, 59 ZTES decision-replay records (tsp-replay), and exploratory studies of rule revision and language-model repair. Executable supplement to \"Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus\" and to \"A Calculus of Execution for Interacting Binary Relations\". Code is under the MIT license; records, results and documentation are under CC BY 4.0 (LICENSE-DATA.md). The original TSP run log main_runs.jsonl is an asset of the GitHub release v1.1.0.",
   "creators": [
+    {"name": "Škarić, Milan", "affiliation": "Enon Solutions, Belgrade"},
+    {"name": "Ivanović, Aleksandar", "affiliation": "Enon Solutions, Belgrade"},
     {"name": "Radenković, Miloš", "affiliation": "School of Computing, Union University, Belgrade", "orcid": "0000-0002-1708-9799"},
-    {"name": "Prokhorov, Sergei", "affiliation": "S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow", "orcid": "0000-0002-1874-8602"},
     {"name": "Labus, Aleksandra", "affiliation": "University of Belgrade, FON", "orcid": "0000-0002-7716-5845"},
+    {"name": "Prokhorov, Sergei", "affiliation": "S.I. Vavilov Institute for the History of Science and Technology, Russian Academy of Sciences, Moscow", "orcid": "0000-0002-1874-8602"},
     {"name": "Radenković, Božidar", "affiliation": "University of Belgrade, FON", "orcid": "0000-0003-2111-7788"}
   ],
   "keywords": [
