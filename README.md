@@ -41,7 +41,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | What would you like to do? | Where to start |
 |---|---|
 | Run a laboratory: cooperative VNS, a Held–Karp bound, an adaptive agent, clause learning as evolutive consensus | [Laboratories](#laboratories-release-103) · [in brief](docs/laboratories.md) |
-| See the preregistered experiments and their status | [Preregistered experiments](#preregistered-experiments) · [common protocol](protocol/PROTOCOL-COMMON.md) |
+| See the designs and their status | [Prespecified experiments](#prespecified-experiments) · [common protocol](protocol/PROTOCOL-COMMON.md) |
 | See the study with a language model as proposer | [`llm-repair`](examples/llm-repair/DESIGN.md) · [log of the rounds](examples/llm-repair/LOG.md) |
 | Follow a repair rule from a missed move to a checked revision | [Four- and five-city evidence, native traces and offline checks](examples/rule-revision/README.md) |
 | Look up a general unit that the agents start from | [Library G1–G15](library/README.md) |
@@ -70,19 +70,21 @@ All executed in ZTES: every run is a record that replays.
 
 Each laboratory in a paragraph, with its main numbers: [docs/laboratories.md](docs/laboratories.md).
 
-### Preregistered experiments
+<a id="preregistered-experiments"></a>
+### Prespecified experiments
 
-Committed before any run ([common protocol](protocol/PROTOCOL-COMMON.md); each design keeps its
-amendments, dated, in its own file). Section, table, definition and proposition numbers are those
-of manuscript v10.90 of the companion paper. Four files frozen by their SHA-256 before the runs keep
-the numbers of their time; the [glossary](docs/glossary.md#numbering-in-frozen-files) maps them.
+The [common protocol](protocol/PROTOCOL-COMMON.md) and individual designs record the
+plans, pilot amendments and subsequent analyses. The main TSP protocols were frozen in
+version control without public registration (§5.6). The [study ledger](docs/all-runs.md)
+documents departures from the plans. References follow the [Zenodo preprint](https://doi.org/10.5281/zenodo.25294589).
+The [numbering key](docs/glossary.md#numbering-in-frozen-files) maps earlier labels.
 
 | Example | Question | Status | Executed | Companion paper |
 |---|---|---|---|---|
 | [`tsp-zero`](examples/tsp-zero/DESIGN.md) | can agents that hold only general units find and certify knowledge on ftv38 with time windows? | pilot of tsp-anomaly and tsp-coop. [346 supplied records and 314 reruns](results/tsp-zero/README.md) | native | §5.6, §6.2 |
 | [`ksat-sym`](examples/ksat-sym/DESIGN.md) | do agents recognize and use the symmetry of PHP(n+1, n)? | Amendment 1; [small study](examples/ksat-sym/small/README.md) run (four PHP formulas, transfers); growth and masking comparisons open | native; [ZTES replay of four first-use prefixes](examples/ksat-sym/small/README.md#ztes-checks-of-the-observed-uses) | §5.4, §6.1, Table 9 |
 | [`tsp-anomaly`](examples/tsp-anomaly/DESIGN.md) | what does a recognized anomaly yield, from zero? | main runs done and analysed | native; [ZTES replay of 54 short runs](examples/tsp-replay/README.md) | §5.3, §5.6, §6.3, Table 11 |
-| [`tsp-coop`](examples/tsp-coop/DESIGN.md) | when does shared knowledge change a constructor's decision? | main runs done; [corrected fresh-report count](examples/tsp-coop/fresh_mask_summary.json) | native; [ZTES replay of four prefixes and P3](examples/tsp-replay/README.md) | §5.3, §5.6, §6.4, Table 10 |
+| [`tsp-coop`](examples/tsp-coop/README.md) | when does shared knowledge change a constructor's decision? | [202 joint changes](examples/tsp-coop/fresh_mask_summary.json), descriptive HC1 comparison, partial HC2 check | native; [ZTES replay of four prefixes and P3](examples/tsp-replay/README.md) | §5.3.3, §5.6, §6.2.3, §6.4, Tables 10–11 |
 | [`tsp-repr`](examples/tsp-repr/DESIGN.md) | does recognition give back what an encoding hides? (eil51) | not run | — | §7.2 |
 | [`llm-propose`](examples/llm-propose/DESIGN.md) | may a language model's exclusions prune under the warrant rule? | not run | — | §3.4, §7.2 |
 
@@ -108,10 +110,10 @@ This repository is the executable supplement of two papers.
   describes these examples in §8.9 and Table 8, and relies on them in Table 10 (its contributions
   and their executable confirmation). Section, table, theorem and corollary numbers in this
   repository, wherever a paper is not named otherwise, refer to version 6 of this paper.
-* **The companion paper**: *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus* (M. Radenković, Prokhorov, Labus, B. Radenković), in
-  preparation [2]. It studies the heuristics of this repository as observable, governable and
-  cooperative agents. The KPI profiles, the results over many seeds and the worker trials of the
-  scripts are its measurements. Its numbering is not final.
+* **The companion paper** [2], [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*](https://doi.org/10.5281/zenodo.25294588),
+  is a Zenodo preprint by M. Radenković, S. Prokhorov, A. Labus and B. Radenković.
+  It classifies uses of heuristic knowledge by origin, warrant and scope. The
+  [evidence index](docs/evidence-index.md) links each main result to its records and checks.
 
 The calculus also stands in two peer-reviewed journals: the substrate in *Systems* [4], and a large
 part of the calculus in *Facta Universitatis, Series: Electronics and Energetics* [5] (the FUEE paper,
@@ -194,7 +196,7 @@ the run), the reuse of certified optima by the shakes, and the deferred resoluti
 searchers and of the incumbent. How the other forms are put in force by a governed change, in
 Python: [docs/laboratories.md](docs/laboratories.md#forms-by-a-governed-change-in-python).
 
-The preregistered experiments and the studies have their own commands in their designs (§ "Runs"
+The prespecified experiments and the studies have their own commands in their designs (§ "Runs"
 or "Reproducing").
 
 ## Repository layout
@@ -204,7 +206,7 @@ examples/<name>/          one system or experiment per directory, with its DESIG
 examples/ksat/php43/      the ksat system of PHP(4,3), written by scripts/ksat_system.py
 examples/ksat/random20/   the ksat system of a random 3-CNF formula, 20 variables, 85 clauses
 library/                  the general units G1–G15 that the agents start from
-protocol/                 the common protocol of the preregistered experiments
+protocol/                 the common protocol of the prespecified experiments
 scripts/                  the measurements: profiles, sweeps, trials, timings, benchmarks, ksat_system
 results/                  pilot data of the experiments, as their designs name it
 tests/                    the checks of every example and of the scripts (docs/tests.md)
@@ -237,7 +239,8 @@ result of the papers.
    Execution for Interacting Binary Relations*. Preprint, version 6. Zenodo **2026**.
    https://doi.org/10.5281/zenodo.24665076
 2. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *Observable, Governable, Cooperative:
-   A Taxonomy of Heuristic Knowledge in the OEE Calculus*. In preparation.
+   A Taxonomy of Heuristic Knowledge in the OEE Calculus*. Preprint. Zenodo **2026**.
+   [All versions](https://doi.org/10.5281/zenodo.25294588) · [16 December 2026 version](https://doi.org/10.5281/zenodo.25294589)
 3. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *ZTES: a minimal Zero Tier Execution
    Substrate for the OEE calculus*, software, version 0.1.4, Zenodo, 2026. https://doi.org/10.5281/zenodo.25256193;
    used here at revision db8926c, which that version contains

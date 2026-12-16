@@ -1,4 +1,4 @@
-"""The KPI profiles of the lifted VNS forms, for the companion paper (in preparation).
+"""The KPI profiles of the lifted VNS forms, for the companion preprint (https://doi.org/10.5281/zenodo.25294588).
 
 Each form is run once under the agenda, with the seeds of its system.json, and its profile is read
 from the record: the profile abstraction of ZTES gives, per abstraction, the invocations I, the

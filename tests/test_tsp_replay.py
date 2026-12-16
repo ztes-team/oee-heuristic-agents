@@ -116,3 +116,50 @@ def test_the_decision_of_docs_one_decision(capsys):
                  "recorded choice 18; joint change: True",
                  "replay of the record through this event: OK"):
         assert line in out
+
+
+@pytest.mark.parametrize("key, opening, expected", [
+    ("RR-1-2000", 711, 1),     # both reports published at opening 709
+    ("PR-1-2000", 345, 3),     # three reporting cities, two publication times
+])
+def test_show_decision_masks_each_publication(key, opening, expected, capsys):
+    show = runpy.run_path(str(LAB / "show_decision.py"), run_name="show")
+    show["main"](key, opening)
+    out = capsys.readouterr().out
+    assert out.count("neither report") == expected
+    assert "replay of the record through this event: OK" in out
+    if opening == 711:
+        assert "fresh reports (city, opening): [[18, 709], [19, 709]]" in out
+        assert next(line for line in out.splitlines() if line.startswith("neither report")).split()[2:5] == [
+            "1303", "1349", "1385"]
+    else:
+        for pair in ("[24, 345] and [28, 344]", "[24, 345] and [30, 344]", "[28, 344] and [30, 344]"):
+            assert pair in out
+
+
+def test_display_reproduces_every_eligible_opening_in_the_four_prefixes():
+    """Check masks, eligibility, choices and the per-opening joint indicator."""
+    compare_pairs = runpy.run_path(str(LAB / "show_decision.py"), run_name="show")["comparison"]
+    openings = eligible = pairs = multiple = joint = 0
+    for case in COOP:
+        if case[0] == "P3":
+            continue
+        d = inputs(*case)["model"]["D"]
+        low = [min(d[i][j] for i in range(len(d)) if i != j) for j in range(len(d))]
+        by_mask = {}
+        with gzip.open(LAB / "records" / (name(case) + ".jsonl.gz"), "rb") as source:
+            for i, line in enumerate(source):
+                if i < 3:  # genesis and the two specifications
+                    continue
+                row = json.loads(line)["payload"]
+                published = by_mask.setdefault(row["mask"], {})
+                for city, entries in row["reports"]:
+                    for c, value in entries:
+                        published[c, city] = value, row["n"]
+                comparisons = compare_pairs(row, published, d, low)
+                openings += 1
+                eligible += bool(comparisons)
+                pairs += len(comparisons)
+                multiple += len(comparisons) > 1
+                joint += row["joint"]
+    assert (openings, eligible, pairs, multiple, joint) == (58148, 6171, 6234, 18, 11)

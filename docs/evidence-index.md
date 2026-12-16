@@ -1,7 +1,7 @@
 # Evidence index for *Observable, Governable, Cooperative*
 
-For each main result of the companion paper (section and table numbers of manuscript v10.90): the
-data it rests on, the command that checks it and the expected output. Terms are explained in the
+For each main result in the [Zenodo preprint](https://doi.org/10.5281/zenodo.25294589), this index lists
+the supporting data, the command that checks the result and the expected output. Terms are explained in the
 [glossary](glossary.md). Run the commands with
 Python 3.12 or later from the root of a checkout of the revision the paper cites for this repository (Radenković, Prokhorov, et al. 2026a).
 The original `main_runs.jsonl` is not part of the checkout; it is an asset of release `v1.1.0` of that
@@ -80,12 +80,19 @@ the native recount summary and the four saved draws. For new runs, see the
 | The same with the 24-hour exact runs without windows (49 proved optima; seed 103 bounded at 1,635, tour 1,673) | `main_runs.jsonl`, `exact_complete.json` (from `exact_main.jsonl`) | `python -B examples/tsp-anomaly/analysis.py --runs main_runs.jsonl --exact examples/tsp-anomaly/exact_complete.json --out check2` | `check2.md` equals `examples/tsp-anomaly/results/analysis-exact-complete.md` |
 | The parameters of every arm | `protocol/tsp_engine.py` | [parameters.md](parameters.md) | — |
 
-## tsp-coop (Sections 5.3, 6.2, 6.4; Tables 10 and 11)
+## tsp-coop (Sections 5.3.3, 6.2.3, 6.4, Tables 10 and 11)
+
+The [study guide](../examples/tsp-coop/README.md) explains the original
+results table and its correction. The counts below are native. The replay command
+above checks the four selected prefixes and P3. The [numbering key](glossary.md#numbering-in-frozen-files)
+also applies when reading the release documentation.
 
 | Claim | Data | Command | Expected |
 |---|---|---|---|
-| 202 joint changes in 3,800,000 openings; 225,808 openings with two eligible fresh reports; 0 invalid of 91,341,540 checked exclusions | `examples/tsp-coop/fresh_mask_runs.jsonl` | `python -B examples/tsp-coop/summarize_recount.py` | in `main`: `openings` 3800000, `decisions_with_two_fresh` 225808, `exclusion_checks` 91341540, `invalid` 0, `retained` 201, `lost` 33, `gained` 1; `corrected.count` 202, `per_1000` 0.05316, `poisson_upper95_per_1000` 0.06102, pairs PR–RR 20 / 13 / 5 |
-| The four-way examples of Table 10 (openings 1,851 and 458 of RR seed 1, 40,954 of RR seed 28) | `examples/tsp-coop/fresh_mask_witnesses.jsonl` | the records with these `seed` and `opening` | the choices and bounds of Table 10 and Section 6.4 |
+| 202 joint changes in 3,800,000 openings; 225,808 openings with fresh reports from at least two cities; 0 invalid of 91,341,540 checked exclusions | `examples/tsp-coop/fresh_mask_runs.jsonl` | `python -B examples/tsp-coop/summarize_recount.py` | in `main`: `openings` 3800000, `decisions_with_two_fresh` 225808, `exclusion_checks` 91341540, `invalid` 0, `retained` 201, `lost` 33, `gained` 1; `corrected.count` 202, `per_1000` 0.05316, `poisson_upper95_per_1000` 0.06102, pairs PR–RR 20 / 13 / 5 |
+| Openings to first improvement and final tour length, PR vs RR | `examples/tsp-coop/fresh_mask_runs.jsonl` | `python -B examples/tsp-coop/summarize_recount.py` | `main.secondary_PR_vs_RR` gives 24 / 13 / 1 and 23 / 14 / 1 (wins / losses / ties), both Holm-adjusted p = 0.19774 |
+| Three main examples in Table 10 | `examples/tsp-coop/fresh_mask_witnesses.jsonl` | inspect the new mask for RR/1/1851, RR/1/458 and RR/28/40954 | 27/27/27/18, 10/10/10/10 and 27/27/27/18 |
+| All six rows of Table 10, including the two pilot openings and P3 | `examples/tsp-replay/records` | `python -B examples/tsp-replay/check_records.py examples/tsp-replay/records --workers 3` | all 59 records pass, including RR/905/82, RR/905/810 and P3 |
 
 ## ksat-sym, the small study (Sections 5.4, 6.1)
 

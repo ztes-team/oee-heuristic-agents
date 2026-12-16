@@ -25,9 +25,9 @@ taxonomy (origin, warrant, scope) can be read off the code. Two points apply thr
 |---|---|---|---|---|
 | Learned clause | [`ksat`](../examples/ksat/DESIGN.md) | discovered | certified | a checked resolution chain; the clause excludes every assignment that falsifies it (anti-pattern) |
 | Windows and precedence, G3–G5d | [`tsp-anomaly`](../examples/tsp-anomaly/DESIGN.md) | discovered | certified | the checker recomputes the violation for the excluded extension |
-| Dominance, G6 | `tsp-anomaly` | discovered | certified | a feasible prefix with the same visited set and endpoint, no costlier, no later ([H1 audit](../examples/tsp-anomaly/h1-audit/README.md)) |
+| Dominance, G6 | `tsp-anomaly` | discovered | certified | a feasible prefix with the same visited set and endpoint, no costlier and no later, with at least one strict inequality ([H1 audit](../examples/tsp-anomaly/h1-audit/README.md)) |
 | Incumbent bound, G7 | `tsp-anomaly`, [`tsp-coop`](../examples/tsp-coop/DESIGN.md) | discovered | certified | the bound reaches the verified incumbent |
-| Arcs of good tours, G13; failed arcs, G12 | `tsp-anomaly` | discovered | empirical | none needed: they only weight candidates (Proposition 4.3) |
+| Arcs of good tours, G13; failed arcs, G12 | `tsp-anomaly` | discovered | empirical | empirical evidence supports weighting eligible candidates (Proposition 4.3) |
 | Neighborhoods of VNS | [`vns`](../examples/vns/DESIGN.md) | predefined | conventional | the criterion of each searcher |
 | Uncertified long-arc exclusion, Z5 | `tsp-anomaly` | predefined | none | the negative control: it cuts the designated optimal path in 39 of 60 runs |
 
@@ -43,13 +43,15 @@ The parameters of each unit are in [parameters.md](parameters.md).
 
 ## Analogies (P4)
 
-| Analogy | Where | Common abstraction | Checked at the target |
+| Transfer studied | Where | Shared structure | Checked at the target |
 |---|---|---|---|
 | A clause transferred by a permutation | `ksat-sym/small` | the signed clause set, preserved by the permutation | the permutation is checked against the target formula before its image may act |
 | A symmetry schema learned on one formula | `ksat-sym/small/schema-transfer`, `language-transfer` | the relational vocabulary of the schema | every proposed permutation is checked on the target; 12 directed transfers |
 
-The general form of P4, two declared reductions to a third abstraction, is not used by an experiment
-yet.
+The general analogy test (Sections 4.2 and 4.5) compares admitted events from distinct
+abstractions using two declared deterministic reductions to B. Their images must be
+equal or equivalent under the relation specified by B. These experiments check
+permutations on the target formula. They do not run the general P4 test.
 
 ## Adaptive transformations (P5)
 

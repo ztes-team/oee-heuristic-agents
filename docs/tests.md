@@ -31,7 +31,10 @@ For the companion paper, `tests/test_sat_prefixes.py` checks all four first-use 
 in both replay modes. `tests/test_complete_proof.py` also exercises duplicate or missing
 pairs and groups, an altered percentage median and a bad proof hash under `python -O`.
 `tests/test_ftv38_evidence.py` reconstructs the four archived draws and verifies the corrected
-summary. `tests/test_h1_summaries.py` checks the public G6 summaries. For new runs,
+summary. It also checks the two reports in event 1,853 and reconstructs the paired
+first-improvement comparison from opening indices. `tests/test_h1_summaries.py` checks the public G6
+summaries. The display tests in `tests/test_tsp_replay.py` cover earlier publications and
+all 6,234 distinct-city pairs in the four prefixes. For new runs,
 `tests/test_g6_evidence.py` checks the actual source of a cut and rejects a later witness.
 
 | Test | What it checks |

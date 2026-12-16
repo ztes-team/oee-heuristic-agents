@@ -1,5 +1,5 @@
-"""The worker trials of the companion paper (in preparation): phase 3 run by one worker per abstraction, under random schedules
-and with workers killed and started again.
+"""Worker trials for the companion preprint (https://doi.org/10.5281/zenodo.25294588).
+Phase 3 runs with one worker per abstraction under random schedules, with workers killed and restarted.
 
 A synchronous form reads only complete horizons, so under the conditions of Theorem K every lineage
 must have the history it has under the agenda, whatever the schedule and however often a worker

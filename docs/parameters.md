@@ -1,4 +1,4 @@
-# Parameters of the preregistered experiments
+# Parameters of the prespecified experiments
 
 Every setting of `tsp-anomaly`, `tsp-coop` and the small `ksat-sym` study, with where it is fixed in the
 code and how it was chosen. No parameter of these experiments was tuned on their main runs. The values
@@ -39,6 +39,10 @@ The amended design fixes the 54 configurations and leaves the small budget unspe
 | Start tour | 3,786 | verified initial incumbent | Amendment 1, after the first pilot (start 4,825) |
 | Gate | median ≥ 5 joint changes per run over six runs | condition for testing HC1 | Amendment 1 |
 | Seeds | pilots 901–906, main 1–38 | | design |
+
+The [first-improvement comparison](../examples/tsp-coop/README.md) uses the opening
+number, with the budget of 50,000 assigned to a run without an improvement. The planned
+operation count is a different measure.
 
 ## ksat-sym, small study (`examples/ksat-sym/small/PROTOCOL.md`)
 

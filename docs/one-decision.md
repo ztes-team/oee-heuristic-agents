@@ -2,17 +2,15 @@
 
 This page follows one decision of the cooperation study from the stored ZTES event to the sentence
 of the paper that reports it: opening 1,851 of the round-robin run with seed 1, the first example
-of Table 10 and of Section 6.4. Terms are explained in the [glossary](glossary.md); the calculus in
-the
+of Table 10 and of Section 6.4. See the [glossary](glossary.md) and the
 [guided tour of ZTES Minimal](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md).
 
 ```
 python -B examples/tsp-replay/show_decision.py RR-1-2000 1851
 ```
 
-prints every number below from the record in
-[`examples/tsp-replay/records`](../examples/tsp-replay/records), recomputes the four worlds and
-replays the record up to the event (two seconds).
+The command reads the event from the [archive](../examples/tsp-replay/records), recomputes
+the four choices and replays the record through this event.
 
 ## 1. The record and the event
 
@@ -29,8 +27,8 @@ record RR-1-2000: 2003 events; opening 1851 is event 1853
 
 The coordinate names the versions in force (by the addresses of their specifications) and the
 address of the event before it, so the record is a chain: a changed or missing event breaks every
-link after it. This is Axiom 0 at work (§2.1 of the paper): ω proposed the payload from the prefix of
-1,852 events, τ judged it on that prefix, and the event was appended because τ was true.
+link after it. This is Axiom 0 (§2.1). The proposal and judgment both used the prefix through event 1,852
+(1,853 events counting genesis). The criterion accepted the candidate, so event 1,853 was appended.
 
 ## 2. The state the constructor is in
 
@@ -57,12 +55,11 @@ cuts (city, unit, premise):
 candidates after the rule checks: [18, 27]
 ```
 
-Each excluded city carries the unit that excluded it and its premise, its **certificate**. G5d
-removes city 3 because going there first would make city 18 late (the shortest path from 3 to 18
-is 58); G4 removes 36 because 3 must precede it; G7 removes 27 when its bound reaches the
-incumbent (585 is the sum of the bound terms). This is the **warrant rule** (Proposition 4.3): a unit
-may exclude only with a certificate that the criterion checks at this prefix. Cities 18 and 27
-pass the window and precedence rules; G7 is decided below, with and without the new reports.
+The recorded cuts identify each rule and its evidence. G5d removes city 3 because going
+there first would make city 18 late. G4 removes 36 because 3 must precede it. Cities 18
+and 27 remain after these checks. With both reports, G7 also excludes 27 (see below).
+To certify each cut, the criterion in force at the proposal prefix must check the
+evidence with a sound test for the stated goal and scope (Proposition 4.3).
 
 ## 4. Two cities report
 
@@ -71,12 +68,20 @@ reports published at this opening: [[18, [[27, 173]]], [25, [[18, 92], [27, 92]]
 fresh reports (city, opening): [[18, 1851], [25, 1851]]
 ```
 
-The round-robin policy asked cities 18 and 25 for their bound contributions. A report is the
-cheapest arc by which the city can still be entered if the constructor goes to a given candidate
-next. City 18 reports 173 for candidate 27; city 25 reports 92 for candidates 18 and 27. Both
-reports are **fresh**: admitted since this constructor's previous decision and read here first. A
-report is itself evidence of another lineage, published in the same record (cooperative use,
-Definition 4.9).
+The round-robin policy asked cities 18 and 25 for their bound contributions. For each
+relevant candidate, the report gives the minimum cost of entering the reporting city
+if that candidate is visited next. City 18 reports 173 for candidate 27; city 25 reports 92 for candidates 18 and 27. Both
+reports are **fresh**. They arrived after this constructor’s previous decision, are
+first read here and tighten a relevant bound. The native procedure distinguishes two
+city agents. In the ZTES reproduction, event 1,853 of the single `decision` lineage
+contains both reports and the choice. The four-way test measures their joint effect
+on one decision (§6.4). On fri26, events 683 and 926 are separately
+admitted in distinct lineages and together justify the optimality verdict at event
+927 (§4.7, Definition 4.9).
+
+At other openings, a fresh report may have been published on an intervening turn.
+The [display examples](../examples/tsp-replay/README.md#inspecting-individual-openings)
+also cover earlier publications and more than two fresh reports.
 
 ## 5. The four-way test
 
@@ -90,14 +95,18 @@ both reports          3691      3789   [18]       18
 recorded choice 18; joint change: True
 ```
 
-The bound of a candidate is the cost of going to it plus, for every city still to enter, the best
-known cost of entering it: the city's report where there is one, its cheapest incoming arc otherwise. Without the two reports city 27 is bounded by 3,577; city 18's report
+The bound includes the prefix cost, the arc to the candidate, and the best available
+incoming cost for each remaining city and the return to the depot. Each term uses the
+visible report when available and the static minimum otherwise. Without the reports, the bound for city 27 is 3,577.
+City 18’s report
 raises it to 3,743, city 25's to 3,623, both together to 3,789, above the incumbent of 3,786. Only
-then does G7 exclude 27. The **draw** is fixed (rule C2: the first eight bytes of SHA-256 over seed,
-stream, constructor and decision), so the choice depends on the evidence alone: in the first three
-worlds it falls on 27, in the fourth on 18. Neither report alone changes the choice, both together
-do. That is a **joint change**, one of the 202 in the main study (§6.2, Table 11) and the first
-row of Table 10.
+then does G7 exclude 27. The **draw** is fixed across the four evaluations. Rule C2 takes the first
+eight bytes of the SHA-256 digest of the compact JSON array
+`[1,"construct",2,617,0]` (seed, stream, constructor, decision, draw index) as a
+big-endian unsigned integer. With neither report and with each alone the choice is 27.
+Together the reports exclude 27 and change the choice to 18. This is the first
+row of Table 10 and one of the [202 native joint changes](../examples/tsp-coop/README.md)
+(§6.2.3, Table 11).
 
 ## 6. What the replay shows, and what it does not
 
@@ -105,8 +114,9 @@ row of Table 10.
 replay of the record through this event: OK
 ```
 
-Replay (R2) re-derives every candidate from its prefix with the version in force and judges it
-again. Here the criterion recomputes the transition and checks its invariants: the prefix and its
+Verification replay (R2) rechecks the stored candidate at its original prefix under
+the criterion then in force. Full replay here also regenerates each candidate with
+the active ontology. The criterion recomputes the transition and checks the prefix and its
 cost, the incumbent, each G6 dominance and the choice among the eligible cities. The criterion
 shares the transition code with the ontology, so replay shows that the record is the run of these
 specifications; that it is the run of the native study is shown separately, by comparing every
@@ -120,7 +130,8 @@ optimal, nor does it extend to the full native runs, whose 202 joint changes rem
 |---|---|
 | ω proposes, τ admits, the chain of events | §2.1, Axiom 0 |
 | cuts with certificates | §4.3, Proposition 4.3; units G4, G5d, G7 in Table 7 |
-| reports from other lineages | §4.7, Definition 4.9 |
+| both reports and the choice in one event | §6.4 |
+| separately admitted premises on fri26 | §4.7, Definition 4.9 |
 | the four worlds at a fixed state and draw | §6.4, Table 10 |
 | the count of joint changes | §6.2, Table 11 (native) |
 | decision replay in ZTES | §5.6 |

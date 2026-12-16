@@ -1,6 +1,6 @@
 """The results of the companion paper over many seeds: one run per seed and form under the agenda.
 
-The companion paper is "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus", in preparation.
+The companion paper is "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus", a Zenodo preprint (https://doi.org/10.5281/zenodo.25294588).
 
 Every number is an indicator read from the record of a run, by the kpi abstraction of the example
 or, for the round of the first return, by the function below; nothing is measured during a run.

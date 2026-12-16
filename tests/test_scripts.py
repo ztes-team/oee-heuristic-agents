@@ -1,5 +1,4 @@
-"""Tests of scripts/sweeps.py and scripts/trials.py, the scripts behind the results of the companion paper
-(in preparation) over many seeds and the worker trials.
+"""Tests of the seed sweeps and worker trials in scripts/sweeps.py and scripts/trials.py.
 
 The full sweeps take minutes; here each script is checked on what can be decided quickly: one run
 per form gives the numbers of the forms on fri26 for seed 7, the decompositions of the variance are those of
@@ -30,7 +29,7 @@ sweeps, trials = load("sweeps"), load("trials")
     ("v3", [1004, 985, 974, 937], 11, 271),
     ("v4", [1004, 985, 974, 937], 0, 255),
 ])
-def test_one_run_per_form_gives_the_seed_7_columns_of_table_7(name, chain, returns, moves):
+def test_fri26_seed_7_chains_returns_and_moves_by_form(name, chain, returns, moves):
     C, kpi = sweeps.run("vns", 7, sweeps.FORMS[name])
     assert (sweeps.chain(C), kpi["returns"], kpi["moves"]) == (chain, returns, moves)
 

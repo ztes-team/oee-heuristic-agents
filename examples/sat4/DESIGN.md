@@ -1,6 +1,6 @@
 # A 4-SAT conflict and a reusable clause
 
-This example executes the two-clause construction of §7.1 of the base paper, which the companion paper (in preparation) also uses (see [the two papers](../../README.md#the-two-papers) in the README). It records a local conflict, derives a clause that can be used across branches, and uses that evidence to govern a retry. The input formula has four variables and two clauses of four literals each.
+This example executes the two-clause construction of §7.1 of the base paper, which the [companion preprint](https://doi.org/10.5281/zenodo.25294588) also uses (see [the two papers](../../README.md#the-two-papers) in the README). It records a local conflict, derives a clause that can be used across branches, and uses that evidence to govern a retry. The input formula has four variables and two clauses of four literals each.
 
 ## 1. Problem: the formula and the evidence
 

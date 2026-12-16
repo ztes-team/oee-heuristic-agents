@@ -1,23 +1,24 @@
 # Every study, every run set, every outcome
 
-A ledger of the studies of the companion paper, preregistered and exploratory, kept in this
+A ledger of the studies of the companion paper, prespecified and exploratory, kept in this
 repository and in [ZTES Minimal](https://github.com/ztes-team/ztes-minimal): their pilots, their
 main runs, what was decided after a run was seen, and the outcomes that did not favor a hypothesis.
 It answers the question of the JAIR checklist whether results were selected by leaving out runs.
 Compiled on 15 December 2026 from the designs, amendments and records named in each row, and
-revised on 16 December 2026 for manuscript v10.90, whose section and table numbers it uses. Terms
+updated to use the section and table numbers in the [Zenodo preprint](https://doi.org/10.5281/zenodo.25294589). Terms
 are explained in the [glossary](glossary.md).
 
-## Preregistered experiments
+<a id="preregistered-experiments"></a>
+## Prespecified experiments
 
-Each design was committed before its main runs; every change after a pilot or a run is a dated
-amendment in its `DESIGN.md`.
+The main TSP protocols were frozen in version control without public registration.
+The designs retain their original wording. The rows below describe changes and limitations.
 
 | Study | Pilots | Main runs | Decided after seeing runs | Outcomes against a hypothesis or the plan | Reported |
 |---|---|---|---|---|---|
 | [tsp-zero](../examples/tsp-zero/DESIGN.md) | A0 and A1, draw seeds 1–3, 10⁶ evaluations each (6 runs) | 580 main runs (180 instance, 400 family including A1−) and 80 of Amendment 2 (40 traced A4 and 40 A4-iso). [The deposited records](../results/tsp-zero/README.md) comprise 346 supplied rows and 314 later native reruns | Amendment 1: runs native, target and budget changed; Amendment 2: A4-iso added during the main runs, after A4 had run on seeds 1–13 | H4b found no significant advantage for sharing. H-W median yield rose again after width 250. The analysis script came after the runs. The ZTES check of seeds 1–3, the share rediscovered and the causal measure of provenance remain open (*Note on the analysis*) | the pilot of tsp-anomaly and tsp-coop; §5.6, §6.2 |
 | [tsp-anomaly](../examples/tsp-anomaly/DESIGN.md) | window seed 100, half-widths 250 and 750, draw seeds 901–903, every arm and GVNS (60 runs) | 1,480 native runs at 10⁸ operations (880 of Q1, 600 of Q2) and 50 HiGHS computations | Amendment 1 (nine changes, among them the budget, the decision rule of H2–H3b and the ZTES check after the main runs); the exact values for the five instances without windows completed after the analysis (decision 4) | the frozen script rejected H1 as written (every certified cut on the designated tour flagged); H3a: no reliable difference (31 against 29); H-W2 not supported, as the pilot had indicated and the authors recorded before the main runs | §5.3, §6.3, Tables 8 and 11, Figure 3 |
-| [tsp-coop](../examples/tsp-coop/DESIGN.md) | first pilot RR and PR, seeds 901–903 (6 runs, one joint change in 300,000 openings); second pilot, seeds 904–906 (6 runs) | 76 runs, RR and PR on seeds 1–38 | Amendment 1 after the first pilot: start tour, gate for HC1; the fresh-report mask corrected after the analysis (234 joint changes became 202) | the gate failed (median 3 against 5), so HC1 is descriptive; contributions outside a G7 exclusion are not independently checked (HC2) | §5.3, §6.2, §6.4, Tables 10 and 11 |
+| [tsp-coop](../examples/tsp-coop/README.md) | first pilot RR and PR, seeds 901–903 (6 runs, one joint change in 300,000 openings); second pilot, seeds 904–906 (6 runs) | 76 runs, RR and PR on seeds 1–38 | Amendment 1 after the first pilot: start tour, gate for HC1; the fresh-report mask corrected after the analysis (234 joint changes became 202) | HC1 is descriptive (pilot median 3, threshold 5). HC2 remains open for contributions outside G7 exclusions. First improvement was measured in openings although the design specified operations. | §5.3.3, §6.2.3, §6.4, Tables 10 and 11 |
 | [tsp-replay](../examples/tsp-replay/README.md) | — | 54 short tsp-anomaly runs, four tsp-coop prefixes and P3 | the small budget (20,000 operations) chosen after the analysis, from the engine tests | none: all 59 records agree with the native reruns and replay | §5.6 |
 | [ksat-sym, small study](../examples/ksat-sym/small/README.md) | — | 12 transfers in two arms (24 proofs), 8 recognizer runs, four ZTES first-use records | frozen in local commit f67c75a before the target runs (`FREEZE.json`) | on all four inputs the recognition time plus solver time exceeded the solver time of B | §5.4, §6.1 |
 | [ksat-sym, growth and masking](../examples/ksat-sym/DESIGN.md) | — | not run | — | the comparisons of growth in n and of masking levels remain open; Amendment 2 is a draft | §5.4 |

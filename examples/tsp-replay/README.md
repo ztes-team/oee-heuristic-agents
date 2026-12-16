@@ -6,7 +6,7 @@ native analyses. Each new native decision is compared with a ZTES event generate
 initial problem, parameters and earlier ZTES events. The native data are read for comparison
 only after ZTES execution. All 59 resulting records pass full replay.
 
-| Case | Scope | Decisions | Two fresh reports | Joint changes |
+| Case | Scope | Decisions | Fresh reports from ≥2 cities | Joint changes |
 |---|---|---:|---:|---:|
 | tsp-anomaly | 54 short reruns | 128,731 | — | — |
 | RR, seed 1 | main prefix | 2,000 | 614 | 1 |
@@ -53,6 +53,28 @@ python -B examples/tsp-replay/check_records.py examples/tsp-replay/records --wor
 The complete check prints 59 lines ending in `full replay OK`. The study accepts
 `anomaly` and `coop` as subsets. Use `--case` with a single identifier in
 [verified.json](verified.json) for a check of one file pair.
+
+## Inspecting individual openings
+
+The [worked example](../../docs/one-decision.md) uses two reports published at the current
+opening. A constructor can also read a report published since its previous turn. Withhold
+each publication by its (city, opening) key. Test every pair from distinct cities while
+keeping all other reports visible. An opening counts once if at least one pair qualifies.
+
+```sh
+python -B examples/tsp-replay/show_decision.py RR-1-2000 1851
+python -B examples/tsp-replay/show_decision.py RR-1-2000 711
+python -B examples/tsp-replay/show_decision.py PR-1-2000 345
+```
+
+In the second example the reports were published at opening 709. The third has three
+fresh reports and three eligible pairs. In the four prefixes, 6,171 of 58,148 openings
+qualify for the test. Eighteen openings have multiple pairs, giving 6,234 pairs
+in total. Eleven openings show a joint change, two in the pilot. These selected
+prefixes do not estimate the rate in the main study.
+
+The display now checks all reconstructed choices and eligible sets against the record. Earlier versions of the display assumed two reports
+published at the current opening. The engine, comparison records and counts are unchanged.
 
 ## What was checked
 

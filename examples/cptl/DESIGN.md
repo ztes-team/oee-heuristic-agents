@@ -1,6 +1,6 @@
 # Parity and budget on a path with recorded precedence
 
-The causal parity–threshold lock (CPTL) is the exact reference case of the companion paper (in preparation); the base paper lists it in §8.9 and Table 8 (see [the two papers](../../README.md#the-two-papers) in the README).
+The causal parity–threshold lock (CPTL) is the exact reference case of the [companion preprint](https://doi.org/10.5281/zenodo.25294588); the base paper lists it in §8.9 and Table 8 (see [the two papers](../../README.md#the-two-papers) in the README).
 A local check rules out every extension of a greedy trial, and a one-bit separator supports an exact solution (RQ1).
 The governing criterion uses the obstruction to admit a policy change whose activation and subsequent steps can be replayed (RQ2).
 A native implementation of the same recurrence gives a baseline for the cost of checked execution and replay (RQ3).

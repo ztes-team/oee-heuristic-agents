@@ -9,7 +9,7 @@ their respective lists. Clause IDs are shared by the original formula and all it
 [Design](PROTOCOL.md) · [Frozen source and input manifest](FREEZE.json) ·
 [Results](results/RESULTS.md) · [Machine-readable analysis](results/summary.json)
 
-## Work to the first use of symmetry (Proposition 4.8)
+## Work to the first use of symmetry (§6.1.2)
 
 The four studies below use two variable renamings of PHP(4,3) and two of PHP(5,4).
 The endpoint is the first solver event at which the image of a learned clause under

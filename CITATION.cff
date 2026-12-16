@@ -51,8 +51,28 @@ abstract: >-
   record, and every run replays. Cooperative variable neighborhood search on the travelling
   salesman problem, an adaptive agent, an exact reference (CPTL) and k-SAT as evolutive consensus.
   Executable supplement to "A Calculus of Execution for Interacting Binary Relations" and to
-  "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus" (in preparation).
-keywords: [execution calculus, metaheuristics, variable neighborhood search, travelling salesman problem, SAT, clause learning, evolutive consensus, replay]
+  "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus" (Zenodo preprint).
+keywords:
+  - heuristic search
+  - metaheuristics
+  - combinatorial optimization
+  - adaptive search
+  - cooperative search
+  - variable neighborhood search
+  - travelling salesman problem
+  - time windows and precedence constraints
+  - Boolean satisfiability (SAT)
+  - clause learning
+  - symmetry detection
+  - heuristic knowledge
+  - counterfactual analysis
+  - deterministic replay
+  - multi-agent systems
+  - evolutive consensus
+  - reproducible research
+  - execution calculus
+  - OEE calculus
+  - Zero Tier Execution Substrate (ZTES)
 references:
   - type: software
     title: "ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus"
@@ -95,7 +115,8 @@ references:
     end: 765
     notes: "DOI 10.2298/FUEE2604723R"
     url: "https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966"
-  - type: unpublished
+  - type: generic
+    status: preprint
     title: "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus"
     authors:
       - {family-names: "Radenković", given-names: "Miloš"}
@@ -103,4 +124,9 @@ references:
       - {family-names: "Labus", given-names: "Aleksandra"}
       - {family-names: "Radenković", given-names: "Božidar"}
     year: 2026
-    notes: "In preparation"
+    publisher: {name: "Zenodo"}
+    doi: "10.5281/zenodo.25294588"
+    identifiers:
+      - type: doi
+        value: "10.5281/zenodo.25294589"
+        description: "Version deposited on 16 December 2026"

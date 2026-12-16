@@ -6,9 +6,12 @@ This repository is the executable supplement of two papers.
   M. Radenković, Prokhorov, Labus, B. Radenković), preprint, version 6, Zenodo 2026,
   https://doi.org/10.5281/zenodo.24665076. It describes these examples in §8.9 and Table 8,
   and relies on them in Table 10. Section, table and theorem numbers below refer to version 6.
-* **The companion paper**: *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus* (M. Radenković, Prokhorov, Labus, B. Radenković), in
-  preparation. Its measurements come from the scripts listed in the second part of this page. It is
-  cited by its title only, because its numbering is not final.
+* **The companion paper**, [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*](https://doi.org/10.5281/zenodo.25294588),
+  is available as a Zenodo preprint. The [evidence index](docs/evidence-index.md) follows
+  the [version deposited on 16 December 2026](https://doi.org/10.5281/zenodo.25294589).
+  See [tsp-coop](examples/tsp-coop/README.md) for the published records, corrected
+  count and the opening-based secondary outcome. The scripts in the second part of this
+  page provide the other measurements.
 
 The examples of the base paper that run without heuristics (√2, the Dedekind cut, prime witnesses,
 factorization, the payment, exact TSP, the ant colony and the eight defects) are reproduced in
@@ -66,8 +69,8 @@ so five are brought in as new abstractions.
 
 ## The companion paper
 
-*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*, in preparation. Its measurements are read from records, so under the agenda every
-number is the same on every host.
+The commands below reproduce measurements for [*Observable, Governable, Cooperative*](https://doi.org/10.5281/zenodo.25294588).
+The [evidence index](docs/evidence-index.md) lists the records and expected results.
 
 | Measurement | Command | Time, as the script states it |
 |---|---|---|

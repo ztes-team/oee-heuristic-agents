@@ -2,9 +2,24 @@
 
 Section, table and theorem numbers refer to version 6 of the base paper, *A Calculus of Execution
 for Interacting Binary Relations* (https://doi.org/10.5281/zenodo.24665076). The companion
-paper, *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*, is in preparation and is named by its title only.
+paper, [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*](https://doi.org/10.5281/zenodo.25294588), is available on Zenodo.
 
 ## Unreleased
+
+* Link the [companion preprint](https://doi.org/10.5281/zenodo.25294588) in the documentation and citation metadata.
+  The [16 December 2026 version](https://doi.org/10.5281/zenodo.25294589) fixes the numbering used for cross-references.
+
+* Manuscript v10.91. The [tsp-coop guide](examples/tsp-coop/README.md) distinguishes
+  the measure specified in the design from the opening count used in the analysis. It
+  gives the corrected HC1 count and the scope of HC2. Tests check the 38 paired seeds
+  and the two reports and choice in a single ZTES event. The experimental code, original
+  protocols, results, records and release identifiers are unchanged.
+* `show_decision.py` now withholds reports by city and publication opening, displays
+  every distinct-city pair and checks the reconstructed worlds against the record.
+  This corrects the display for earlier publications and larger sets of fresh reports.
+* The glossary and worked decision distinguish a joint effect on a choice from joint
+  derivation. The PHP references distinguish the construction, its verification and the
+  empirical first-use study.
 
 * Version 1.1.0 is archived on Zenodo as 10.5281/zenodo.25255924; ZTES Minimal 0.1.4, which contains the
   pinned revision db8926c, as 10.5281/zenodo.25256193 (`CITATION.cff`, `DATA-AVAILABILITY.md`, README).

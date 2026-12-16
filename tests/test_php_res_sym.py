@@ -3,7 +3,7 @@ resolution steps and n(n+1)/2 symmetry steps, each a transposition of two pigeon
 examples/ksat-sym/php_res_sym.py writes the refutation and checks every step; this test runs it
 for n = 1 to 10 and compares the counts with the formula.
 
-The soundness of the rule needs the source clause to be derived from F alone. The second test shows
+The soundness of the rule needs the source clause to be derived from F alone. The negative control shows
 what goes wrong without it, on the formula of Amendment 1 of the design of ksat-sym.
 """
 import importlib.util
@@ -22,7 +22,7 @@ def test_refutation_checks_and_has_the_stated_size():
         assert steps["symmetry"] == n * (n + 1) // 2
 
 
-def test_clause_count_matches_table_7():
+def test_php_clause_count():
     expected = {3: 22, 4: 45, 5: 81, 6: 133, 7: 204, 8: 297}
     for n, count in expected.items():
         assert len(prs.php(n)) == count

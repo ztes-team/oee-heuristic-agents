@@ -25,7 +25,7 @@ flowchart LR
   end
   subgraph oee [OEE Heuristic Agents]
     LAB["laboratories<br/>executed in ZTES"]
-    PRE["preregistered experiments<br/>native, ZTES replay of a sample"]
+    PRE["prespecified experiments<br/>native, ZTES replay of a sample"]
     EXP["exploratory studies<br/>external proposals"]
     EV["evidence index<br/>data, command, output"]
   end
@@ -42,6 +42,9 @@ flowchart LR
   EXP --> CP
   EV --> CP
 ```
+
+The companion paper [*Observable, Governable, Cooperative*](https://doi.org/10.5281/zenodo.25294588) is a Zenodo preprint.
+Section and table numbers for that paper refer to the [16 December 2026 version](https://doi.org/10.5281/zenodo.25294589).
 
 ## Where is what
 

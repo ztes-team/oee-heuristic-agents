@@ -1,7 +1,7 @@
 # Data availability
 
-The code, inputs, run records, analyses and results of *Observable, Governable, Cooperative* (the
-companion paper) are in two repositories: this one, OEE Heuristic Agents, and
+The code, inputs, run records, analyses and results of the Zenodo preprint
+[*Observable, Governable, Cooperative*](https://doi.org/10.5281/zenodo.25294588) are in two repositories: this one, OEE Heuristic Agents, and
 [ZTES Minimal](https://github.com/ztes-team/ztes-minimal), the substrate it runs on. Both are
 archived on Zenodo. This page says where each deposit is, at which revision, under which license
 and with which limitations. The [evidence index](docs/evidence-index.md) gives, for each main
@@ -12,8 +12,12 @@ lists every study and run set.
 
 | Repository | Zenodo (all versions) | Revision cited in the paper | Holds |
 |---|---|---|---|
-| [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents) | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) | release `v1.1.0` ([10.5281/zenodo.25255924](https://doi.org/10.5281/zenodo.25255924)); frozen analyses at `d9512216` | the laboratories, the preregistered experiments, the exploratory studies of rule revision and language-model repair, their records and analyses |
+| [OEE Heuristic Agents](https://github.com/ztes-team/oee-heuristic-agents) | [10.5281/zenodo.24416246](https://doi.org/10.5281/zenodo.24416246) | release `v1.1.0` ([10.5281/zenodo.25255924](https://doi.org/10.5281/zenodo.25255924)); frozen analyses at `d9512216` | the laboratories, the prespecified experiments, the exploratory studies of rule revision and language-model repair, their records and analyses |
 | [ZTES Minimal](https://github.com/ztes-team/ztes-minimal) | [10.5281/zenodo.24416119](https://doi.org/10.5281/zenodo.24416119) | `db8926cf` (pinned in [requirements.txt](requirements.txt)), contained in version 0.1.4 ([10.5281/zenodo.25256193](https://doi.org/10.5281/zenodo.25256193)) | the substrate, the language reference, the external-service examples (language models, quantum processors, GPU routing) and their records |
+
+For the laboratories, identify the ZTES code by revision `db8926cf`. Both that revision
+and tag `v0.1.4` carry the older package label `0.1.3` in `pyproject.toml`. Use the
+release DOI for citation and the revision in `requirements.txt` for reproduction.
 
 Version 1.1.0 of this repository and version 0.1.4 of ZTES Minimal archive these revisions on
 Zenodo; the earlier versions (1.0.3 of this repository, 0.1.2 and 0.1.3 of ZTES Minimal) predate them.
