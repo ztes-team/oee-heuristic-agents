@@ -7,7 +7,7 @@ paper, [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge 
 ## Unreleased
 
 * Milan Škarić and Aleksandar Ivanović (Enon Solutions, Belgrade) join the authors in `CITATION.cff`
-  and `.zenodo.json`, in the order of the base paper on Zenodo; released versions keep their authors.
+  and `.zenodo.json`, in the byline order of the base paper; released versions keep their authors.
 * README reference 5 (Facta Universitatis) links the article page; its DOI does not resolve yet.
 * The 20 keywords in `CITATION.cff` and `.zenodo.json` lead with ZTES, the OEE calculus, evolutive systems,
   adaptive agents and deterministic replay. Acronyms are added (VNS, TSP, TSPTW, SAT, CDCL), and
