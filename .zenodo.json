@@ -11,26 +11,27 @@
     {"name": "Radenković, Božidar", "affiliation": "University of Belgrade, FON", "orcid": "0000-0003-2111-7788"}
   ],
   "keywords": [
+    "Zero Tier Execution Substrate (ZTES)",
+    "OEE calculus",
+    "evolutive systems",
+    "adaptive agents",
+    "deterministic replay",
     "heuristic search",
     "metaheuristics",
     "combinatorial optimization",
-    "adaptive search",
     "cooperative search",
-    "variable neighborhood search",
-    "travelling salesman problem",
-    "time windows and precedence constraints",
+    "variable neighborhood search (VNS)",
+    "travelling salesman problem (TSP)",
+    "TSP with time windows (TSPTW)",
     "Boolean satisfiability (SAT)",
-    "clause learning",
+    "conflict-driven clause learning (CDCL)",
     "symmetry detection",
     "heuristic knowledge",
     "counterfactual analysis",
-    "deterministic replay",
-    "multi-agent systems",
+    "explainable AI",
     "evolutive consensus",
-    "reproducible research",
-    "execution calculus",
-    "OEE calculus",
-    "Zero Tier Execution Substrate (ZTES)"
+    "multi-agent systems",
+    "reproducible research"
   ],
   "references": [
     "Radenković, M., Radosavljević, N., Labus, A., Prokhorov, S., Radenković, B. (2026). Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive agents. Facta Universitatis, Series: Electronics and Energetics, 39(4), 723-765. DOI 10.2298/FUEE2604723R"

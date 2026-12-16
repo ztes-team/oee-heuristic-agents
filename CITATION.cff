@@ -53,26 +53,27 @@ abstract: >-
   Executable supplement to "A Calculus of Execution for Interacting Binary Relations" and to
   "Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus" (Zenodo preprint).
 keywords:
+  - Zero Tier Execution Substrate (ZTES)
+  - OEE calculus
+  - evolutive systems
+  - adaptive agents
+  - deterministic replay
   - heuristic search
   - metaheuristics
   - combinatorial optimization
-  - adaptive search
   - cooperative search
-  - variable neighborhood search
-  - travelling salesman problem
-  - time windows and precedence constraints
+  - variable neighborhood search (VNS)
+  - travelling salesman problem (TSP)
+  - TSP with time windows (TSPTW)
   - Boolean satisfiability (SAT)
-  - clause learning
+  - conflict-driven clause learning (CDCL)
   - symmetry detection
   - heuristic knowledge
   - counterfactual analysis
-  - deterministic replay
-  - multi-agent systems
+  - explainable AI
   - evolutive consensus
+  - multi-agent systems
   - reproducible research
-  - execution calculus
-  - OEE calculus
-  - Zero Tier Execution Substrate (ZTES)
 references:
   - type: software
     title: "ZTES: a minimal Zero Tier Execution Substrate for the OEE calculus"
