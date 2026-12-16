@@ -10,6 +10,11 @@ paper, *Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge i
   pinned revision db8926c, as 10.5281/zenodo.25256193 (`CITATION.cff`, `DATA-AVAILABILITY.md`, README).
 * `DATA-AVAILABILITY.md`: `main_runs.jsonl` is an asset of the GitHub release `v1.1.0` only; the Zenodo
   archive of the release holds the repository, and no separate Zenodo dataset was made.
+* Definition and proposition numbers follow manuscript v10.90 of the companion paper, which numbers them
+  within sections (glossary, `docs/one-decision.md`, `docs/adaptive-constructs.md`, the `ksat-sym` small
+  study, `tests/test_php_res_sym.py`); the glossary lists the earlier numbers, which designs, protocols
+  and frozen files keep. Section references to the tsp-zero pilot, the ksat-sym growth study and
+  `llm-mfe` match v10.90 (README, `docs/all-runs.md`, `docs/evidence-index.md`).
 
 ## 1.1.0 (2026-12-15)
 

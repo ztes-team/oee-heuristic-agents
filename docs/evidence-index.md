@@ -1,7 +1,7 @@
 # Evidence index for *Observable, Governable, Cooperative*
 
 For each main result of the companion paper (manuscript v10.62 and later; section and table numbers
-of v10.72): the data it rests on, the command that checks it and the expected output. Terms are
+of v10.90): the data it rests on, the command that checks it and the expected output. Terms are
 explained in the [glossary](glossary.md). The index was earlier
 [`Evidence-index-v10_62.md`](Evidence-index-v10_62.md). Run the commands with
 Python 3.12 or later from the root of a checkout of the revision the paper cites for this repository (Radenković, Prokhorov, et al. 2026a).
@@ -28,7 +28,7 @@ python -B examples/tsp-replay/study.py all ../regenerated --workers 3
 python -B examples/tsp-replay/check_records.py ../regenerated --workers 3
 ```
 
-## tsp-zero pilot (Sections 5.3 and 6.2)
+## tsp-zero pilot (Sections 5.6 and 6.2)
 
 The [tsp-zero records](../results/tsp-zero/README.md) cover 580 main and 80 comparison jobs.
 The deposit distinguishes 346 supplied rows from 314 later native reruns. Run

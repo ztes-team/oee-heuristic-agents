@@ -27,7 +27,7 @@ taxonomy (origin, warrant, scope) can be read off the code. Two points apply thr
 | Windows and precedence, G3–G5d | [`tsp-anomaly`](../examples/tsp-anomaly/DESIGN.md) | discovered | certified | the checker recomputes the violation for the excluded extension |
 | Dominance, G6 | `tsp-anomaly` | discovered | certified | a feasible prefix with the same visited set and endpoint, no costlier, no later ([H1 audit](../examples/tsp-anomaly/h1-audit/README.md)) |
 | Incumbent bound, G7 | `tsp-anomaly`, [`tsp-coop`](../examples/tsp-coop/DESIGN.md) | discovered | certified | the bound reaches the verified incumbent |
-| Arcs of good tours, G13; failed arcs, G12 | `tsp-anomaly` | discovered | empirical | none needed: they only weight candidates (Proposition 1) |
+| Arcs of good tours, G13; failed arcs, G12 | `tsp-anomaly` | discovered | empirical | none needed: they only weight candidates (Proposition 4.3) |
 | Neighborhoods of VNS | [`vns`](../examples/vns/DESIGN.md) | predefined | conventional | the criterion of each searcher |
 | Uncertified long-arc exclusion, Z5 | `tsp-anomaly` | predefined | none | the negative control: it cuts the designated optimal path in 39 of 60 runs |
 

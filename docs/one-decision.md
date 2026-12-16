@@ -2,8 +2,8 @@
 
 This page follows one decision of the cooperation study from the stored ZTES event to the sentence
 of the paper that reports it: opening 1,851 of the round-robin run with seed 1, the first example
-of Table 10 and of Section 6.4 (*A changed decision*). Terms are explained in the
-[glossary](glossary.md); the calculus in the
+of Table 10 and of Section 6.4. Terms are explained in the [glossary](glossary.md); the calculus in
+the
 [guided tour of ZTES Minimal](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md).
 
 ```
@@ -60,7 +60,7 @@ candidates after the rule checks: [18, 27]
 Each excluded city carries the unit that excluded it and its premise, its **certificate**. G5d
 removes city 3 because going there first would make city 18 late (the shortest path from 3 to 18
 is 58); G4 removes 36 because 3 must precede it; G7 removes 27 when its bound reaches the
-incumbent (585 is the sum of the bound terms). This is the **warrant rule** (Proposition 1): a unit
+incumbent (585 is the sum of the bound terms). This is the **warrant rule** (Proposition 4.3): a unit
 may exclude only with a certificate that the criterion checks at this prefix. Cities 18 and 27
 pass the window and precedence rules; G7 is decided below, with and without the new reports.
 
@@ -76,7 +76,7 @@ cheapest arc by which the city can still be entered if the constructor goes to a
 next. City 18 reports 173 for candidate 27; city 25 reports 92 for candidates 18 and 27. Both
 reports are **fresh**: admitted since this constructor's previous decision and read here first. A
 report is itself evidence of another lineage, published in the same record (cooperative use,
-Definition 6).
+Definition 4.9).
 
 ## 5. The four-way test
 
@@ -119,8 +119,8 @@ optimal, nor does it extend to the full native runs, whose 202 joint changes rem
 | Here | Paper |
 |---|---|
 | ω proposes, τ admits, the chain of events | §2.1, Axiom 0 |
-| cuts with certificates | §4.3, Proposition 1; units G4, G5d, G7 in Table 7 |
-| reports from other lineages | §4.7, Definition 6 |
+| cuts with certificates | §4.3, Proposition 4.3; units G4, G5d, G7 in Table 7 |
+| reports from other lineages | §4.7, Definition 4.9 |
 | the four worlds at a fixed state and draw | §6.4, Table 10 |
 | the count of joint changes | §6.2, Table 11 (native) |
 | decision replay in ZTES | §5.6 |

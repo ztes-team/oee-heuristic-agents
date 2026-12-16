@@ -1,7 +1,8 @@
-"""Proposition 3(b) of the paper: PHP(n+1, n) has a refutation in resolution with the global rule of
-symmetry with n(n+1)(n+2)/3 resolution steps and n(n+1)/2 symmetry steps, each a transposition of two
-pigeons. examples/ksat-sym/php_res_sym.py writes the refutation and checks every step; this test runs
-it for n = 1 to 10 and compares the counts with the formula.
+"""Proposition 4.8(b) of the companion paper (Proposition 3(b) up to manuscript v10.79):
+PHP(n+1, n) has a refutation in resolution with the global rule of symmetry with n(n+1)(n+2)/3
+resolution steps and n(n+1)/2 symmetry steps, each a transposition of two pigeons.
+examples/ksat-sym/php_res_sym.py writes the refutation and checks every step; this test runs it
+for n = 1 to 10 and compares the counts with the formula.
 
 The soundness of the rule needs the source clause to be derived from F alone. The second test shows
 what goes wrong without it, on the formula of Amendment 1 of the design of ksat-sym.
