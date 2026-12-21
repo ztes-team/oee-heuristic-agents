@@ -50,6 +50,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | See what a test shows, or what changed | [Tests](docs/tests.md) · [Parameters](docs/parameters.md) · [Changelog](CHANGELOG.md) |
 | Read the experiments as patterns, analogies and adaptive changes | [The experiments in the terms of the ZTES language](docs/adaptive-constructs.md) |
 | Learn the calculus first | ZTES Minimal: [guided tour](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md) · [glossary](https://github.com/ztes-team/ztes-minimal/blob/main/docs/glossary.md) · [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md) |
+| See another study on the same substrate | [**Seobe**](https://github.com/ztes-team/seobe): the transformation of an eschatological criterion under evolutive consensus, with the synergy of a configuration as a KPI abstraction |
 
 ## The examples
 
