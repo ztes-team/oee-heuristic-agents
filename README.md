@@ -106,11 +106,11 @@ examples run on ZTES Minimal at revision db8926c, pinned in `requirements.txt`.
 This repository is the executable supplement of two papers.
 
 * **The base paper**: *A Calculus of Execution for Interacting Binary Relations* (Škarić, Ivanović,
-  M. Radenković, Prokhorov, Labus, B. Radenković), preprint, version 6, Zenodo 2026,
-  https://doi.org/10.5281/zenodo.24665076 [1]. It defines the calculus that ZTES executes,
+  M. Radenković, Prokhorov, Labus, B. Radenković), preprint, version 7, Zenodo 2026,
+  https://doi.org/10.5281/zenodo.25579819 [1]. It defines the calculus that ZTES executes,
   describes these examples in §8.9 and Table 8, and relies on them in Table 10 (its contributions
   and their executable confirmation). Section, table, theorem and corollary numbers in this
-  repository, wherever a paper is not named otherwise, refer to version 6 of this paper.
+  repository, wherever a paper is not named otherwise, refer to version 7 of this paper.
 * **The companion paper** [2], [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*](https://doi.org/10.5281/zenodo.25294588),
   is a Zenodo preprint by M. Radenković, S. Prokhorov, A. Labus and B. Radenković.
   It classifies uses of heuristic knowledge by origin, warrant and scope. The
@@ -237,8 +237,8 @@ result of the papers.
 ## References
 
 1. Škarić, M.; Ivanović, A.; Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *A Calculus of
-   Execution for Interacting Binary Relations*. Preprint, version 6. Zenodo **2026**.
-   https://doi.org/10.5281/zenodo.24665076
+   Execution for Interacting Binary Relations*. Preprint, version 7. Zenodo **2026**.
+   https://doi.org/10.5281/zenodo.25579819
 2. Radenković, M.; Prokhorov, S.; Labus, A.; Radenković, B. *Observable, Governable, Cooperative:
    A Taxonomy of Heuristic Knowledge in the OEE Calculus*. Preprint. Zenodo **2026**.
    [All versions](https://doi.org/10.5281/zenodo.25294588) · [16 December 2026 version](https://doi.org/10.5281/zenodo.25294589)
