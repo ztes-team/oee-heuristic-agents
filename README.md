@@ -50,7 +50,7 @@ heuristic → its steps as abstractions: ω proposes, τ admits → one record C
 | See what a test shows, or what changed | [Tests](docs/tests.md) · [Parameters](docs/parameters.md) · [Changelog](CHANGELOG.md) |
 | Read the experiments as patterns, analogies and adaptive changes | [The experiments in the terms of the ZTES language](docs/adaptive-constructs.md) |
 | Learn the calculus first | ZTES Minimal: [guided tour](https://github.com/ztes-team/ztes-minimal/blob/main/docs/tour.md) · [glossary](https://github.com/ztes-team/ztes-minimal/blob/main/docs/glossary.md) · [writing a system](https://github.com/ztes-team/ztes-minimal/blob/main/docs/writing-a-system.md) |
-| See another study on the same substrate | [**Seobe**](https://github.com/ztes-team/seobe): the transformation of an eschatological criterion under evolutive consensus, with the synergy of a configuration as a KPI abstraction |
+| See another study on the same substrate | **Seobe** in OEE History and Creation ([map](docs/map.md#repositories)): the transformation of an eschatological criterion under evolutive consensus, with the synergy of a configuration as a KPI abstraction |
 
 ## The examples
 
@@ -261,6 +261,14 @@ result of the papers.
 9. Marques-Silva, J. P.; Sakallah, K. A. GRASP: a search algorithm for propositional
    satisfiability. *IEEE Transactions on Computers* **1999**, 48(5), 506–521.
 
+## Authorship
+
+The ZTES team: Milan Škarić and Aleksandar Ivanović (Enon Solutions, Belgrade), Miloš Radenković
+(School of Computing, Union University, Belgrade), Sergei Prokhorov (S.I. Vavilov Institute for the
+History of Science and Technology, Russian Academy of Sciences, Moscow), Aleksandra Labus and Božidar
+Radenković (University of Belgrade, FON). Parts of the code and documentation were prepared with the
+help of AI assistants (Claude, ChatGPT); the authors reviewed every proposal before accepting it.
+
 ## License
 
 Code: MIT, see [LICENSE](LICENSE). Records, results and documentation: CC BY 4.0, see
@@ -269,8 +277,10 @@ keep their own terms.
 
 ## Notice
 
-The examples in this repository are a supplement to two scientific papers and are provided as is (see
-the license); the authors accept no liability for their use.
+This repository is research software, a supplement to scientific papers. It is provided as is, for
+research and teaching, with no warranty that it is correct or fit for any purpose. It is not designed
+for use where an error could cause harm; whoever uses it does so at their own risk, and the authors
+accept no liability for any use of it.
 
 "Zero-tier execution substrate" (ZTES), in the sense of tierless execution, is the name of a concept of
 program execution defined in the base paper. It is not a commercial product, and it is not connected with
