@@ -3,9 +3,10 @@
 This repository is the executable supplement of two papers.
 
 * **The base paper**: *A Calculus of Execution for Interacting Binary Relations* (Škarić, Ivanović,
-  M. Radenković, Prokhorov, Labus, B. Radenković), preprint, version 7, Zenodo 2026,
-  https://doi.org/10.5281/zenodo.25579819. It describes these examples in §8.9 and Table 8,
-  and relies on them in Table 10. Section, table and theorem numbers below refer to version 7.
+  M. Radenković, Prokhorov, Labus, B. Radenković), preprint, version 8, Zenodo 2026 (all versions:
+  https://doi.org/10.5281/zenodo.20474341). It describes these examples in §8.9 and Table 8,
+  and relies on them in Table 10. Section, table and theorem numbers below refer to version 8, whose
+  labels from version 7 are unchanged.
 * **The companion paper**, [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*](https://doi.org/10.5281/zenodo.25294588),
   is available as a Zenodo preprint. The [evidence index](docs/evidence-index.md) follows
   the [version deposited on 16 December 2026](https://doi.org/10.5281/zenodo.25294589).

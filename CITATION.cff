@@ -83,8 +83,8 @@ references:
       - {family-names: "Radenković", given-names: "Božidar"}
     publisher: {name: "Zenodo"}
     year: 2026
-    version: "7"
-    doi: "10.5281/zenodo.25579819"
+    version: "8"
+    doi: "10.5281/zenodo.20474341"
   - type: article
     title: "Evolutive consensus for agentic AI: OEE incompleteness of external guardrails and the execution calculus for safe evolutive agents"
     authors:

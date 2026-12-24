@@ -1,15 +1,17 @@
 # Changelog
 
-Section, table and theorem numbers refer to version 7 of the base paper, *A Calculus of Execution
-for Interacting Binary Relations* (https://doi.org/10.5281/zenodo.25579819). The companion
+Section, table and theorem numbers refer to version 8 of the base paper, *A Calculus of Execution
+for Interacting Binary Relations* (all versions: https://doi.org/10.5281/zenodo.20474341). The companion
 paper, [*Observable, Governable, Cooperative: A Taxonomy of Heuristic Knowledge in the OEE Calculus*](https://doi.org/10.5281/zenodo.25294588), is available on Zenodo.
 
 ## Unreleased
 
-* The base paper is cited by version 7 of its preprint on Zenodo (https://doi.org/10.5281/zenodo.25579819),
-  in place of version 6 (https://doi.org/10.5281/zenodo.24665076). Version 7 keeps the section, theorem
-  and table numbers of version 6, so §8.9, Table 8 and Table 10 are the same; it cites this
-  repository as version 1.1.0. Changed in the README, REPRODUCING, `CITATION.cff`, `.zenodo.json`
+* The map is the same page as in ZTES Minimal again: it names the fifth repository, OEE Evolutive
+  Consensus, and the studies X18 and X22. `LICENSE` names the ZTES team, the author of the software.
+* The base paper is cited by version 8 of its preprint on Zenodo (all versions: https://doi.org/10.5281/zenodo.20474341),
+  in place of version 6 (https://doi.org/10.5281/zenodo.24665076). Versions 7 and 8 keep the section,
+  theorem and table numbers of version 6, so §8.9, Table 8 and Table 10 are the same; version 8 cites
+  this repository as version 1.1.0. Changed in the README, REPRODUCING, `CITATION.cff`, `.zenodo.json`
   and `docs/tests.md`.
 * Milan Škarić and Aleksandar Ivanović (Enon Solutions, Belgrade) join the authors in `CITATION.cff`
   and `.zenodo.json`, in the byline order of the base paper; released versions keep their authors.

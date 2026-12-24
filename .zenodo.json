@@ -35,7 +35,7 @@
   "related_identifiers": [
     {"identifier": "10.5281/zenodo.25294588", "relation": "isSupplementTo", "resource_type": "publication-preprint"},
     {"identifier": "10.5281/zenodo.24416119", "relation": "requires", "resource_type": "software"},
-    {"identifier": "10.5281/zenodo.25579819", "relation": "references", "resource_type": "publication-preprint"},
+    {"identifier": "10.5281/zenodo.20474341", "relation": "references", "resource_type": "publication-preprint"},
     {"identifier": "10.3390/systems14050547", "relation": "references", "resource_type": "publication-article"},
     {"identifier": "https://casopisi.junis.ni.ac.rs/index.php/FUElectEnerg/article/view/14966", "relation": "references", "resource_type": "publication-article"}
   ]
