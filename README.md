@@ -263,11 +263,8 @@ result of the papers.
 
 ## Authorship
 
-The ZTES team: Milan Škarić and Aleksandar Ivanović (Enon Solutions, Belgrade), Miloš Radenković
-(School of Computing, Union University, Belgrade), Sergei Prokhorov (S.I. Vavilov Institute for the
-History of Science and Technology, Russian Academy of Sciences, Moscow), Aleksandra Labus and Božidar
-Radenković (University of Belgrade, FON). Parts of the code and documentation were prepared with the
-help of AI assistants (Claude, ChatGPT); the authors reviewed every proposal before accepting it.
+The [ZTES team](https://github.com/ztes-team). Parts of the code and documentation were prepared with
+the help of AI assistants (Claude, ChatGPT); the team reviewed every proposal before accepting it.
 
 ## License
 
